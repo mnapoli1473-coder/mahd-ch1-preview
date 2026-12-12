@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="mahd-build" content="p1-12121211 2026-12-12">
+<script>window.__resources={"https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js":"vendor/react.production.min.js?v=p1-12121211","https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js":"vendor/react-dom.production.min.js?v=p1-12121211"};(function(){var ic=document.createElement("link");ic.rel="icon";ic.href="data:,";document.head.appendChild(ic);function fit(){var w=window.innerWidth||390;document.documentElement.style.zoom=w<390?String(w/390):"";}fit();addEventListener("resize",fit);addEventListener("DOMContentLoaded",function(){var b=document.createElement("div");b.id="mahd-build";b.textContent="build p1-12121211 · 2026-12-12";document.body.appendChild(b);});})();</script>
+<style>html,body{background:#FFFFFF;overflow-x:hidden}#dc-root{max-width:390px;margin:0 auto}#mahd-build{position:fixed;right:4px;bottom:2px;z-index:99999;font:600 9px/1.2 -apple-system,Helvetica,Arial,sans-serif;color:rgba(40,39,45,.55);background:rgba(255,255,255,.7);padding:1px 4px;border-radius:4px;pointer-events:none}</style>
+
+<script src="vendor/dc-runtime.js?v=p1-12121211"></script>
+<meta name="hz:slide-selector" content="[data-canvas-width]"><meta name="hz:canvas-width" content="390"><meta name="hz:canvas-height" content="844"></head>
+<body>
+<x-dc>
+<helmet>
+<style>/* cyrillic-ext */
+
+/* cyrillic */
+
+/* vietnamese */
+
+/* latin-ext */
+
+/* latin */
+@font-face {
+  font-family: 'Mulish';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/50220d00.woff2?v=p1-12121211") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+
+/* cyrillic */
+
+/* vietnamese */
+
+/* latin-ext */
+
+/* latin */
+@font-face {
+  font-family: 'Mulish';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/50220d00.woff2?v=p1-12121211") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+
+/* cyrillic */
+
+/* vietnamese */
+
+/* latin-ext */
+
+/* latin */
+@font-face {
+  font-family: 'Mulish';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/50220d00.woff2?v=p1-12121211") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+
+/* cyrillic */
+
+/* vietnamese */
+
+/* latin-ext */
+
+/* latin */
+@font-face {
+  font-family: 'Mulish';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("fonts/50220d00.woff2?v=p1-12121211") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+
+/* cyrillic */
+
+/* greek-ext */
+
+/* greek */
+
+/* math */
+
+/* symbols */
+
+/* vietnamese */
+
+/* latin-ext */
+
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/665db5e1.woff2?v=p1-12121211") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+
+/* cyrillic */
+
+/* greek-ext */
+
+/* greek */
+
+/* math */
+
+/* symbols */
+
+/* vietnamese */
+
+/* latin-ext */
+
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/665db5e1.woff2?v=p1-12121211") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+
+/* cyrillic */
+
+/* greek-ext */
+
+/* greek */
+
+/* math */
+
+/* symbols */
+
+/* vietnamese */
+
+/* latin-ext */
+
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/665db5e1.woff2?v=p1-12121211") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+
+/* cyrillic */
+
+/* greek-ext */
+
+/* greek */
+
+/* math */
+
+/* symbols */
+
+/* vietnamese */
+
+/* latin-ext */
+
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/665db5e1.woff2?v=p1-12121211") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+body{margin:0}
+@keyframes rise{0%{transform:translateY(120px) scale(.92);opacity:0}100%{transform:none;opacity:1}}
+@keyframes away{0%{transform:none;opacity:1}100%{transform:translateY(-140%) rotate(-7deg) scale(.9);opacity:0}}
+@keyframes peek{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes glow{0%,100%{box-shadow:0 0 0 rgba(255,255,255,0)}50%{box-shadow:0 0 34px rgba(255,140,170,.55)}}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1)}}
+@keyframes flipin{0%{transform:rotateY(180deg)}100%{transform:rotateY(0)}}
+@keyframes stamp{0%{transform:scale(2.4) rotate(-14deg);opacity:0}70%{transform:scale(.92) rotate(-14deg);opacity:1}100%{transform:scale(1) rotate(-14deg);opacity:1}}
+@keyframes slidein{0%{transform:translateY(-120%) rotate(6deg)}70%{transform:translateY(8px) rotate(-1deg)}100%{transform:none}}
+@keyframes lift2{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes fill{from{width:0}}
+.away{animation:away .45s cubic-bezier(.5,0,.8,.3) forwards}
+.rise{animation:rise .55s cubic-bezier(.2,.9,.25,1.1) both}
+.tile{all:unset;cursor:pointer;position:relative;aspect-ratio:1/1;perspective:600px}
+.tile .in{position:absolute;inset:0;border-radius:14px;transition:transform .5s cubic-bezier(.3,.9,.3,1.15);transform-style:preserve-3d}
+.tile .f,.tile .b{position:absolute;inset:0;border-radius:14px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.tile .b{transform:rotateY(180deg)}
+.kick{font:800 11px/1 Mulish, sans-serif;letter-spacing:.2em;text-transform:uppercase}
+@keyframes drop{0%{stroke-dashoffset:241;opacity:1}33%{stroke-dashoffset:0;opacity:1}88%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.dropline{stroke-dasharray:241;stroke-dashoffset:241;animation:drop 2.7s ease-in-out infinite}
+@keyframes arcdraw{0%{stroke-dashoffset:100;opacity:1}33%{stroke-dashoffset:0;opacity:1}88%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes archead{0%,30%{opacity:0}33%,88%{opacity:1}100%{opacity:0}}
+.arcline{stroke-dasharray:100;stroke-dashoffset:100;animation:arcdraw 2.7s ease-in-out infinite}
+.archead{opacity:0;animation:archead 2.7s ease-in-out infinite}
+@keyframes burst{0%{transform:translate(0,0) scale(.3);opacity:0}25%{transform:translate(calc(var(--dx)*.4),-120px) scale(1.5);opacity:1}100%{transform:translate(var(--dx),-330px) scale(1) rotate(25deg);opacity:0}}
+@keyframes tada{0%{transform:scale(.2) rotate(-8deg);opacity:0}55%{transform:scale(1.25) rotate(3deg);opacity:1}80%{transform:scale(1)}100%{transform:scale(1);opacity:1}}
+.pty{position:absolute;bottom:90px;font-size:44px;line-height:1;animation:burst 1.5s cubic-bezier(.2,.8,.3,1) both}
+</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;position:relative;overflow:hidden;font-family:Mulish, sans-serif;color:#FFFFFF;background:radial-gradient(110% 60% at 50% 10%, #4A0C12 0%, #26060A 55%, #0E0204 100%)" data-canvas-width="390" data-canvas-height="844" data-document-role="page" data-label="2.2 · 9 Core Silhouettes — card deck">
+
+  <!-- story progress + header -->
+  <div style="position:absolute;left:16px;right:16px;top:14px;z-index:20">
+    <div style="display:flex;gap:4px">
+      <sc-for list="{{segs}}" as="sg" hint-placeholder-count="10"><div style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.22);overflow:hidden"><div style="height:3px;border-radius:2px;background:#FFFFFF;{{sg.st}}"></div></div></sc-for>
+    </div>
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-top:10px">
+      <div style="display:flex;align-items:center;gap:4px"><a href="ContentsWalletColor.dc.html" aria-label="Close lesson, back to contents" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;margin-left:-8px;color:#FFFFFF;text-decoration:none"><svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></a><sc-if value="{{canBack}}" hint-placeholder-val="{{false}}"><button type="button" sc-camel-on-click="{{back}}" aria-label="Back to the previous card" style="all:unset;cursor:pointer;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.14);box-shadow:inset 0 0 0 1px rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center"><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button></sc-if></div>
+      <div style="flex:1;margin:0 8px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:800 10px/1 Mulish, sans-serif;letter-spacing:.06em;text-transform:uppercase;opacity:.8">{{L.label}}</div>
+      <div style="display:flex;align-items:center;gap:8px"><span style="position:relative;display:inline-block"><button type="button" sc-camel-on-click="{{toggleLang}}" aria-label="{{L.langAria}}" aria-haspopup="menu" aria-expanded="{{L.langMenuOn}}" style="all:unset;display:inline-flex;align-items:center;gap:5px;cursor:pointer;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.16);box-shadow:inset 0 0 0 1px rgba(255,255,255,.35);font:800 11px/1 Mulish, sans-serif;letter-spacing:.04em;white-space:nowrap"><svg width="13" height="13" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" style="flex:none"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.6 2.8 2.6 15.2 0 18M12 3c-2.6 2.8-2.6 15.2 0 18"></path></svg>{{L.langBtn}}</button><sc-if value="{{L.langMenuOn}}" hint-placeholder-val="{{false}}"><div role="menu" style="position:absolute;top:calc(100% + 8px);right:0;z-index:300;min-width:168px;padding:6px;border-radius:16px;background:#FFFFFF;box-shadow:0 12px 32px rgba(0,0,0,.28);color:#28272D"><sc-for list="{{L.langs}}" as="lg" hint-placeholder-count="5"><button type="button" role="menuitemradio" aria-checked="{{lg.on}}" sc-camel-on-click="{{lg.pick}}" style="all:unset;cursor:pointer;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:10px 12px;border-radius:10px;font:700 14px/1.2 Mulish, sans-serif;background:{{lg.bg}};color:#28272D"><span>{{lg.name}}</span><span style="color:#DA1F26;font-weight:900;opacity:{{lg.tick}}">✓</span></button></sc-for></div></sc-if></span>
+      <div style="display:inline-flex;align-items:center;gap:5px;font:800 12px/1 Mulish, sans-serif;color:#FFD08A" aria-label="Design Mindset points"><svg width="14" height="14" sc-camel-view-box="0 0 24 24" fill="#FFD08A" aria-hidden="true"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"></path></svg><span style="{{ptAnim}}">{{pts}}</span></div></div>
+    </div>
+  </div>
+
+  <sc-if value="{{toastOn}}" hint-placeholder-val="{{false}}"><div role="status" style="position:absolute;left:20px;right:20px;top:62px;z-index:30;border-radius:16px;background:#FFFFFF;color:#26060A;padding:12px 14px;font:700 12px/1.45 Mulish, sans-serif;box-shadow:0 12px 30px rgba(0,0,0,.4)">{{toast}}</div></sc-if>
+  <!-- the deck: two cards waiting behind the current one -->
+  <sc-if value="{{showStack}}" hint-placeholder-val="{{true}}">
+    <div style="position:absolute;left:30px;right:30px;top:96px;height:600px;border-radius:30px;background:{{stack2}};transform:translateY(-22px) scale(.88);opacity:.45"></div>
+    <div style="position:absolute;left:24px;right:24px;top:96px;height:600px;border-radius:30px;background:{{stack1}};transform:translateY(-11px) scale(.94);opacity:.7"></div>
+  </sc-if>
+
+  <!-- ===== CARD 1 · OBSERVE ===== -->
+  <sc-if value="{{isObs}}" hint-placeholder-val="{{true}}">
+    <div class="{{cardCls}}" style="position:absolute;left:16px;right:16px;top:96px;height:600px;border-radius:30px;overflow:hidden;background:radial-gradient(130% 100% at 50% 30%, #FF7AA8 0%, #F0306E 52%, #9A0F48 100%);box-shadow:0 30px 60px rgba(0,0,0,.45)">
+      <div aria-hidden="true" style="position:absolute;right:-10px;top:-40px;font:900 260px/1 Roboto, sans-serif;color:rgba(255,255,255,.14);letter-spacing:-.06em">01</div>
+      <div style="position:relative;padding:26px 24px 0">
+        <div style="font:800 11px/1 Mulish, sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#FFE0EB">{{L.observe}}</div>
+        <h1 style="margin:10px 0 0;font:900 40px/1 Roboto, sans-serif;letter-spacing:-.02em">{{L.t1a}}<br>{{L.t1b}}</h1>
+      </div>
+      <button type="button" sc-camel-on-click="{{playVid}}" aria-label="Play the lesson video" style="all:unset;cursor:pointer;position:absolute;left:24px;right:24px;top:150px;height:210px;border-radius:20px;overflow:hidden;background:#12040A url(&quot;img/c86e373f.jpg?v=p1-12121211&quot;) 70% 0%/cover no-repeat;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)">
+        <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.65) 100%)"></div>
+        <div style="position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(255,255,255,.95);display:flex;align-items:center;justify-content:center;animation:glow 2.2s ease-in-out infinite"><svg width="22" height="22" sc-camel-view-box="0 0 24 24" fill="#F0306E" aria-hidden="true"><path d="M7 4l14 8-14 8z"></path></svg></div>
+        <div style="position:absolute;left:14px;bottom:12px;font:700 12px/1 Mulish, sans-serif;letter-spacing:.06em">{{vidLabel}}</div>
+      </button>
+      <sc-if value="{{vidOn}}" hint-placeholder-val="{{false}}"><video src="media/26f294b3.mp4?v=p1-12121211" poster="img/c86e373f.jpg?v=p1-12121211" autoplay="" controls="" playsinline="" preload="auto" aria-label="2.2 · 9 Core Silhouettes lesson video" style="position:absolute;left:24px;right:24px;top:150px;width:calc(100% - 48px);height:210px;border-radius:20px;background:#000;object-fit:cover;display:block;z-index:2"></video></sc-if>
+      <div style="position:absolute;left:24px;right:24px;top:384px">
+        <div style="font:800 11px/1 Mulish, sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#FFE0EB;display:flex;align-items:center;gap:10px">{{L.idea}}<button type="button" sc-camel-on-click="{{sayObs}}" aria-label="{{L.listen}}" style="all:unset;cursor:pointer;width:28px;height:28px;margin:-8px 0;border-radius:50%;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center"><svg width="14" height="14" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="#FFFFFF"></path><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"></path></svg></button></div>
+        <div style="margin-top:8px;font:700 22px/1.25 Roboto, sans-serif">{{L.ideaA}} <span style="text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px">{{L.ideaB}}</span> {{L.amp}} <span style="text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px">{{L.ideaC}}</span>{{L.ideaD}}</div>
+        <div style="display:flex;gap:8px;margin-top:16px">
+          <div style="flex:1;height:54px;border-radius:14px;background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center;gap:8px;font:800 13px/1 Mulish, sans-serif"><span style="font-size:18px">■</span>{{L.sq}}</div>
+          <div style="flex:1;height:54px;border-radius:14px;background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center;gap:8px;font:800 13px/1 Mulish, sans-serif"><span style="font-size:18px">●</span>{{L.ro}}</div>
+          <div style="flex:1;height:54px;border-radius:14px;background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center;gap:8px;font:800 13px/1 Mulish, sans-serif"><span style="font-size:18px">▲</span>{{L.tri}}</div>
+        </div>
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- ===== CARD 2 · THE ELEVATION ARC ===== -->
+  <sc-if value="{{isArc}}" hint-placeholder-val="{{false}}">
+  <div class="{{cardCls}}" style="position:absolute;left:16px;right:16px;top:96px;height:600px;border-radius:30px;overflow:hidden;background:radial-gradient(120% 80% at 30% 40%, #1C1C20 0%, #0B0B0D 60%, #050506 100%);box-shadow:0 30px 60px rgba(0,0,0,.5), inset 0 0 0 1px rgba(255,255,255,.08)">
+    <div style="position:relative;padding:24px 24px 0">
+      <div style="display:flex;justify-content:space-between;align-items:center"><div class="kick" style="color:#DA1F26">{{L.arcK}}</div><div class="kick" style="font-size:10px;opacity:.55">{{nFound}}/3 {{L.found}}</div></div>
+      <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-top:14px">
+        <div style="flex:none;font:200 62px/.85 Roboto, sans-serif;letter-spacing:-.05em;{{angAnim}}">{{angle}}<span style="font-weight:100;color:#DA1F26">°</span></div>
+        <div style="flex:1;min-height:72px;font:300 14px/1.4 Roboto, sans-serif;color:rgba(255,255,255,.85)">{{tSum}}</div>
+      </div>
+      <div style="margin-top:12px;height:1px;background:linear-gradient(90deg,rgba(255,255,255,.35),rgba(255,255,255,0))"></div>
+    </div>
+    <svg sc-camel-view-box="0 0 358 340" aria-label="{{arcAria}}" role="slider" aria-valuemin="0" aria-valuemax="180" aria-valuenow="{{angle}}" sc-camel-on-pointer-down="{{arcDown}}" sc-camel-on-pointer-move="{{arcMove}}" sc-camel-on-pointer-up="{{arcUp}}" sc-camel-on-pointer-cancel="{{arcUp}}" style="position:absolute;left:8px;top:148px;width:330px;height:313px;touch-action:none;cursor:pointer">
+      <image href="img/d2cfb4f3.png?v=p1-12121211" x="-1" y="67" width="122" height="264" opacity=".55"></image>
+      <path sc-camel-d="{{wedgeNow}}" sc-camel-fill="{{tC}}" opacity=".14"></path>
+      <path d="M120 20 L120 320" stroke="rgba(255,255,255,.25)" stroke-width="1"></path>
+      <path d="M120 170 L282 170" stroke="rgba(255,255,255,.25)" stroke-width="1"></path>
+      <path d="M120 320 A150 150 0 0 0 120 20" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1"></path>
+      <sc-for list="{{ticks}}" as="tk" hint-placeholder-count="37"><g><line sc-camel-x1="{{tk.x1}}" sc-camel-y1="{{tk.y1}}" sc-camel-x2="{{tk.x2}}" sc-camel-y2="{{tk.y2}}" sc-camel-stroke="{{tk.c}}" sc-camel-stroke-width="{{tk.w}}" sc-camel-opacity="{{tk.op}}"></line></g></sc-for>
+      <text x="140" y="328" fill="#FFFFFF" font-family="Roboto, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" text-anchor="start" opacity="1">0°</text><text x="247" y="302" fill="#FFFFFF" font-family="Roboto, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" text-anchor="start" opacity="0.6">45°</text><text x="302" y="174" fill="#FFFFFF" font-family="Roboto, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" text-anchor="start" opacity="1">90°</text><text x="247" y="46" fill="#FFFFFF" font-family="Roboto, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" text-anchor="start" opacity="0.6">135°</text><text x="140" y="26" fill="#FFFFFF" font-family="Roboto, Helvetica, Arial, sans-serif" font-weight="300" font-size="12" text-anchor="start" opacity="1">180°</text><path sc-camel-d="{{sweep}}" fill="none" stroke="#DA1F26" stroke-width="2"></path>
+      <line x1="120" y1="170" sc-camel-x2="{{hx}}" sc-camel-y2="{{hy}}" stroke="#DA1F26" stroke-width="1.5"></line>
+      <circle cx="120" cy="170" r="4" fill="#DA1F26"></circle>
+      <circle sc-camel-cx="{{hx}}" sc-camel-cy="{{hy}}" r="16" fill="#0B0B0D" stroke="#FFFFFF" stroke-width="1.5"></circle>
+      <circle sc-camel-cx="{{hx}}" sc-camel-cy="{{hy}}" r="5" fill="#DA1F26"></circle>
+    </svg>
+    <div style="position:absolute;left:24px;right:24px;bottom:22px">
+      <div style="display:flex;align-items:center;gap:12px;font:500 10px/1 Roboto, sans-serif;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.6)"><span style="width:70px">{{L.weight}}</span><div style="flex:1;display:flex;gap:3px"><sc-for list="{{wSeg}}" as="g" hint-placeholder-count="20"><div style="flex:1;height:10px;background:#FFFFFF;opacity:{{g.on}}"></div></sc-for></div></div>
+      <div style="display:flex;align-items:center;gap:12px;margin-top:8px;font:500 10px/1 Roboto, sans-serif;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.6)"><span style="width:70px">{{L.move}}</span><div style="flex:1;display:flex;gap:3px"><sc-for list="{{mSeg}}" as="g" hint-placeholder-count="20"><div style="flex:1;height:10px;background:#DA1F26;opacity:{{g.on}}"></div></sc-for></div></div>
+      <div style="display:flex;margin-top:16px;border-top:1px solid rgba(255,255,255,.12)">
+        <sc-for list="{{techs}}" as="te" hint-placeholder-count="3"><button type="button" sc-camel-on-click="{{te.go}}" style="all:unset;cursor:pointer;flex:1;padding-top:10px;position:relative"><div style="position:absolute;left:0;top:-1px;height:2px;background:{{te.c}};transition:width .4s;{{te.line}}"></div><div style="font:500 11px/1 Roboto, sans-serif;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;{{te.st}}">{{te.l}} <span style="color:{{te.c}}">{{te.mark}}</span></div><div style="margin-top:5px;font:300 11px/1 Roboto, sans-serif;opacity:.5">{{te.r}}</div></button></sc-for>
+      </div>
+    </div>
+  </div>
+
+  </sc-if>
+
+  <!-- ===== CARD 3 · NINE-SILHOUETTE LAB (collect all 9) ===== -->
+  <sc-if value="{{isLab}}" hint-placeholder-val="{{false}}">
+    <div class="{{cardCls}}" style="position:absolute;left:16px;right:16px;top:96px;height:600px;border-radius:30px;overflow:hidden;background:radial-gradient(130% 100% at 50% 20%, #3A3A44 0%, #1E1E24 60%, #0E0E12 100%);box-shadow:0 30px 60px rgba(0,0,0,.45)">
+      <div aria-hidden="true" style="position:absolute;right:-10px;top:-40px;font:900 260px/1 Roboto, sans-serif;color:rgba(255,255,255,.06);letter-spacing:-.06em">03</div>
+      <div style="position:relative;padding:22px 20px 0;display:flex;align-items:flex-end;justify-content:space-between">
+        <div>
+          <div style="font:800 11px/1 Mulish, sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#FF8FB3">{{L.labK}}</div>
+          <div style="margin-top:8px;font:900 26px/1.05 Roboto, sans-serif">{{L.labT}}</div>
+        </div>
+        <div style="text-align:right"><div style="font:900 30px/1 Roboto, sans-serif;{{colAnim}}">{{nGot}}<span style="opacity:.4">/9</span></div><div style="font:800 10px/1.2 Mulish, sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.6">{{L.collected}}</div></div>
+      </div>
+      <div style="position:relative;margin:14px 16px 0 16px;display:grid;grid-template-columns:22px repeat(3,minmax(0,1fr));gap:6px;align-items:center">
+        <div></div>
+        <div style="text-align:center;font:800 11px/1 Mulish, sans-serif;opacity:.7">■ {{L.sq}}</div>
+        <div style="text-align:center;font:800 11px/1 Mulish, sans-serif;opacity:.7">● {{L.ro}}</div>
+        <div style="text-align:center;font:800 11px/1 Mulish, sans-serif;opacity:.7">▲ {{L.tri}}</div>
+        <sc-for list="{{rows}}" as="rw" hint-placeholder-count="3">
+          <div style="writing-mode:vertical-rl;transform:rotate(180deg);text-align:center;font:800 10px/1 Mulish, sans-serif;letter-spacing:.1em;text-transform:uppercase;color:{{rw.c}}">{{rw.l}}</div>
+          <sc-for list="{{rw.cells}}" as="ce" hint-placeholder-count="3">
+            <button type="button" class="tile" sc-camel-on-click="{{ce.pick}}" aria-label="{{ce.aria}}" aria-pressed="{{ce.pressed}}">
+              <div class="in" style="{{ce.rot}}">
+                <div class="f" style="background:linear-gradient(145deg,#2C2C34,#17171C);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center"><span style="font:900 26px/1 Roboto, sans-serif;color:rgba(255,255,255,.22)">{{ce.sym}}</span></div>
+                <div class="b" style="box-shadow:{{ce.ring}}"><img sc-camel-src="{{ce.img}}" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+              </div>
+            </button>
+          </sc-for>
+        </sc-for>
+      </div>
+      <div style="position:absolute;left:16px;right:16px;bottom:16px;min-height:96px;border-radius:18px;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1);padding:14px 16px;box-sizing:border-box">
+        <sc-if value="{{hasSel}}" hint-placeholder-val="{{true}}">
+          <div style="display:flex;align-items:baseline;justify-content:space-between"><div style="font:900 20px/1.1 Roboto, sans-serif">{{selTitle}}</div><div style="font:800 12px/1 Mulish, sans-serif;color:{{selCol}}">{{selRange}}</div></div>
+          <div style="margin-top:6px;font:600 13px/1.4 Mulish, sans-serif;opacity:.85">{{selWhere}}</div>
+        </sc-if>
+        <sc-if value="{{noSel}}" hint-placeholder-val="{{false}}"><div style="font:700 14px/1.4 Mulish, sans-serif;opacity:.8">{{L.flipA}} <b>{{L.flipB}}</b>{{L.flipC}}<b>{{L.flipD}}</b>{{L.flipE}}</div></sc-if>
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- ===== CARDS 4–6 · LINES / GRADUATION / LAYERS (one template) ===== -->
+  <sc-if value="{{isTech}}" hint-placeholder-val="{{false}}">
+    <div class="{{cardCls}}" style="position:absolute;left:16px;right:16px;top:96px;height:600px;border-radius:30px;overflow:hidden;background:{{tBg}};box-shadow:0 30px 60px rgba(0,0,0,.45)">
+      <div aria-hidden="true" style="position:absolute;right:-10px;top:-40px;font:900 260px/1 Roboto, sans-serif;color:rgba(255,255,255,.12);letter-spacing:-.06em">{{tNum}}</div>
+      <div style="position:relative;padding:26px 24px 0">
+        <div style="font:800 11px/1 Mulish, sans-serif;letter-spacing:.2em;text-transform:uppercase;opacity:.85">{{L.explore}} · {{tN}}</div>
+        <h2 style="margin:10px 0 0;font:900 44px/1 Roboto, sans-serif;letter-spacing:-.02em">{{tN}}</h2>
+      </div>
+      <div style="position:absolute;right:20px;top:20px;padding:7px 11px;border-radius:999px;background:rgba(255,255,255,.22);font:800 12px/1 Mulish, sans-serif;white-space:nowrap">{{tRange}}</div>
+      <div style="position:relative;padding:0 24px">
+        <div style="margin-top:6px;font:700 15px/1.3 Mulish, sans-serif;opacity:.92">{{tSub}}</div>
+      </div>
+      <div role="group" aria-label="Shapes" style="position:absolute;left:24px;right:24px;top:132px;display:flex;gap:6px">
+        <sc-for list="{{tTabs}}" as="tb" hint-placeholder-count="3"><button type="button" sc-camel-on-click="{{tb.pick}}" aria-pressed="{{tb.pressed}}" style="all:unset;cursor:pointer;flex:1;height:40px;border-radius:999px;display:flex;align-items:center;justify-content:center;gap:4px;white-space:nowrap;font:800 {{L.tabFs}}/1 Mulish, sans-serif;{{tb.st}}">{{tb.sym}} {{tb.l}}<span style="font-size:11px;opacity:{{tb.dot}}">✓</span></button></sc-for>
+      </div>
+      <div style="position:absolute;left:24px;right:24px;top:186px;height:236px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px">
+        <div style="border-radius:18px;background:#FFFFFF;display:flex;align-items:center;justify-content:center;overflow:hidden;{{tPop}}"><img sc-camel-src="{{tDiag}}" alt="{{tDiagAlt}}" style="max-width:100%;max-height:224px;display:block"></div>
+        <div style="border-radius:18px;overflow:hidden;background:#FFFFFF;{{tPop}}"><img sc-camel-src="{{tModel}}" alt="{{tModelAlt}}" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+      </div>
+      <div style="position:absolute;left:16px;right:16px;bottom:16px;min-height:132px;box-sizing:border-box;border-radius:20px;background:rgba(0,0,0,.2);padding:16px 18px">
+        <div style="display:flex;align-items:baseline;justify-content:space-between"><div style="font:900 20px/1.1 Roboto, sans-serif">{{tTitle}}</div><div style="font:800 11px/1 Mulish, sans-serif;letter-spacing:.1em;text-transform:uppercase;opacity:.8">{{tCount}}/3 {{L.seen}}</div></div>
+        <div style="margin-top:8px;font:600 14px/1.45 Mulish, sans-serif;opacity:.95">{{tWhere}}</div>
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- ===== CARD 7 · 3 × 3 = 9 ===== -->
+  <sc-if value="{{isNine}}" hint-placeholder-val="{{false}}">
+    <div class="{{cardCls}}" style="position:absolute;left:16px;right:16px;top:96px;height:600px;border-radius:30px;overflow:hidden;background:radial-gradient(130% 100% at 50% 20%, #3A3A44 0%, #1E1E24 60%, #0E0E12 100%);box-shadow:0 30px 60px rgba(0,0,0,.45)">
+      <div style="position:relative;padding:26px 18px 0">
+        <div style="font:800 11px/1 Mulish, sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#FF8FB3">{{L.nineK}}</div>
+        <div style="margin-top:16px;display:flex;align-items:center;justify-content:space-between">
+          <div style="width:80px;height:80px;border-radius:16px;background:rgba(255,255,255,.08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;animation:rise .5s .1s both"><div style="font:900 18px/1 Roboto, sans-serif;letter-spacing:.1em">■●▲</div><div style="font:800 11px/1 Mulish, sans-serif;opacity:.75">{{L.shapes3}}</div></div>
+          <div style="font:900 26px/1 Roboto, sans-serif;opacity:.5">×</div>
+          <div style="width:80px;height:80px;border-radius:16px;background:rgba(255,255,255,.08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;animation:rise .5s .3s both"><div style="display:flex;gap:5px"><span style="width:14px;height:14px;border-radius:50%;background:#EE4B2B"></span><span style="width:14px;height:14px;border-radius:50%;background:#D4A92A"></span><span style="width:14px;height:14px;border-radius:50%;background:#7B6CF0"></span></div><div style="font:800 11px/1 Mulish, sans-serif;opacity:.75">{{L.elev3}}</div></div>
+          <div style="font:900 26px/1 Roboto, sans-serif;opacity:.5">=</div>
+          <div style="width:76px;height:80px;border-radius:16px;background:radial-gradient(130% 100% at 50% 30%, #FF7AA8 0%, #F0306E 52%, #9A0F48 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;animation:rise .5s .55s both"><div style="font:900 40px/1 Roboto, sans-serif">9</div><div style="font:800 10px/1 Mulish, sans-serif;opacity:.9">{{L.sils}}</div></div>
+        </div>
+      </div>
+      <div style="position:absolute;left:16px;right:16px;top:150px;height:292px;border-radius:20px;background:transparent;overflow:hidden;display:flex;align-items:center;justify-content:center"><img src="img/aa8c2037.jpg?v=p1-12121211" alt="MAhD diagram of the 9 core silhouettes: Square, Round and Triangle across; Lines, Graduation and Layers down" style="max-width:100%;max-height:100%;display:block"></div>
+      <div style="position:absolute;left:24px;right:24px;bottom:24px">
+        <div style="font:900 24px/1.15 Roboto, sans-serif">{{L.notNine}}</div>
+        <div style="margin-top:6px;font:700 16px/1.4 Mulish, sans-serif;opacity:.85">{{L.nineD}}</div>
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- ===== CARD 8 · WHERE EACH TECHNIQUE LIVES ===== -->
+  <sc-if value="{{isWhere}}" hint-placeholder-val="{{false}}">
+    <div class="{{cardCls}}" style="position:absolute;left:16px;right:16px;top:96px;height:600px;border-radius:30px;overflow:hidden;background:{{wBg}};transition:background .5s ease;box-shadow:0 30px 60px rgba(0,0,0,.45)">
+      <div style="position:relative;padding:26px 24px 0">
+        <div style="font:800 11px/1 Mulish, sans-serif;letter-spacing:.2em;text-transform:uppercase;opacity:.85">{{L.whereK}}</div>
+        <h2 style="margin:10px 0 0;font:900 30px/1.05 Roboto, sans-serif;letter-spacing:-.01em">{{L.whereT}}</h2>
+      </div>
+      <div role="group" aria-label="Techniques" style="position:absolute;left:24px;right:24px;top:120px;display:flex;gap:6px">
+        <sc-for list="{{wTabs}}" as="wb" hint-placeholder-count="3"><button type="button" sc-camel-on-click="{{wb.pick}}" aria-pressed="{{wb.pressed}}" style="all:unset;cursor:pointer;flex:1;height:38px;border-radius:999px;display:flex;align-items:center;justify-content:center;gap:4px;white-space:nowrap;font:800 {{L.tabFs}}/1 Mulish, sans-serif;{{wb.st}}">{{wb.l}}<span style="font-size:11px;opacity:{{wb.dot}}">✓</span></button></sc-for>
+      </div>
+      <div style="position:absolute;left:24px;right:24px;top:166px;height:{{wImgH}};border-radius:18px;background:#FFFFFF;overflow:hidden;transition:height .35s ease"><div style="position:relative;height:100%;aspect-ratio:645/572;margin:0 auto"><img sc-camel-src="{{wImg}}" alt="{{wAlt}}" style="width:100%;height:100%;object-fit:contain;display:block">
+        <sc-if value="{{wIsLines}}" hint-placeholder-val="{{false}}"><svg sc-camel-view-box="0 0 645 572" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none">
+          <line class="dropline" x1="245" y1="269" x2="245" y2="510" stroke="#EE2B1E" stroke-width="10" stroke-linecap="round"></line>
+          <text x="214" y="280" fill="#EE2B1E" font-family="Roboto, Helvetica, Arial, sans-serif" font-weight="900" font-size="34">×</text>
+          <line x1="440" y1="538" x2="302" y2="538" stroke="#EE2B1E" stroke-width="4"></line>
+          <path d="M300 538 L318 528 L318 548 Z" fill="#EE2B1E"></path>
+        </svg>
+        <div style="position:absolute;left:69.5%;top:94%;transform:translateY(-50%);font:700 15px/1 Roboto, sans-serif;color:#EE2B1E;pointer-events:none">{{wLinesLabel}}</div></sc-if><sc-if value="{{wIsGrad}}" hint-placeholder-val="{{false}}"><svg sc-camel-view-box="0 0 645 572" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"><path class="arcline" sc-camel-path-length="100" d="M492.6 303.8 A250 250 0 0 1 313.9 509.3" fill="none" stroke="#EE2B1E" stroke-width="7" stroke-linecap="round"></path><path class="archead" d="M296.6 514.3 L316.7 518.9 L311.1 499.7 Z" fill="#EE2B1E"></path></svg></sc-if><sc-if value="{{wIsLay}}" hint-placeholder-val="{{false}}"><svg sc-camel-view-box="0 0 645 572" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none"><path class="arcline" sc-camel-path-length="100" d="M492.6 234.2 A250 250 0 0 0 313.9 28.7" fill="none" stroke="#EE2B1E" stroke-width="7" stroke-linecap="round"></path><path class="archead" d="M296.6 23.7 L316.7 19.1 L311.1 38.3 Z" fill="#EE2B1E"></path></svg></sc-if></div></div>
+      <div style="position:absolute;left:24px;right:24px;top:{{wInfoTop}};transition:top .35s ease">
+        <div style="display:flex;align-items:baseline;justify-content:space-between"><div style="font:900 22px/1.1 Roboto, sans-serif">{{wName}}</div><div style="font:800 13px/1 Mulish, sans-serif;opacity:.9">{{wRange}}</div></div>
+        <div style="margin-top:6px;font:600 14px/1.4 Mulish, sans-serif;opacity:.95">{{wWhere}}</div>
+        <sc-for list="{{wDirs}}" as="d" hint-placeholder-count="0"><div style="margin-top:6px;display:flex;gap:8px;font:600 13px/1.35 Mulish, sans-serif"><b style="flex:0 0 74px">{{d.shape}}</b><span style="opacity:.92">{{d.text}}</span></div></sc-for>
+      </div>
+      <div style="position:absolute;left:16px;right:16px;bottom:16px;border-radius:16px;background:rgba(0,0,0,.22);padding:10px 14px;display:flex;gap:10px;align-items:center">
+        <div style="flex:0 0 24px;height:24px;border-radius:50%;background:#FFFFFF;color:#26060A;font:900 14px/24px Roboto, sans-serif;text-align:center">!</div>
+        <div style="font:700 12px/1.4 Mulish, sans-serif">{{L.tilt}}</div>
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- ===== CARD 9 · KNOWLEDGE CHECK ===== -->
+  <sc-if value="{{isQuiz}}" hint-placeholder-val="{{false}}">
+    <div class="{{cardCls}}" style="position:absolute;left:16px;right:16px;top:96px;height:600px;border-radius:30px;overflow:hidden;background:radial-gradient(130% 100% at 50% 20%, #3B3F6E 0%, #1F2242 60%, #0D0F22 100%);box-shadow:0 30px 60px rgba(0,0,0,.45)">
+      <div style="position:relative;padding:26px 22px 0">
+        <div style="display:flex;align-items:center;justify-content:space-between"><div style="font:800 11px/1 Mulish, sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#B9BFFF">{{L.kcK}}</div><div style="font:800 11px/1 Mulish, sans-serif;opacity:.7">{{qHead}}</div></div>
+        <div style="display:flex;gap:4px;margin-top:12px"><sc-for list="{{qBars}}" as="qb" hint-placeholder-count="7"><div style="flex:1;height:6px;border-radius:3px;background:{{qb.c}}"></div></sc-for></div>
+      </div>
+      <sc-if value="{{inQuiz}}" hint-placeholder-val="{{true}}">
+        <div style="position:absolute;left:22px;right:22px;top:76px">
+          <div style="font:800 10px/1 Mulish, sans-serif;letter-spacing:.2em;color:#B9BFFF">{{qKind}}</div>
+          <div style="margin-top:8px;font:700 20px/1.25 Roboto, sans-serif">{{qPrompt}}</div>
+        </div>
+        <div style="position:absolute;left:16px;right:16px;top:196px;display:flex;flex-direction:column;gap:8px">
+          <sc-for list="{{qOpts}}" as="o" hint-placeholder-count="3"><button type="button" sc-camel-on-click="{{o.pick}}" style="all:unset;cursor:pointer;min-height:52px;box-sizing:border-box;border-radius:16px;padding:12px 16px;display:flex;align-items:center;gap:12px;font:700 14px/1.3 Mulish, sans-serif;{{o.st}}"><span style="flex:0 0 26px;height:26px;border-radius:50%;text-align:center;font:900 12px/26px Roboto, sans-serif;{{o.badge}}">{{o.mark}}</span>{{o.text}}</button></sc-for>
+        </div>
+        <sc-if value="{{answered}}" hint-placeholder-val="{{false}}">
+          <div style="position:absolute;left:16px;right:16px;bottom:16px;border-radius:20px;background:{{fbBg}};color:#14162A;padding:14px 16px;animation:rise .4s both">
+            <div style="font:900 16px/1.1 Roboto, sans-serif">{{verdict}}</div>
+            <div style="margin-top:6px;font:600 13px/1.4 Mulish, sans-serif">{{qWhy}}</div>
+            <button type="button" sc-camel-on-click="{{qAct}}" style="all:unset;cursor:pointer;display:block;width:100%;margin-top:10px;height:44px;border-radius:999px;background:#14162A;color:#FFFFFF;text-align:center;font:800 14px/44px Mulish, sans-serif">{{qActLabel}}</button>
+          </div>
+        </sc-if>
+      </sc-if>
+      <sc-if value="{{quizDone}}" hint-placeholder-val="{{false}}">
+        <div style="position:absolute;left:22px;right:22px;top:92px;text-align:center">
+          <div style="font:800 11px/1 Mulish, sans-serif;letter-spacing:.2em;text-transform:uppercase;opacity:.7">{{L.firstTry}}</div>
+          <div style="margin-top:8px;font:900 96px/1 Roboto, sans-serif;letter-spacing:-.04em;animation:pop .6s ease">{{score}}<span style="opacity:.35;font-size:48px">/7</span></div>
+          <div style="margin-top:12px;font:600 15px/1.45 Mulish, sans-serif;opacity:.9">{{qSummary}}</div>
+        </div>
+        <div style="position:absolute;left:16px;right:16px;bottom:16px;display:flex;flex-direction:column;gap:8px">
+          <sc-for list="{{review}}" as="rv" hint-placeholder-count="0"><button type="button" sc-camel-on-click="{{rv.go}}" style="all:unset;cursor:pointer;height:50px;border-radius:16px;background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1px rgba(255,255,255,.2);padding:0 16px;display:flex;align-items:center;justify-content:space-between;font:800 14px/1 Mulish, sans-serif">{{rv.l}}<span>→</span></button></sc-for>
+          <sc-if value="{{revOn}}" hint-placeholder-val="{{false}}"><button type="button" sc-camel-on-click="{{startRev}}" style="all:unset;cursor:pointer;height:52px;border-radius:999px;background:#FFFFFF;color:#9A0F48;text-align:center;font:900 14px/52px Mulish, sans-serif;letter-spacing:.04em;text-transform:uppercase">{{revLbl}}</button></sc-if>
+          <button type="button" sc-camel-on-click="{{qRestart}}" style="all:unset;cursor:pointer;height:50px;border-radius:999px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.5);text-align:center;font:800 14px/50px Mulish, sans-serif">{{L.retake}}</button>
+        </div>
+      </sc-if>
+      <sc-if value="{{partyOn}}" hint-placeholder-val="{{false}}"><div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;z-index:5">
+        <span class="pty" style="left:18%;--dx:-40px;animation-delay:0s">🥳</span><span class="pty" style="left:42%;--dx:10px;animation-delay:.06s">🎉</span><span class="pty" style="left:66%;--dx:46px;animation-delay:.12s">🎊</span><span class="pty" style="left:30%;--dx:-70px;animation-delay:.18s">✨</span><span class="pty" style="left:56%;--dx:70px;animation-delay:.1s">🎉</span><span class="pty" style="left:80%;--dx:20px;animation-delay:.22s">🥳</span><span class="pty" style="left:8%;--dx:30px;animation-delay:.26s">🎊</span>
+        <div style="position:absolute;left:0;right:0;top:40%;text-align:center;font:900 56px/1 Roboto, sans-serif;color:#FFFFFF;text-shadow:0 6px 24px rgba(0,0,0,.35);animation:tada .9s cubic-bezier(.2,1.4,.4,1) both">TA-DA!</div>
+      </div></sc-if>
+    </div>
+  </sc-if>
+
+  <!-- ===== CARD 10 · RECAP ===== -->
+  <sc-if value="{{isRecap}}" hint-placeholder-val="{{false}}">
+    <div class="{{cardCls}}" style="position:absolute;left:16px;right:16px;top:96px;height:600px;border-radius:30px;overflow:hidden;background:radial-gradient(130% 100% at 50% 30%, #FF7AA8 0%, #F0306E 52%, #9A0F48 100%);box-shadow:0 30px 60px rgba(0,0,0,.45)">
+      <div style="position:relative;padding:26px 22px 0">
+        <div style="font:800 11px/1 Mulish, sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#FFE0EB">{{L.recapK}}</div>
+        <h2 style="margin:10px 0 0;font:900 26px/1.1 Roboto, sans-serif">{{L.recapT}}</h2>
+      </div>
+      <div style="position:absolute;left:14px;right:14px;top:112px;display:flex;flex-direction:column;gap:6px">
+        <sc-for list="{{checks}}" as="c" hint-placeholder-count="6"><button type="button" sc-camel-on-click="{{c.pick}}" aria-pressed="{{c.pressed}}" style="all:unset;cursor:pointer;min-height:62px;box-sizing:border-box;border-radius:16px;padding:10px 14px;display:flex;align-items:center;gap:12px;font:700 13px/1.35 Mulish, sans-serif;{{c.st}}"><span style="flex:0 0 26px;height:26px;border-radius:8px;text-align:center;font:900 15px/26px Roboto, sans-serif;{{c.box}}">{{c.mark}}</span>{{c.text}}</button></sc-for>
+      </div>
+      <div style="position:absolute;left:22px;right:22px;bottom:18px;font:800 12px/1.3 Mulish, sans-serif;color:#FFE0EB">{{doneHint}}</div>
+    </div>
+  </sc-if>
+
+  <!-- ===== REWARD · CARD GOES BACK INTO THE WALLET ===== -->
+  <sc-if value="{{isDone}}" hint-placeholder-val="{{false}}">
+<sc-if value="{{partyOn}}" hint-placeholder-val="{{false}}"><div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;z-index:5">
+        <span class="pty" style="left:18%;--dx:-40px;animation-delay:0s">🥳</span><span class="pty" style="left:42%;--dx:10px;animation-delay:.06s">🎉</span><span class="pty" style="left:66%;--dx:46px;animation-delay:.12s">🎊</span><span class="pty" style="left:30%;--dx:-70px;animation-delay:.18s">✨</span><span class="pty" style="left:56%;--dx:70px;animation-delay:.1s">🎉</span><span class="pty" style="left:80%;--dx:20px;animation-delay:.22s">🥳</span><span class="pty" style="left:8%;--dx:30px;animation-delay:.26s">🎊</span>
+        <div style="position:absolute;left:0;right:0;top:40%;text-align:center;font:900 56px/1 Roboto, sans-serif;color:#FFFFFF;text-shadow:0 6px 24px rgba(0,0,0,.35);animation:tada .9s cubic-bezier(.2,1.4,.4,1) both">🎉</div>
+      </div></sc-if>
+    <div style="position:absolute;left:0;right:0;top:92px;text-align:center">
+      <div style="font:800 11px/1 Mulish, sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#FFD08A">{{rwDoneK}}</div>
+      <sc-if value="{{rwComplete}}" hint-placeholder-val="{{true}}"><div style="margin-top:10px;font:900 34px/1.05 Roboto, sans-serif">{{L.dt1}}<br>{{L.dt2}}</div></sc-if><sc-if value="{{rwNot}}" hint-placeholder-val="{{false}}"><div style="margin-top:10px;font:900 34px/1.05 Roboto, sans-serif">{{rwAlmost}}</div></sc-if>
+      <div style="margin-top:10px;display:inline-flex;align-items:center;gap:6px;font:800 13px/1 Mulish, sans-serif;color:#FFD08A"><svg width="14" height="14" sc-camel-view-box="0 0 24 24" fill="#FFD08A" aria-hidden="true"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"></path></svg>{{pts}} / {{rwMax}}</div>
+      <div style="margin-top:10px;font:700 13px/1 Mulish, sans-serif;opacity:.8">{{L.kc}} · {{score}}/7 {{L.first}}</div>
+    </div>
+    <!-- wallet pocket -->
+    <div style="position:absolute;left:20px;right:20px;top:300px;height:360px">
+      <div style="position:absolute;left:14px;right:14px;top:0;height:200px;border-radius:24px;background:radial-gradient(130% 100% at 50% 30%, #FF7AA8 0%, #F0306E 52%, #9A0F48 100%);animation:slidein .8s cubic-bezier(.2,.9,.3,1.05) both;box-shadow:0 18px 40px rgba(0,0,0,.5)">
+        <div style="position:absolute;left:18px;top:16px;font:800 10px/1 Mulish, sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#FFE0EB">{{L.pk}}</div>
+        <div style="position:absolute;left:18px;top:32px;font:900 24px/1.05 Roboto, sans-serif">{{L.pt}}</div>
+        <div style="position:absolute;right:18px;top:66px;opacity:{{rwStampOp}}"><div style="padding:7px 12px;border:3px solid #FFFFFF;border-radius:8px;font:900 14px/1 Roboto, sans-serif;letter-spacing:.12em;animation:stamp .5s .75s both">{{rwStamp}}</div></div>
+      </div>
+      <sc-if value="{{rwComplete}}" hint-placeholder-val="{{true}}"><a href="ContentsWalletColor.dc.html" style="position:absolute;left:0;right:0;top:118px;height:220px;border-radius:26px;text-decoration:none;color:#FFFFFF;background:radial-gradient(130% 100% at 50% 30%, #8EE0BE 0%, #3F9478 52%, #18493E 100%);box-shadow:0 -10px 30px rgba(0,0,0,.35), 0 0 40px rgba(142,224,190,.35);animation:lift2 2.4s 1.3s ease-in-out infinite">
+        <div aria-hidden="true" style="position:absolute;right:6px;top:-20px;font:900 150px/1 Roboto, sans-serif;color:rgba(255,255,255,.16)">3.0</div>
+        <div style="position:absolute;left:20px;top:22px;font:800 10px/1 Mulish, sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#D9FFF0">{{rwRec}} · 3.0</div>
+        <div style="position:absolute;left:20px;top:40px;font:900 28px/1.05 Roboto, sans-serif">{{L.nt1}}<br>{{L.nt2}}</div>
+        <div style="position:absolute;left:20px;bottom:22px;font:700 14px/1.35 Mulish, sans-serif;max-width:230px;color:#D9FFF0">{{L.ntease}}</div>
+        <div style="position:absolute;right:18px;bottom:18px;width:48px;height:48px;border-radius:50%;background:#FFFFFF;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#1F5E4C" stroke-width="2.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></div>
+      </a></sc-if><sc-if value="{{rwNot}}" hint-placeholder-val="{{false}}"><div style="position:absolute;left:0;right:0;top:118px;height:220px;border-radius:26px;background:radial-gradient(130% 100% at 50% 30%, #8E8A9A 0%, #4E4A5C 55%, #24202E 100%);box-shadow:0 -10px 30px rgba(0,0,0,.35);color:#FFFFFF;padding:24px 20px;box-sizing:border-box"><div style="font:800 10px/1.3 Mulish, sans-serif;letter-spacing:.2em;text-transform:uppercase;opacity:.9">{{rwLeft}}</div><button type="button" sc-camel-on-click="{{startRev}}" style="all:unset;cursor:pointer;position:absolute;left:20px;right:20px;bottom:22px;height:54px;border-radius:999px;background:#FFFFFF;color:#24202E;text-align:center;font:900 14px/54px Mulish, sans-serif;letter-spacing:.04em;text-transform:uppercase">{{rwReview}}</button></div></sc-if>
+    </div>
+    <div style="position:absolute;left:24px;right:24px;bottom:28px;display:flex;gap:10px">
+      <button type="button" sc-camel-on-click="{{restart}}" style="all:unset;cursor:pointer;flex:1;height:52px;border-radius:999px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.5);text-align:center;font:800 14px/52px Mulish, sans-serif">{{L.replay}}</button>
+      <a href="ContentsWalletColor.dc.html" style="flex:1;height:52px;border-radius:999px;background:#FFFFFF;color:#26060A;text-decoration:none;text-align:center;font:800 14px/52px Mulish, sans-serif">{{L.back}}</a>
+    </div>
+  </sc-if>
+
+  <!-- next-card peek: the hook that pulls the student forward -->
+  <sc-if value="{{showPeek}}" hint-placeholder-val="{{true}}">
+    <button type="button" sc-camel-on-click="{{next}}" sc-camel-on-pointer-down="{{pkDown}}" sc-camel-on-pointer-up="{{pkUp}}" disabled="{{peekLocked}}" aria-label="{{peekAria}}" style="all:unset;position:absolute;left:16px;right:16px;bottom:0;height:126px;border-radius:26px 26px 0 0;overflow:hidden;cursor:pointer;background:{{peekBg}};box-shadow:0 -14px 30px rgba(0,0,0,.4);{{peekAnim}};touch-action:none">
+      <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.25))"></div>
+      <div style="position:absolute;left:50%;top:9px;width:40px;height:4px;margin-left:-20px;border-radius:2px;background:rgba(255,255,255,.6)"></div>
+      <div style="position:absolute;left:22px;right:80px;top:26px">
+        <div style="font:800 10px/1 Mulish, sans-serif;letter-spacing:.2em;text-transform:uppercase;opacity:.85">{{peekKicker}}</div>
+        <div style="margin-top:6px;font:900 22px/1.05 Roboto, sans-serif;filter:{{peekBlur}}">{{peekTitle}}</div>
+        <div style="margin-top:6px;font:700 13px/1.3 Mulish, sans-serif;opacity:.9">{{peekTease}}</div>
+      </div>
+      <div style="position:absolute;right:20px;top:34px;width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;{{peekBtn}}">
+        <sc-if value="{{peekOpen}}" hint-placeholder-val="{{true}}"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#26060A" stroke-width="2.6" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"></path></svg></sc-if>
+        <sc-if value="{{peekLocked}}" hint-placeholder-val="{{false}}"><svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg></sc-if>
+      </div>
+    </button>
+  </sc-if>
+
+  <!-- tap the left edge to go back -->
+  <sc-if value="{{canBack}}" hint-placeholder-val="{{false}}"><button type="button" sc-camel-on-click="{{back}}" aria-label="Previous card" style="all:unset;position:absolute;left:0;top:96px;width:14px;height:600px;cursor:w-resize;z-index:15"></button></sc-if>
+
+  <!-- tap the right edge to go forward (story style) -->
+  <sc-if value="{{peekOpen}}" hint-placeholder-val="{{true}}"><button type="button" sc-camel-on-click="{{next}}" aria-label="Next card" style="all:unset;position:absolute;right:0;top:96px;width:14px;height:600px;cursor:e-resize;z-index:15"></button></sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
+var XL = {"vi": {"Lines": "Đường cắt", "Held down at 0°. Maximum weight & bulk — no interior movement.": "Kéo xuống ở 0°. Khối lượng và độ dày tối đa — phần trong không chuyển động.", "Graduation": "Tạo khối", "Held out less than 90°. Condensed weight — the interior is discouraged from moving.": "Kéo ra dưới 90°. Khối lượng dồn nén — phần trong bị hạn chế chuyển động.", "Layers": "Tầng", "Held out 90° or greater. Removes weight — the interior is encouraged to move.": "Kéo ra từ 90° trở lên. Giảm khối lượng — phần trong được khuyến khích chuyển động.", "Square": "Vuông", "Round": "Tròn", "Triangle": "Tam giác", "< 90°": "< 90°", "90°+": "90°+", "Layers happen outside to create the silhouette. Direct the hair up and out.": "Tầng diễn ra ở bên ngoài để tạo dáng tóc. Hướng tóc lên trên và ra ngoài.", "Layers happen outside to create the silhouette. Direct the hair straight out.": "Tầng diễn ra ở bên ngoài để tạo dáng tóc. Hướng tóc thẳng ra ngoài.", "Layers happen outside to create the silhouette. Direct the hair straight out to a diagonal line.": "Tầng diễn ra ở bên ngoài để tạo dáng tóc. Hướng tóc thẳng ra ngoài theo một đường chéo.", " (collected)": " (đã thu thập)", ". ": ". ", "3 basic Line Shapes": "3 hình dạng cơ bản của đường cắt", "A square line, happening in the perimeter. Think of a bob — your one-length line.": "Một đường cắt vuông, diễn ra ở đường viền ngoài. Hãy nghĩ đến kiểu bob — đường cắt một độ dài của bạn.", "A round line, happening in the perimeter. Think of a bob — your one-length line.": "Một đường cắt tròn, diễn ra ở đường viền ngoài. Hãy nghĩ đến kiểu bob — đường cắt một độ dài của bạn.", "A triangular line, happening in the perimeter. Think of a bob — your one-length line.": "Một đường cắt tam giác, diễn ra ở đường viền ngoài. Hãy nghĩ đến kiểu bob — đường cắt một độ dài của bạn.", "3 basic Graduation Shapes": "3 hình dạng cơ bản của tạo khối", "Less than 90°": "Dưới 90°", "Square graduation happens a little in the interior.": "Tạo khối vuông diễn ra một chút ở phần trong.", "Round graduation happens a little in the interior.": "Tạo khối tròn diễn ra một chút ở phần trong.", "Triangle graduation happens a little in the interior.": "Tạo khối tam giác diễn ra một chút ở phần trong.", "3 basic Layering Shapes": "3 hình dạng cơ bản của tầng", "90° or greater": "Từ 90° trở lên", "Layers happen outside to create the silhouette. For a square, direct the hair up and out.": "Tầng diễn ra ở bên ngoài để tạo dáng tóc. Với hình vuông, hướng tóc lên trên và ra ngoài.", "Layers happen outside to create the silhouette. For round, direct the hair straight out.": "Tầng diễn ra ở bên ngoài để tạo dáng tóc. Với hình tròn, hướng tóc thẳng ra ngoài.", "Layers happen outside to create the silhouette. For a triangle, direct the hair straight out to a diagonal line.": "Tầng diễn ra ở bên ngoài để tạo dáng tóc. Với hình tam giác, hướng tóc thẳng ra ngoài theo một đường chéo.", "Lines happen in the perimeter. Think of a bob — your one-length line.": "Đường cắt diễn ra ở đường viền ngoài. Hãy nghĩ đến kiểu bob — đường cắt một độ dài của bạn.", "Graduation starts when the hair is held below 90° — around 45°. It happens a little in the interior.": "Tạo khối bắt đầu khi tóc được kéo dưới 90° — khoảng 45°. Nó diễn ra một chút ở phần trong.", "Layers live above 90°. At 180° you are definitely layering. Layers happen outside to create the silhouette.": "Tầng nằm trên 90°. Ở 180° chắc chắn bạn đang cắt tầng. Tầng diễn ra ở bên ngoài để tạo dáng tóc.", "IDENTIFY": "NHẬN DIỆN", "The hair is held down from where it lives, at 0°. Which technique is this?": "Tóc được kéo xuống từ vị trí mọc, ở 0°. Đây là kỹ thuật nào?", "Lines: held down from where it lives at 0°. The maximum amount of weight and bulk, with NO interior movement.": "Đường cắt: kéo xuống từ vị trí mọc ở 0°. Khối lượng và độ dày tối đa, phần trong KHÔNG chuyển động.", "PREDICT": "DỰ ĐOÁN", "A section is held out from where it lives at 45°. What happens to the weight?": "Một phần tóc được kéo ra từ vị trí mọc ở 45°. Khối lượng sẽ thế nào?", "Diffused — weight and bulk are removed": "Phân tán — khối lượng và độ dày được loại bỏ", "Condensed — weight and bulk are created": "Dồn nén — tạo ra khối lượng và độ dày", "Unchanged — 45° has no effect on weight": "Không đổi — 45° không ảnh hưởng đến khối lượng", "Anything held out less than 90° is Graduation. It creates weight and bulk and discourages the interior hair to move.": "Mọi phần tóc kéo ra dưới 90° đều là tạo khối. Nó tạo khối lượng, độ dày và hạn chế tóc phần trong chuyển động.", "DECIDE": "QUYẾT ĐỊNH", "Your client wants the interior hair to move and less bulk. Where does your elevation need to be?": "Khách muốn tóc phần trong chuyển động và bớt dày. Độ nâng của bạn cần ở đâu?", "At 0°": "Ở 0°", "Layers — 90° or greater — encourage the interior hair to move and remove weight and bulk.": "Tầng — từ 90° trở lên — khuyến khích tóc phần trong chuyển động và giảm khối lượng, độ dày.", "UNDERSTAND": "HIỂU", "A silhouette is made up of which two things?": "Một dáng tóc được tạo nên từ hai yếu tố nào?", "A shape and an elevation": "Một hình dạng và một độ nâng", "A length and a texture": "Một độ dài và một kết cấu", "A section and a guide": "Một phần chia và một đường hướng dẫn", "Silhouettes are made up of 3 basic Shapes (Square, Round, Triangle) and Elevation (Lines, Graduation, Layers).": "Dáng tóc được tạo nên từ 3 hình dạng cơ bản (Vuông, Tròn, Tam giác) và Độ nâng (Đường cắt, Tạo khối, Tầng).", "You have a Square · Lines silhouette. Which single change gives you Square · Layers?": "Bạn có dáng Vuông · Đường cắt. Thay đổi duy nhất nào cho bạn dáng Vuông · Tầng?", "Change the shape to Round": "Đổi hình dạng thành Tròn", "Raise the elevation to 90° or greater": "Nâng độ nâng lên từ 90° trở lên", "Lower the elevation to less than 90°": "Hạ độ nâng xuống dưới 90°", "The shape stays Square. Only the elevation moves — from 0° (Lines) to 90° or greater (Layers). One variable, a different silhouette.": "Hình dạng vẫn là Vuông. Chỉ độ nâng thay đổi — từ 0° (Đường cắt) lên từ 90° trở lên (Tầng). Một biến số, một dáng tóc khác.", "Where do layers happen?": "Tầng diễn ra ở đâu?", "In the perimeter": "Ở đường viền ngoài", "A little in the interior": "Một chút ở phần trong", "Outside, to create the silhouette": "Ở bên ngoài, để tạo dáng tóc", "Lines happen in the perimeter. Graduation happens a little in the interior. Layers happen outside to create the silhouette.": "Đường cắt diễn ra ở đường viền ngoài. Tạo khối diễn ra một chút ở phần trong. Tầng diễn ra ở bên ngoài để tạo dáng tóc.", "Your client tilts her head forward. What happens to the elevation lines?": "Khách cúi đầu về phía trước. Các đường độ nâng sẽ thế nào?", "They stay where they are": "Chúng giữ nguyên vị trí", "They tilt forward with the head": "Chúng nghiêng về trước cùng với đầu", "They no longer apply": "Chúng không còn áp dụng", "The lines are not stuck on the head. If the head tilts forward, so do these lines.": "Các đường không dính cố định trên đầu. Nếu đầu nghiêng về trước, các đường này cũng nghiêng theo.", "Practise: The Elevation Arc": "Luyện tập: Vòng cung độ nâng", "Practise: Nine-Silhouette Lab": "Luyện tập: Phòng thí nghiệm 9 dáng tóc", "9 Core Silhouettes. Silhouettes are made up of 3 basic shapes and elevation. Square. Round. Triangle.": "9 dáng tóc cốt lõi. Dáng tóc được tạo nên từ 3 hình dạng cơ bản và độ nâng. Vuông. Tròn. Tam giác.", "Understand the system. Three shapes times three elevations equals nine silhouettes. Not nine haircuts. Nine design techniques you adapt to every individual client.": "Hiểu hệ thống. Ba hình dạng nhân ba độ nâng bằng chín dáng tóc. Không phải chín kiểu tóc. Mà là chín kỹ thuật thiết kế bạn điều chỉnh cho từng khách hàng.", "Up next · Explore": "Tiếp theo · Khám phá", "The Elevation Arc": "Vòng cung độ nâng", "Why one degree changes everything.": "Vì sao một độ thay đổi tất cả.", "Nine-Silhouette Lab": "Phòng thí nghiệm 9 dáng tóc", "Three shapes × three elevations. Collect them all.": "Ba hình dạng × ba độ nâng. Thu thập tất cả.", "Find all three techniques on the arc to unlock": "Tìm cả ba kỹ thuật trên vòng cung để mở khóa", "The perimeter. Your one-length line.": "Đường viền ngoài. Đường cắt một độ dài của bạn.", "Collect all nine silhouettes to unlock": "Thu thập cả chín dáng tóc để mở khóa", "Weight, a little in the interior.": "Khối lượng, một chút ở phần trong.", "Look at all three Line shapes to unlock": "Xem cả ba hình dạng đường cắt để mở khóa", "Outside — where the silhouette is made.": "Bên ngoài — nơi tạo nên dáng tóc.", "Look at all three Graduation shapes to unlock": "Xem cả ba hình dạng tạo khối để mở khóa", "Up next · Understand": "Tiếp theo · Hiểu", "Nine techniques. Not nine haircuts.": "Chín kỹ thuật. Không phải chín kiểu tóc.", "Look at all three Layering shapes to unlock": "Xem cả ba hình dạng tầng để mở khóa", "Where each technique lives": "Mỗi kỹ thuật nằm ở đâu", "Perimeter. Interior. Outside.": "Viền ngoài. Phần trong. Bên ngoài.", "Up next · Review": "Tiếp theo · Ôn tập", "Knowledge Check": "Kiểm tra kiến thức", "7 questions. Show your Design Mindset.": "7 câu hỏi. Thể hiện tư duy thiết kế của bạn.", "Look at all three techniques to unlock": "Xem cả ba kỹ thuật để mở khóa", "Recap": "Tóm tắt", "What can you explain without looking?": "Bạn có thể giải thích điều gì mà không cần nhìn?", "Finish the knowledge check to unlock": "Hoàn thành bài kiểm tra kiến thức để mở khóa", "Finish line": "Về đích", "Close the lesson": "Kết thúc bài học", "Put this card back in your wallet.": "Cất thẻ này lại vào ví của bạn.", "Tick all six to unlock": "Đánh dấu cả sáu để mở khóa", "2.2 · 9 Core Silhouettes": "2.2 · 9 dáng tóc cốt lõi", "Observe": "Quan sát", "9 Core": "9 dáng tóc", "Silhouettes": "cốt lõi", "The idea": "Ý tưởng", "Silhouettes are made up of": "Dáng tóc được tạo nên từ", "3 basic Shapes": "3 hình dạng cơ bản", "&": "và", "Elevation": "Độ nâng", ".": ".", "Listen": "Nghe", "Explore · The Elevation Arc": "Khám phá · Vòng cung độ nâng", "found": "đã tìm", "Weight": "Khối lượng", "Movement": "Chuyển động", "Explore · The Lab": "Khám phá · Phòng thí nghiệm", "Collect all nine.": "Thu thập cả chín.", "collected": "đã thu thập", "Tap a card to flip it. Every silhouette is": "Chạm vào thẻ để lật. Mỗi dáng tóc là", "one shape": "một hình dạng", " and ": " và ", "one elevation": "một độ nâng", "Explore": "Khám phá", "seen": "đã xem", "Understand · The system": "Hiểu · Hệ thống", "3 shapes": "3 hình dạng", "3 elevations": "3 độ nâng", "silhouettes": "dáng tóc", "Not nine haircuts.": "Không phải chín kiểu tóc.", "Nine design techniques you adapt to every individual client.": "Chín kỹ thuật thiết kế bạn điều chỉnh cho từng khách hàng.", "Understand · Where it lives": "Hiểu · Nằm ở đâu", "The lines aren't stuck on the head. If the head tilts forward, so do these lines.": "Các đường không dính cố định trên đầu. Nếu đầu nghiêng về trước, các đường này cũng nghiêng theo.", "Review · Knowledge Check": "Ôn tập · Kiểm tra kiến thức", "First-try score": "Điểm lần đầu", "Retake check": "Làm lại bài kiểm tra", "Review · Recap": "Ôn tập · Tóm tắt", "Tick what you can explain without looking.": "Đánh dấu những gì bạn giải thích được mà không cần nhìn.", "Lesson complete": "Hoàn thành bài học", "You can read": "Bạn đã đọc được", "all nine silhouettes.": "cả chín dáng tóc.", "Design Mindset": "Tư duy thiết kế", "Knowledge check": "Kiểm tra kiến thức", "first try": "lần đầu", "Lesson 2.2": "Bài 2.2", "9 Core Silhouettes": "9 dáng tóc cốt lõi", "Up next · Lesson 3.0": "Tiếp theo · Bài 3.0", "to Layering": "về cắt tầng", "Introduction": "Giới thiệu", "to Layers": "về tầng", "Where the hair moves, and how you control it.": "Tóc chuyển động ở đâu, và bạn kiểm soát nó thế nào.", "Replay": "Xem lại", "Back to Contents": "Về mục lục", "Watch · 1:46": "Xem · 1:46", "More than 90°": "Trên 90°", "Done": "Xong", "Correct.": "Chính xác!", "Not quite — here is the principle.": "Chưa đúng — đây là nguyên tắc.", "See results": "Xem kết quả", "Next question": "Câu tiếp theo", "Try again": "Thử lại", "You can read shape and elevation as separate decisions. That is the foundation for Module 3.": "Bạn có thể đọc hình dạng và độ nâng như hai quyết định riêng. Đó là nền tảng cho Chương 3.", "Revisit the area below, then retake the check. Completion reflects understanding, not time spent.": "Xem lại phần bên dưới, rồi làm lại bài kiểm tra. Hoàn thành thể hiện sự hiểu biết, không phải thời gian bỏ ra.", "Ready. Swipe up to close the lesson.": "Sẵn sàng. Vuốt lên để kết thúc bài học.", "Tick all six to complete the lesson.": "Đánh dấu cả sáu để hoàn thành bài học.", "Locked": "Đang khóa", "Silhouettes are made up of 3 basic shapes and elevation.": "Dáng tóc được tạo nên từ 3 hình dạng cơ bản và độ nâng.", "Lines — 0° — the most weight, no movement.": "Đường cắt — 0° — nhiều khối lượng nhất, không chuyển động.", "Graduation — below 90° — weight, supported by movement.": "Tạo khối — dưới 90° — có khối lượng, được nâng đỡ bởi chuyển động.", "Layers — 90° to 180° — no weight, the most movement.": "Tầng — 90° đến 180° — không khối lượng, chuyển động nhiều nhất.", "Lines happen in the perimeter, graduation a little in the interior, layers outside to create the silhouette.": "Đường cắt ở đường viền ngoài, tạo khối một chút ở phần trong, tầng ở bên ngoài để tạo dáng tóc.", "The lines are not stuck on the head — if the head tilts forward, so do they.": "Các đường không dính cố định trên đầu — nếu đầu nghiêng về trước, chúng cũng nghiêng theo."}, "it": {"Lines": "Linee", "Held down at 0°. Maximum weight & bulk — no interior movement.": "Tenuti giù a 0°. Massimo peso e volume — nessun movimento interno.", "Graduation": "Graduazione", "Held out less than 90°. Condensed weight — the interior is discouraged from moving.": "Tenuti fuori a meno di 90°. Peso condensato — l’interno è frenato nel movimento.", "Layers": "Strati", "Held out 90° or greater. Removes weight — the interior is encouraged to move.": "Tenuti fuori a 90° o più. Toglie peso — l’interno è incoraggiato a muoversi.", "Square": "Quadrato", "Round": "Rotondo", "Triangle": "Triangolo", "< 90°": "< 90°", "90°+": "90°+", "Layers happen outside to create the silhouette. Direct the hair up and out.": "Gli strati avvengono all’esterno per creare la silhouette. Dirigi i capelli in alto e in fuori.", "Layers happen outside to create the silhouette. Direct the hair straight out.": "Gli strati avvengono all’esterno per creare la silhouette. Dirigi i capelli dritti in fuori.", "Layers happen outside to create the silhouette. Direct the hair straight out to a diagonal line.": "Gli strati avvengono all’esterno per creare la silhouette. Dirigi i capelli dritti in fuori verso una linea diagonale.", " (collected)": " (raccolta)", ". ": ". ", "3 basic Line Shapes": "3 forme base delle linee", "A square line, happening in the perimeter. Think of a bob — your one-length line.": "Una linea quadrata, nel perimetro. Pensa a un bob — la tua linea a una lunghezza.", "A round line, happening in the perimeter. Think of a bob — your one-length line.": "Una linea rotonda, nel perimetro. Pensa a un bob — la tua linea a una lunghezza.", "A triangular line, happening in the perimeter. Think of a bob — your one-length line.": "Una linea triangolare, nel perimetro. Pensa a un bob — la tua linea a una lunghezza.", "3 basic Graduation Shapes": "3 forme base della graduazione", "Less than 90°": "Meno di 90°", "Square graduation happens a little in the interior.": "La graduazione quadrata avviene un po’ nell’interno.", "Round graduation happens a little in the interior.": "La graduazione rotonda avviene un po’ nell’interno.", "Triangle graduation happens a little in the interior.": "La graduazione triangolare avviene un po’ nell’interno.", "3 basic Layering Shapes": "3 forme base degli strati", "90° or greater": "90° o più", "Layers happen outside to create the silhouette. For a square, direct the hair up and out.": "Gli strati avvengono all’esterno per creare la silhouette. Per il quadrato, dirigi i capelli in alto e in fuori.", "Layers happen outside to create the silhouette. For round, direct the hair straight out.": "Gli strati avvengono all’esterno per creare la silhouette. Per il rotondo, dirigi i capelli dritti in fuori.", "Layers happen outside to create the silhouette. For a triangle, direct the hair straight out to a diagonal line.": "Gli strati avvengono all’esterno per creare la silhouette. Per il triangolo, dirigi i capelli dritti in fuori verso una linea diagonale.", "Lines happen in the perimeter. Think of a bob — your one-length line.": "Le linee avvengono nel perimetro. Pensa a un bob — la tua linea a una lunghezza.", "Graduation starts when the hair is held below 90° — around 45°. It happens a little in the interior.": "La graduazione inizia quando i capelli sono tenuti sotto i 90° — intorno ai 45°. Avviene un po’ nell’interno.", "Layers live above 90°. At 180° you are definitely layering. Layers happen outside to create the silhouette.": "Gli strati vivono sopra i 90°. A 180° stai sicuramente lavorando a strati. Gli strati avvengono all’esterno per creare la silhouette.", "IDENTIFY": "IDENTIFICA", "The hair is held down from where it lives, at 0°. Which technique is this?": "I capelli sono tenuti giù da dove crescono, a 0°. Quale tecnica è?", "Lines: held down from where it lives at 0°. The maximum amount of weight and bulk, with NO interior movement.": "Linee: tenuti giù da dove crescono, a 0°. La massima quantità di peso e volume, SENZA movimento interno.", "PREDICT": "PREVEDI", "A section is held out from where it lives at 45°. What happens to the weight?": "Una sezione è tenuta fuori da dove cresce, a 45°. Cosa succede al peso?", "Diffused — weight and bulk are removed": "Diffuso — peso e volume vengono tolti", "Condensed — weight and bulk are created": "Condensato — si creano peso e volume", "Unchanged — 45° has no effect on weight": "Invariato — 45° non influisce sul peso", "Anything held out less than 90° is Graduation. It creates weight and bulk and discourages the interior hair to move.": "Tutto ciò che è tenuto fuori a meno di 90° è graduazione. Crea peso e volume e frena il movimento dei capelli interni.", "DECIDE": "DECIDI", "Your client wants the interior hair to move and less bulk. Where does your elevation need to be?": "La tua cliente vuole movimento nei capelli interni e meno volume. Dove deve essere la tua elevazione?", "At 0°": "A 0°", "Layers — 90° or greater — encourage the interior hair to move and remove weight and bulk.": "Gli strati — 90° o più — incoraggiano il movimento dei capelli interni e tolgono peso e volume.", "UNDERSTAND": "COMPRENDI", "A silhouette is made up of which two things?": "Una silhouette è composta da quali due elementi?", "A shape and an elevation": "Una forma e un’elevazione", "A length and a texture": "Una lunghezza e una texture", "A section and a guide": "Una sezione e una guida", "Silhouettes are made up of 3 basic Shapes (Square, Round, Triangle) and Elevation (Lines, Graduation, Layers).": "Le silhouette sono composte da 3 forme base (Quadrato, Rotondo, Triangolo) ed Elevazione (Linee, Graduazione, Strati).", "You have a Square · Lines silhouette. Which single change gives you Square · Layers?": "Hai una silhouette Quadrato · Linee. Quale singola modifica ti dà Quadrato · Strati?", "Change the shape to Round": "Cambia la forma in Rotondo", "Raise the elevation to 90° or greater": "Alza l’elevazione a 90° o più", "Lower the elevation to less than 90°": "Abbassa l’elevazione sotto i 90°", "The shape stays Square. Only the elevation moves — from 0° (Lines) to 90° or greater (Layers). One variable, a different silhouette.": "La forma resta Quadrato. Si sposta solo l’elevazione — da 0° (Linee) a 90° o più (Strati). Una variabile, una silhouette diversa.", "Where do layers happen?": "Dove avvengono gli strati?", "In the perimeter": "Nel perimetro", "A little in the interior": "Un po’ nell’interno", "Outside, to create the silhouette": "All’esterno, per creare la silhouette", "Lines happen in the perimeter. Graduation happens a little in the interior. Layers happen outside to create the silhouette.": "Le linee avvengono nel perimetro. La graduazione avviene un po’ nell’interno. Gli strati avvengono all’esterno per creare la silhouette.", "Your client tilts her head forward. What happens to the elevation lines?": "La tua cliente inclina la testa in avanti. Cosa succede alle linee di elevazione?", "They stay where they are": "Restano dove sono", "They tilt forward with the head": "Si inclinano in avanti con la testa", "They no longer apply": "Non valgono più", "The lines are not stuck on the head. If the head tilts forward, so do these lines.": "Le linee non sono fisse sulla testa. Se la testa si inclina in avanti, si inclinano anche loro.", "Practise: The Elevation Arc": "Esercizio: l’arco dell’elevazione", "Practise: Nine-Silhouette Lab": "Esercizio: il laboratorio delle nove silhouette", "9 Core Silhouettes. Silhouettes are made up of 3 basic shapes and elevation. Square. Round. Triangle.": "9 silhouette fondamentali. Le silhouette sono composte da 3 forme base e dall’elevazione. Quadrato. Rotondo. Triangolo.", "Understand the system. Three shapes times three elevations equals nine silhouettes. Not nine haircuts. Nine design techniques you adapt to every individual client.": "Comprendi il sistema. Tre forme per tre elevazioni fanno nove silhouette. Non nove tagli. Nove tecniche di design da adattare a ogni singola cliente.", "Up next · Explore": "Prossimo · Esplora", "The Elevation Arc": "L’arco dell’elevazione", "Why one degree changes everything.": "Perché un grado cambia tutto.", "Nine-Silhouette Lab": "Laboratorio delle nove silhouette", "Three shapes × three elevations. Collect them all.": "Tre forme × tre elevazioni. Raccoglile tutte.", "Find all three techniques on the arc to unlock": "Trova tutte e tre le tecniche sull’arco per sbloccare", "The perimeter. Your one-length line.": "Il perimetro. La tua linea a una lunghezza.", "Collect all nine silhouettes to unlock": "Raccogli tutte e nove le silhouette per sbloccare", "Weight, a little in the interior.": "Peso, un po’ nell’interno.", "Look at all three Line shapes to unlock": "Guarda tutte e tre le forme delle linee per sbloccare", "Outside — where the silhouette is made.": "All’esterno — dove nasce la silhouette.", "Look at all three Graduation shapes to unlock": "Guarda tutte e tre le forme della graduazione per sbloccare", "Up next · Understand": "Prossimo · Comprendi", "Nine techniques. Not nine haircuts.": "Nove tecniche. Non nove tagli.", "Look at all three Layering shapes to unlock": "Guarda tutte e tre le forme degli strati per sbloccare", "Where each technique lives": "Dove vive ogni tecnica", "Perimeter. Interior. Outside.": "Perimetro. Interno. Esterno.", "Up next · Review": "Prossimo · Ripasso", "Knowledge Check": "Verifica delle conoscenze", "7 questions. Show your Design Mindset.": "7 domande. Mostra la tua mentalità del design.", "Look at all three techniques to unlock": "Guarda tutte e tre le tecniche per sbloccare", "Recap": "Riepilogo", "What can you explain without looking?": "Cosa sai spiegare senza guardare?", "Finish the knowledge check to unlock": "Completa la verifica per sbloccare", "Finish line": "Traguardo", "Close the lesson": "Chiudi la lezione", "Put this card back in your wallet.": "Rimetti questa carta nel portafoglio.", "Tick all six to unlock": "Spunta tutti e sei per sbloccare", "2.2 · 9 Core Silhouettes": "2.2 · 9 silhouette fondamentali", "Observe": "Osserva", "9 Core": "9 silhouette", "Silhouettes": "fondamentali", "The idea": "L’idea", "Silhouettes are made up of": "Le silhouette sono composte da", "3 basic Shapes": "3 forme base", "&": "e dall’", "Elevation": "Elevazione", ".": ".", "Listen": "Ascolta", "Explore · The Elevation Arc": "Esplora · L’arco dell’elevazione", "found": "trovate", "Weight": "Peso", "Movement": "Movimento", "Explore · The Lab": "Esplora · Il laboratorio", "Collect all nine.": "Raccoglile tutte e nove.", "collected": "raccolte", "Tap a card to flip it. Every silhouette is": "Tocca una carta per girarla. Ogni silhouette è", "one shape": "una forma", " and ": " e ", "one elevation": "un’elevazione", "Explore": "Esplora", "seen": "viste", "Understand · The system": "Comprendi · Il sistema", "3 shapes": "3 forme", "3 elevations": "3 elevazioni", "silhouettes": "silhouette", "Not nine haircuts.": "Non nove tagli.", "Nine design techniques you adapt to every individual client.": "Nove tecniche di design da adattare a ogni singola cliente.", "Understand · Where it lives": "Comprendi · Dove vive", "The lines aren't stuck on the head. If the head tilts forward, so do these lines.": "Le linee non sono fisse sulla testa. Se la testa si inclina in avanti, si inclinano anche loro.", "Review · Knowledge Check": "Ripasso · Verifica delle conoscenze", "First-try score": "Punteggio al primo tentativo", "Retake check": "Ripeti la verifica", "Review · Recap": "Ripasso · Riepilogo", "Tick what you can explain without looking.": "Spunta ciò che sai spiegare senza guardare.", "Lesson complete": "Lezione completata", "You can read": "Ora sai leggere", "all nine silhouettes.": "tutte e nove le silhouette.", "Design Mindset": "Mentalità del design", "Knowledge check": "Verifica", "first try": "al primo tentativo", "Lesson 2.2": "Lezione 2.2", "9 Core Silhouettes": "9 silhouette fondamentali", "Up next · Lesson 3.0": "Prossimo · Lezione 3.0", "to Layering": "alla stratificazione", "Introduction": "Introduzione", "to Layers": "agli strati", "Where the hair moves, and how you control it.": "Dove si muovono i capelli e come li controlli.", "Replay": "Ripeti", "Back to Contents": "Torna all’indice", "Watch · 1:46": "Guarda · 1:46", "More than 90°": "Più di 90°", "Done": "Fatto", "Correct.": "Corretto!", "Not quite — here is the principle.": "Non proprio — ecco il principio.", "See results": "Vedi i risultati", "Next question": "Domanda successiva", "Try again": "Riprova", "You can read shape and elevation as separate decisions. That is the foundation for Module 3.": "Sai leggere forma ed elevazione come decisioni separate. È la base del Modulo 3.", "Revisit the area below, then retake the check. Completion reflects understanding, not time spent.": "Rivedi l’area qui sotto, poi ripeti la verifica. Il completamento riflette la comprensione, non il tempo impiegato.", "Ready. Swipe up to close the lesson.": "Pronto. Scorri in su per chiudere la lezione.", "Tick all six to complete the lesson.": "Spunta tutti e sei per completare la lezione.", "Locked": "Bloccato", "Silhouettes are made up of 3 basic shapes and elevation.": "Le silhouette sono composte da 3 forme base e dall’elevazione.", "Lines — 0° — the most weight, no movement.": "Linee — 0° — il massimo peso, nessun movimento.", "Graduation — below 90° — weight, supported by movement.": "Graduazione — sotto i 90° — peso, sostenuto dal movimento.", "Layers — 90° to 180° — no weight, the most movement.": "Strati — da 90° a 180° — nessun peso, il massimo movimento.", "Lines happen in the perimeter, graduation a little in the interior, layers outside to create the silhouette.": "Le linee nel perimetro, la graduazione un po’ nell’interno, gli strati all’esterno per creare la silhouette.", "The lines are not stuck on the head — if the head tilts forward, so do they.": "Le linee non sono fisse sulla testa — se la testa si inclina in avanti, si inclinano anche loro."}, "es": {"Lines": "Líneas", "Held down at 0°. Maximum weight & bulk — no interior movement.": "Sostenido hacia abajo a 0°. Máximo peso y volumen — sin movimiento interior.", "Graduation": "Graduación", "Held out less than 90°. Condensed weight — the interior is discouraged from moving.": "Sostenido a menos de 90°. Peso condensado — se limita el movimiento del interior.", "Layers": "Capas", "Held out 90° or greater. Removes weight — the interior is encouraged to move.": "Sostenido a 90° o más. Quita peso — se favorece el movimiento del interior.", "Square": "Cuadrado", "Round": "Redondo", "Triangle": "Triángulo", "< 90°": "< 90°", "90°+": "90°+", "Layers happen outside to create the silhouette. Direct the hair up and out.": "Las capas suceden por fuera para crear la silueta. Dirige el cabello hacia arriba y hacia fuera.", "Layers happen outside to create the silhouette. Direct the hair straight out.": "Las capas suceden por fuera para crear la silueta. Dirige el cabello recto hacia fuera.", "Layers happen outside to create the silhouette. Direct the hair straight out to a diagonal line.": "Las capas suceden por fuera para crear la silueta. Dirige el cabello recto hacia fuera, a una línea diagonal.", " (collected)": " (conseguida)", ". ": ". ", "3 basic Line Shapes": "3 formas básicas de línea", "A square line, happening in the perimeter. Think of a bob — your one-length line.": "Una línea cuadrada, en el perímetro. Piensa en un bob — tu línea de un solo largo.", "A round line, happening in the perimeter. Think of a bob — your one-length line.": "Una línea redonda, en el perímetro. Piensa en un bob — tu línea de un solo largo.", "A triangular line, happening in the perimeter. Think of a bob — your one-length line.": "Una línea triangular, en el perímetro. Piensa en un bob — tu línea de un solo largo.", "3 basic Graduation Shapes": "3 formas básicas de graduación", "Less than 90°": "Menos de 90°", "Square graduation happens a little in the interior.": "La graduación cuadrada sucede un poco en el interior.", "Round graduation happens a little in the interior.": "La graduación redonda sucede un poco en el interior.", "Triangle graduation happens a little in the interior.": "La graduación triangular sucede un poco en el interior.", "3 basic Layering Shapes": "3 formas básicas de capas", "90° or greater": "90° o más", "Layers happen outside to create the silhouette. For a square, direct the hair up and out.": "Las capas suceden por fuera para crear la silueta. Para el cuadrado, dirige el cabello hacia arriba y hacia fuera.", "Layers happen outside to create the silhouette. For round, direct the hair straight out.": "Las capas suceden por fuera para crear la silueta. Para el redondo, dirige el cabello recto hacia fuera.", "Layers happen outside to create the silhouette. For a triangle, direct the hair straight out to a diagonal line.": "Las capas suceden por fuera para crear la silueta. Para el triángulo, dirige el cabello recto hacia fuera, a una línea diagonal.", "Lines happen in the perimeter. Think of a bob — your one-length line.": "Las líneas suceden en el perímetro. Piensa en un bob — tu línea de un solo largo.", "Graduation starts when the hair is held below 90° — around 45°. It happens a little in the interior.": "La graduación empieza cuando el cabello se sostiene por debajo de 90° — alrededor de 45°. Sucede un poco en el interior.", "Layers live above 90°. At 180° you are definitely layering. Layers happen outside to create the silhouette.": "Las capas viven por encima de 90°. A 180° definitivamente estás cortando en capas. Las capas suceden por fuera para crear la silueta.", "IDENTIFY": "IDENTIFICA", "The hair is held down from where it lives, at 0°. Which technique is this?": "El cabello se sostiene hacia abajo desde donde nace, a 0°. ¿Qué técnica es?", "Lines: held down from where it lives at 0°. The maximum amount of weight and bulk, with NO interior movement.": "Líneas: sostenido hacia abajo desde donde nace, a 0°. La máxima cantidad de peso y volumen, SIN movimiento interior.", "PREDICT": "PREDICE", "A section is held out from where it lives at 45°. What happens to the weight?": "Una sección se sostiene desde donde nace a 45°. ¿Qué pasa con el peso?", "Diffused — weight and bulk are removed": "Difuso — se quitan peso y volumen", "Condensed — weight and bulk are created": "Condensado — se crean peso y volumen", "Unchanged — 45° has no effect on weight": "Sin cambios — 45° no afecta al peso", "Anything held out less than 90° is Graduation. It creates weight and bulk and discourages the interior hair to move.": "Todo lo que se sostiene a menos de 90° es graduación. Crea peso y volumen y limita el movimiento del cabello interior.", "DECIDE": "DECIDE", "Your client wants the interior hair to move and less bulk. Where does your elevation need to be?": "Tu clienta quiere movimiento en el cabello interior y menos volumen. ¿Dónde debe estar tu elevación?", "At 0°": "A 0°", "Layers — 90° or greater — encourage the interior hair to move and remove weight and bulk.": "Las capas — 90° o más — favorecen el movimiento del cabello interior y quitan peso y volumen.", "UNDERSTAND": "COMPRENDE", "A silhouette is made up of which two things?": "¿De qué dos cosas se compone una silueta?", "A shape and an elevation": "Una forma y una elevación", "A length and a texture": "Un largo y una textura", "A section and a guide": "Una sección y una guía", "Silhouettes are made up of 3 basic Shapes (Square, Round, Triangle) and Elevation (Lines, Graduation, Layers).": "Las siluetas se componen de 3 formas básicas (Cuadrado, Redondo, Triángulo) y Elevación (Líneas, Graduación, Capas).", "You have a Square · Lines silhouette. Which single change gives you Square · Layers?": "Tienes una silueta Cuadrado · Líneas. ¿Qué único cambio te da Cuadrado · Capas?", "Change the shape to Round": "Cambia la forma a Redondo", "Raise the elevation to 90° or greater": "Sube la elevación a 90° o más", "Lower the elevation to less than 90°": "Baja la elevación a menos de 90°", "The shape stays Square. Only the elevation moves — from 0° (Lines) to 90° or greater (Layers). One variable, a different silhouette.": "La forma sigue siendo Cuadrado. Solo cambia la elevación — de 0° (Líneas) a 90° o más (Capas). Una variable, una silueta distinta.", "Where do layers happen?": "¿Dónde suceden las capas?", "In the perimeter": "En el perímetro", "A little in the interior": "Un poco en el interior", "Outside, to create the silhouette": "Por fuera, para crear la silueta", "Lines happen in the perimeter. Graduation happens a little in the interior. Layers happen outside to create the silhouette.": "Las líneas suceden en el perímetro. La graduación sucede un poco en el interior. Las capas suceden por fuera para crear la silueta.", "Your client tilts her head forward. What happens to the elevation lines?": "Tu clienta inclina la cabeza hacia delante. ¿Qué pasa con las líneas de elevación?", "They stay where they are": "Se quedan donde están", "They tilt forward with the head": "Se inclinan hacia delante con la cabeza", "They no longer apply": "Ya no se aplican", "The lines are not stuck on the head. If the head tilts forward, so do these lines.": "Las líneas no están fijas en la cabeza. Si la cabeza se inclina hacia delante, ellas también.", "Practise: The Elevation Arc": "Práctica: el arco de elevación", "Practise: Nine-Silhouette Lab": "Práctica: laboratorio de las nueve siluetas", "9 Core Silhouettes. Silhouettes are made up of 3 basic shapes and elevation. Square. Round. Triangle.": "9 siluetas fundamentales. Las siluetas se componen de 3 formas básicas y de la elevación. Cuadrado. Redondo. Triángulo.", "Understand the system. Three shapes times three elevations equals nine silhouettes. Not nine haircuts. Nine design techniques you adapt to every individual client.": "Comprende el sistema. Tres formas por tres elevaciones son nueve siluetas. No nueve cortes. Nueve técnicas de diseño que adaptas a cada clienta.", "Up next · Explore": "A continuación · Explora", "The Elevation Arc": "El arco de elevación", "Why one degree changes everything.": "Por qué un grado lo cambia todo.", "Nine-Silhouette Lab": "Laboratorio de las nueve siluetas", "Three shapes × three elevations. Collect them all.": "Tres formas × tres elevaciones. Consíguelas todas.", "Find all three techniques on the arc to unlock": "Encuentra las tres técnicas en el arco para desbloquear", "The perimeter. Your one-length line.": "El perímetro. Tu línea de un solo largo.", "Collect all nine silhouettes to unlock": "Consigue las nueve siluetas para desbloquear", "Weight, a little in the interior.": "Peso, un poco en el interior.", "Look at all three Line shapes to unlock": "Mira las tres formas de línea para desbloquear", "Outside — where the silhouette is made.": "Por fuera — donde se crea la silueta.", "Look at all three Graduation shapes to unlock": "Mira las tres formas de graduación para desbloquear", "Up next · Understand": "A continuación · Comprende", "Nine techniques. Not nine haircuts.": "Nueve técnicas. No nueve cortes.", "Look at all three Layering shapes to unlock": "Mira las tres formas de capas para desbloquear", "Where each technique lives": "Dónde vive cada técnica", "Perimeter. Interior. Outside.": "Perímetro. Interior. Exterior.", "Up next · Review": "A continuación · Repaso", "Knowledge Check": "Comprobación de conocimientos", "7 questions. Show your Design Mindset.": "7 preguntas. Demuestra tu mentalidad de diseño.", "Look at all three techniques to unlock": "Mira las tres técnicas para desbloquear", "Recap": "Resumen", "What can you explain without looking?": "¿Qué puedes explicar sin mirar?", "Finish the knowledge check to unlock": "Termina la comprobación para desbloquear", "Finish line": "Meta", "Close the lesson": "Cierra la lección", "Put this card back in your wallet.": "Vuelve a guardar esta tarjeta en tu cartera.", "Tick all six to unlock": "Marca los seis para desbloquear", "2.2 · 9 Core Silhouettes": "2.2 · 9 siluetas fundamentales", "Observe": "Observa", "9 Core": "9 siluetas", "Silhouettes": "fundamentales", "The idea": "La idea", "Silhouettes are made up of": "Las siluetas se componen de", "3 basic Shapes": "3 formas básicas", "&": "y", "Elevation": "Elevación", ".": ".", "Listen": "Escuchar", "Explore · The Elevation Arc": "Explora · El arco de elevación", "found": "encontradas", "Weight": "Peso", "Movement": "Movimiento", "Explore · The Lab": "Explora · El laboratorio", "Collect all nine.": "Consigue las nueve.", "collected": "conseguidas", "Tap a card to flip it. Every silhouette is": "Toca una tarjeta para voltearla. Cada silueta es", "one shape": "una forma", " and ": " y ", "one elevation": "una elevación", "Explore": "Explora", "seen": "vistas", "Understand · The system": "Comprende · El sistema", "3 shapes": "3 formas", "3 elevations": "3 elevaciones", "silhouettes": "siluetas", "Not nine haircuts.": "No nueve cortes.", "Nine design techniques you adapt to every individual client.": "Nueve técnicas de diseño que adaptas a cada clienta.", "Understand · Where it lives": "Comprende · Dónde vive", "The lines aren't stuck on the head. If the head tilts forward, so do these lines.": "Las líneas no están fijas en la cabeza. Si la cabeza se inclina hacia delante, ellas también.", "Review · Knowledge Check": "Repaso · Comprobación de conocimientos", "First-try score": "Puntuación al primer intento", "Retake check": "Repetir la comprobación", "Review · Recap": "Repaso · Resumen", "Tick what you can explain without looking.": "Marca lo que puedes explicar sin mirar.", "Lesson complete": "Lección completada", "You can read": "Ya sabes leer", "all nine silhouettes.": "las nueve siluetas.", "Design Mindset": "Mentalidad de diseño", "Knowledge check": "Comprobación", "first try": "al primer intento", "Lesson 2.2": "Lección 2.2", "9 Core Silhouettes": "9 siluetas fundamentales", "Up next · Lesson 3.0": "A continuación · Lección 3.0", "to Layering": "al corte en capas", "Introduction": "Introducción", "to Layers": "a las capas", "Where the hair moves, and how you control it.": "Dónde se mueve el cabello y cómo lo controlas.", "Replay": "Repetir", "Back to Contents": "Volver al índice", "Watch · 1:46": "Ver · 1:46", "More than 90°": "Más de 90°", "Done": "Listo", "Correct.": "¡Correcto!", "Not quite — here is the principle.": "No del todo — este es el principio.", "See results": "Ver resultados", "Next question": "Siguiente pregunta", "Try again": "Inténtalo de nuevo", "You can read shape and elevation as separate decisions. That is the foundation for Module 3.": "Sabes leer la forma y la elevación como decisiones separadas. Es la base del Módulo 3.", "Revisit the area below, then retake the check. Completion reflects understanding, not time spent.": "Repasa el área de abajo y vuelve a hacer la comprobación. Completar refleja comprensión, no tiempo invertido.", "Ready. Swipe up to close the lesson.": "Listo. Desliza hacia arriba para cerrar la lección.", "Tick all six to complete the lesson.": "Marca los seis para completar la lección.", "Locked": "Bloqueado", "Silhouettes are made up of 3 basic shapes and elevation.": "Las siluetas se componen de 3 formas básicas y de la elevación.", "Lines — 0° — the most weight, no movement.": "Líneas — 0° — el mayor peso, sin movimiento.", "Graduation — below 90° — weight, supported by movement.": "Graduación — por debajo de 90° — peso, sostenido por el movimiento.", "Layers — 90° to 180° — no weight, the most movement.": "Capas — de 90° a 180° — sin peso, el mayor movimiento.", "Lines happen in the perimeter, graduation a little in the interior, layers outside to create the silhouette.": "Las líneas en el perímetro, la graduación un poco en el interior, las capas por fuera para crear la silueta.", "The lines are not stuck on the head — if the head tilts forward, so do they.": "Las líneas no están fijas en la cabeza — si la cabeza se inclina hacia delante, ellas también."}};
+
+var LANG_NAMES = [['en', 'English', 'EN'], ['vi', 'Tiếng Việt', 'VI'], ['it', 'Italiano', 'IT'], ['es', 'Español', 'ES'], ['ja', '日本語', '日本語']];
+var LANG_NOTE = { ja: 'この端末には日本語の音声が入っていません。設定 › アクセシビリティ › 読み上げコンテンツ › 声 › 日本語 で「Kyoko」を追加してください。', vi: 'Thiết bị này chưa có giọng đọc tiếng Việt. Vào Cài đặt › Trợ năng › Nội dung được đọc › Giọng nói › Tiếng Việt và thêm giọng “Linh”.', it: 'Questo dispositivo non ha una voce italiana. Vai in Impostazioni › Accessibilità › Contenuto letto › Voci › Italiano e aggiungi “Alice”.', es: 'Este dispositivo no tiene una voz en español. Ve a Ajustes › Accesibilidad › Contenido leído › Voces › Español y añade “Mónica”.' };
+var LANG_VOICES = { vi: ['Linh', 'Google Tiếng Việt', 'Hoai', 'An'], it: ['Alice', 'Federica', 'Emma', 'Paola', 'Elsa', 'Google italiano'], es: ['Mónica', 'Monica', 'Paulina', 'Marisol', 'Elvira', 'Helena', 'Google español'] };
+function langMenuVals(self, cur, extra) {
+  return { langBtn: (LANG_NAMES.filter(function (x) { return x[0] === cur; })[0] || LANG_NAMES[0])[2], langAria: 'Language · Ngôn ngữ · Lingua · Idioma · 言語', langMenuOn: !!(self.state && self.state.langMenu),
+    langs: LANG_NAMES.map(function (x) { var on = x[0] === cur; return { name: x[1], on: on ? 'true' : 'false', tick: on ? 1 : 0, bg: on ? '#F4F4F5' : 'transparent', pick: function () { if (extra) extra(); try { localStorage.setItem('mahd.lang', x[0]); } catch (e) {} self.setState({ lang: x[0], langMenu: false }); } }; }) };
+}
+var IMGL = {"2fd5e10313d54f6398d2036efda4f754": {"es": "325319e4cd418f8bce7fa1c766b0e7c4", "it": "66b5e7667bb6fa21a45d4b85a90491e8", "ja": "3b8281b76af30654f1c00e74d3d492b1", "vi": "31620e2cc2f78e5e1fd943e20330dbc1"}, "03bb083ec13c60494b6d95d13ae9ee2b": {"es": "91c67b80add46fad198d4991c8f1cecd", "it": "677e170cd68cac0a0456dfc31b30d646", "ja": "c4c54497638e863d398047aa2f009c70", "vi": "7b6027bedb29a1cd6612b78e67a77835"}, "5fa7447fd007a221bb009b1323fe267e": {"es": "ab1d9add59c2369552ecccba096d69d1", "it": "c7db48d62543369b5b54eae2f5403b41", "ja": "c26bba3aa13efd166b60c1c3379262a1", "vi": "3b8e850f39fd0bd1c87157178ebcbe7b"}};
+function LI(id, lg) { return (IMGL[id] && IMGL[id][lg]) || id; }
+var PROG_KEY = 'mahd.progress';
+function progLoad() { try { return JSON.parse(localStorage.getItem(PROG_KEY) || '{}') || {}; } catch (e) { return {}; } }
+function progSave(p) { try { localStorage.setItem(PROG_KEY, JSON.stringify(p)); } catch (e) {} }
+function dayStr(d) { d = d || new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+function progMarkDay() { var p = progLoad(), t = dayStr(), y = dayStr(new Date(Date.now() - 864e5)), s = p.streak || {}; if (s.last === t) return; s.n = s.last === y ? (s.n || 0) + 1 : 1; s.last = t; p.streak = s; progSave(p); }
+function progLesson(id, rec) {
+  var p = progLoad(); p.lessons = p.lessons || {}; var o = p.lessons[id] || {};
+  p.lessons[id] = { best: Math.max(o.best || 0, rec.pts || 0), max: rec.max, first: Math.max(o.first || 0, rec.first || 0), qs: rec.qs, complete: !!(o.complete || rec.complete) };
+  if (rec.card != null) p.last = { id: id, card: rec.card, cards: rec.cards, href: rec.href, sub: rec.sub };
+  else if (p.last && p.last.id === id) delete p.last;
+  progSave(p);
+}
+function progResume(id) { try { var r = JSON.parse(localStorage.getItem('mahd.resume') || 'null'); if (r && r.id === id) { localStorage.removeItem('mahd.resume'); return r.card; } } catch (e) {} return null; }
+var GMT = {"ja": {"Almost there.": "あと少し。", "first try": "初回正解", "Not complete yet": "まだ完了していません", "to review": "問を復習", "Review what you missed": "間違えた問題を復習", "Next missed question": "次の復習問題", "Close the lesson": "レッスンを閉じる", "Card": "カード", "No stars on review — but it now counts toward Complete.": "復習ではスターは付きませんが、完了にカウントされます。", "Recommended next": "おすすめの次", "COMPLETE": "完了", "Continue where you left off": "前回の続きから", "Complete": "完了", "Coming soon": "近日公開", "Reset my progress": "進捗をリセット", "Are you sure? This clears your stars, badges and streak on this phone.": "本当にリセットしますか？ この端末のスター、バッジ、連続日数が消去されます。", "Reset": "リセット", "Cancel": "キャンセル", "days": "日連続", "chapters": "章", "Chapter": "第"}, "vi": {"Almost there.": "Sắp xong rồi.", "first try": "đúng lần đầu", "Not complete yet": "Chưa hoàn thành", "to review": "câu cần ôn", "Review what you missed": "Ôn lại câu đã sai", "Next missed question": "Câu sai tiếp theo", "Close the lesson": "Kết thúc bài học", "Card": "Thẻ", "No stars on review — but it now counts toward Complete.": "Ôn lại không được sao — nhưng được tính để hoàn thành.", "Recommended next": "Gợi ý tiếp theo", "COMPLETE": "HOÀN THÀNH", "Continue where you left off": "Tiếp tục từ chỗ bạn dừng", "Complete": "Hoàn thành", "Coming soon": "Sắp ra mắt", "Reset my progress": "Đặt lại tiến độ", "Are you sure? This clears your stars, badges and streak on this phone.": "Bạn chắc chứ? Thao tác này xóa sao, huy hiệu và chuỗi ngày trên điện thoại này.", "Reset": "Đặt lại", "Cancel": "Hủy", "days": "ngày liên tiếp", "chapters": "chương", "Chapter": "Chương"}, "it": {"Almost there.": "Ci sei quasi.", "first try": "al primo tentativo", "Not complete yet": "Non ancora completata", "to review": "da ripassare", "Review what you missed": "Ripassa ciò che hai sbagliato", "Next missed question": "Prossima domanda sbagliata", "Close the lesson": "Chiudi la lezione", "Card": "Carta", "No stars on review — but it now counts toward Complete.": "Nessuna stella nel ripasso — ma ora conta per il completamento.", "Recommended next": "Consigliato dopo", "COMPLETE": "COMPLETATA", "Continue where you left off": "Riprendi da dove eri rimasto", "Complete": "Completata", "Coming soon": "In arrivo", "Reset my progress": "Azzera i miei progressi", "Are you sure? This clears your stars, badges and streak on this phone.": "Sei sicuro? Verranno cancellati stelle, badge e serie di giorni su questo telefono.", "Reset": "Azzera", "Cancel": "Annulla", "days": "giorni di fila", "chapters": "capitoli", "Chapter": "Capitolo"}, "es": {"Almost there.": "Ya casi.", "first try": "al primer intento", "Not complete yet": "Aún no completada", "to review": "por repasar", "Review what you missed": "Repasa lo que fallaste", "Next missed question": "Siguiente pregunta fallada", "Close the lesson": "Cierra la lección", "Card": "Tarjeta", "No stars on review — but it now counts toward Complete.": "El repaso no da estrellas, pero ahora cuenta para completar.", "Recommended next": "Recomendado a continuación", "COMPLETE": "COMPLETADA", "Continue where you left off": "Continúa donde lo dejaste", "Complete": "Completada", "Coming soon": "Próximamente", "Reset my progress": "Restablecer mi progreso", "Are you sure? This clears your stars, badges and streak on this phone.": "¿Seguro? Se borrarán tus estrellas, insignias y racha en este teléfono.", "Reset": "Restablecer", "Cancel": "Cancelar", "days": "días seguidos", "chapters": "capítulos", "Chapter": "Capítulo"}};
+function gmt(k, lg) { return (GMT[lg] && GMT[lg][k]) || k; }
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = this.fresh();  var me = this; try { ['touchend', 'pointerup', 'click'].forEach(function (ev) { document.addEventListener(ev, function () { me.unlockAudio(); }, { capture: true, once: true }); }); } catch (x) {} }
+  fresh() { var lg = 'en'; try { lg = (this.state && this.state.lang) || localStorage.getItem('mahd.lang') || 'en'; } catch (x) {} var RS = progResume('2.2'); RS = RS == null ? 0 : RS; return { lang: /^(ja|vi|it|es)$/.test(lg) ? lg : 'en', langMenu: false, qrev: null, reviewed: false, passed: false, retake: false, qmiss0: null, step: RS, max: RS, angle: 0, seen: {}, got: {}, sel: null, anim: 'rise', pts: 0, vid: false, tab: { lines: 'sq', graduation: 'sq', layers: 'sq' }, sh: { lines: { sq: 1 }, graduation: { sq: 1 }, layers: { sq: 1 } }, wt: 'lines', wseen: { lines: 1 }, qi: 0, qpick: null, qmiss: [], qdone: false, ticks: [false, false, false, false, false, false] }; }
+  st() { return this.state; }
+  speak(text) {
+    /* one sentence at a time; fresh voice object for every sentence (stale voices fall back to the default English voice in Chrome);
+       if something is still speaking, stop it and wait a moment before starting (Chrome drops speech started straight after a stop) */
+    try {
+      var syn = window.speechSynthesis, self = this; if (!syn || !text) return;
+      var run = (this._run = (this._run || 0) + 1);
+      clearTimeout(this._sayT); clearTimeout(this._dog);
+      var JA = this.state.lang === 'ja', LGV = this.state.lang || 'en', LC = { en: 'en-US', ja: 'ja-JP', vi: 'vi-VN', it: 'it-IT', es: 'es-ES' }[LGV] || 'en-US', PRE = LC.slice(0, 2);
+      var score = function (v) {
+        var n = v.name, sc = 0;
+        if (/Premium|Enhanced|Natural|Neural|Online|拡張|高品質/i.test(n)) sc += 50;
+        if (JA) ['Kyoko', 'O-ren', 'Nanami', 'Haruka', 'Ayumi', 'Mizuki', 'Google 日本語'].some(function (f, i) { if (n.indexOf(f) >= 0) { sc += 40 - i; return true; } return false; });
+        else if (LANG_VOICES[PRE]) LANG_VOICES[PRE].some(function (f, i) { if (n.indexOf(f) >= 0) { sc += 40 - i; return true; } return false; });
+        else ['Ava', 'Samantha', 'Allison', 'Susan', 'Serena', 'Zoe', 'Evan', 'Victoria', 'Karen', 'Moira', 'Tessa', 'Fiona', 'Aria', 'Jenny', 'Sonia', 'Libby', 'Zira', 'Google UK English Female', 'Google US English', 'Female'].some(function (f, i) { if (n.indexOf(f) >= 0) { sc += 40 - i; return true; } return false; });
+        if (/en-US|en-GB|en-AU|ja-JP|vi-VN|it-IT|es-ES/i.test(v.lang)) sc += 3;
+        if (/Male|Daniel|Fred|Alex|Tom|Guy|David|Mark|Ryan|Otoya|Hattori|Ichiro|Keita/i.test(n)) sc -= 60;
+        return sc;
+      };
+      var pickVoice = function () {
+        var all = syn.getVoices(), vs = all.filter(function (v) { return JA ? (/^ja/i.test(v.lang) || /日本語|Japanese/i.test(v.name)) : String(v.lang || '').toLowerCase().indexOf(PRE) === 0; });
+        if (PRE !== 'en' && all.length && !vs.length && self._warned !== PRE) { self._warned = PRE; self.note(LANG_NOTE[PRE] || ''); }
+        return vs.slice().sort(function (a, b) { return score(b) - score(a); })[0] || null;
+      };
+      var parts = (text.replace(/\s+/g, ' ').match(/[^.!?。！？]+[.!?。！？]*/g) || [text]).map(function (t) { return t.trim(); }).filter(Boolean);
+      var i = 0;
+      self._utts = [];
+      var next = function () {
+        clearTimeout(self._dog);
+        if (self._run !== run || i >= parts.length) return;
+        var t = parts[i++], u = new SpeechSynthesisUtterance(t), voice = pickVoice();
+        if (voice) u.voice = voice;
+        u.lang = voice ? voice.lang : LC;
+        u.rate = JA ? 0.95 : (PRE === 'en' ? 0.88 : 0.92); u.pitch = 1.0; u.volume = 1;
+        var done = false, go = function () { if (done) return; done = true; self._sayT = setTimeout(next, 240); };
+        u.onend = go; u.onerror = go;
+        self._utts.push(u); /* keep a reference so Chrome doesn't drop it mid-sentence */
+        self._dog = setTimeout(go, 1500 + t.length * (JA ? 260 : 110)); /* if Chrome never reports the end, carry on */
+        try { syn.resume(); } catch (x) {}
+        syn.speak(u);
+      };
+      var recent = Date.now() - (this._cancelAt || 0) < 200;
+      if (this.isIOS()) { syn.cancel(); next(); } /* iPhone only allows speech that starts inside the tap */
+      else if (syn.speaking || syn.pending || recent) { syn.cancel(); this._cancelAt = Date.now(); this._sayT = setTimeout(next, 180); }
+      else next();
+    } catch (x) {}
+  }
+  note(msg) { var self = this; clearTimeout(this._noteT); this.setState({ toast: msg }); this._noteT = setTimeout(function () { self.setState({ toast: '' }); }, 6000); }
+  note(msg) { var self = this; clearTimeout(this._noteT); this.setState({ toast: msg }); this._noteT = setTimeout(function () { self.setState({ toast: '' }); }, 6000); }
+  isIOS() { try { return /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1); } catch (x) { return false; } }
+  unlockAudio() {
+    /* first tap: wake up speech and sound on iPhone so later automatic reading is allowed */
+    if (this._unlocked) return; this._unlocked = true;
+    try { var syn = window.speechSynthesis; if (syn) { var u = new SpeechSynthesisUtterance(' '); u.volume = 0; syn.speak(u); } } catch (x) {}
+    try { var AC = window.AudioContext || window.webkitAudioContext; if (AC) { var ac = this._ac || (this._ac = new AC()); if (ac.resume) ac.resume(); var b = ac.createBuffer(1, 1, 22050), src = ac.createBufferSource(); src.buffer = b; src.connect(ac.destination); src.start(0); } } catch (x) {}
+  }
+  sfx(kind) {
+    /* answer sounds, made in the browser: crowd cheer (correct) or a double buzzer (incorrect) */
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+      var ac = this._ac || (this._ac = new AC()); if (ac.state === 'suspended') ac.resume();
+      var t0 = ac.currentTime + 0.02, out = ac.createGain(); out.gain.value = 0.9; out.connect(ac.destination);
+      if (kind === 'buzz') {
+        [0, 0.42].forEach(function (d) {
+          var o1 = ac.createOscillator(), o2 = ac.createOscillator(), g = ac.createGain(), lp = ac.createBiquadFilter();
+          o1.type = 'square'; o2.type = 'sawtooth'; o1.frequency.value = 146; o2.frequency.value = 151; lp.type = 'lowpass'; lp.frequency.value = 1400;
+          g.gain.setValueAtTime(0.0001, t0 + d); g.gain.exponentialRampToValueAtTime(0.32, t0 + d + 0.02); g.gain.setValueAtTime(0.32, t0 + d + 0.3); g.gain.exponentialRampToValueAtTime(0.0001, t0 + d + 0.36);
+          o1.connect(lp); o2.connect(lp); lp.connect(g); g.connect(out); o1.start(t0 + d); o2.start(t0 + d); o1.stop(t0 + d + 0.4); o2.stop(t0 + d + 0.4);
+        });
+        return;
+      }
+      /* fun, loud "ta-da!": short pickup chord, then a big bright major chord with a sparkle and a pop */
+      out.gain.value = 1.0;
+      var comp = ac.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 6; comp.connect(out);
+      var brass = function (freqs, at, len, vol) {
+        freqs.forEach(function (f) {
+          [0, 4].forEach(function (det) {
+            var o = ac.createOscillator(), g = ac.createGain(), lp = ac.createBiquadFilter(), vib = ac.createOscillator(), vd = ac.createGain();
+            o.type = 'sawtooth'; o.frequency.value = f; o.detune.value = det ? 7 : -7; lp.type = 'lowpass';
+            lp.frequency.setValueAtTime(900, at); lp.frequency.linearRampToValueAtTime(4200, at + 0.06); lp.frequency.exponentialRampToValueAtTime(1800, at + len);
+            vib.frequency.value = 5.5; vd.gain.value = len > 0.5 ? 6 : 0; vib.connect(vd); vd.connect(o.detune);
+            g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(vol, at + 0.03); g.gain.setValueAtTime(vol, at + len * 0.7); g.gain.exponentialRampToValueAtTime(0.0001, at + len);
+            o.connect(lp); lp.connect(g); g.connect(comp); o.start(at); vib.start(at); o.stop(at + len + 0.05); vib.stop(at + len + 0.05);
+          });
+        });
+      };
+      brass([392, 493.9, 587.3], t0, 0.16, 0.09);                 /* ta */
+      brass([523.3, 659.3, 784, 1046.5], t0 + 0.2, 1.15, 0.1);     /* DAAA */
+      [1568, 2093, 2637, 3136, 4186].forEach(function (f, k) {    /* sparkle */
+        var o = ac.createOscillator(), g = ac.createGain(), at = t0 + 0.24 + k * 0.06;
+        o.type = 'triangle'; o.frequency.value = f; g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(0.08, at + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, at + 0.35);
+        o.connect(g); g.connect(comp); o.start(at); o.stop(at + 0.4);
+      });
+      var sr = ac.sampleRate, pb = ac.createBuffer(1, Math.floor(sr * 0.25), sr), pd = pb.getChannelData(0);
+      for (var i = 0; i < pd.length; i++) pd[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / pd.length, 3);
+      var pop = ac.createBufferSource(), pf = ac.createBiquadFilter(), pg = ac.createGain(); pop.buffer = pb; pf.type = 'highpass'; pf.frequency.value = 1200; pg.gain.value = 0.35;
+      pop.connect(pf); pf.connect(pg); pg.connect(comp); pop.start(t0 + 0.2);
+    } catch (x) {}
+  }
+  hush() { this._run = (this._run || 0) + 1; this._cancelAt = Date.now(); clearTimeout(this._sayT); clearTimeout(this._dog); try { window.speechSynthesis && window.speechSynthesis.cancel(); } catch (x) {} }
+  announce(a) {
+    /* the arc reads the definition when it lands in a new technique */
+    var k = a === 0 ? 'lines' : (a < 90 ? 'graduation' : 'layers');
+    if (k === this._lastK || !this._sums) return; this._lastK = k; this.speak(this._sums[k]);
+  }
+  /* Elevation Arc demo loop: 0° → 45° (2.1 s) → 90° (2.8 s) → 180° (3.3 s) → 0° (1.5 s) → … ; a touch pauses it for 7 s */
+  autoRun(first) {
+    var self = this, tok = ++this._tok, SEQ = [[45, 2100], [90, 2800], [180, 3300], [0, 1500]], i = 0;
+    var step = function () {
+      if (self._tok !== tok || self.state.step !== 1) return;
+      var st = SEQ[i]; i = (i + 1) % SEQ.length;
+      self.tweenTo(st[0], tok, function () { self._holdT = setTimeout(step, st[1]); });
+    };
+    if (first) { this.setState({ angle: 0 }); this._lastK = null; this.announce(0); }
+    step();
+  }
+  tweenTo(target, tok, done) {
+    var self = this, from = this.state.angle, d = Math.abs(target - from), dur = 600 + d * 6, t0 = null;
+    var ease = function (x) { return x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2; };
+    var frame = function (ts) {
+      if (self._tok !== tok) return;
+      if (t0 === null) t0 = ts;
+      var p = Math.min(1, (ts - t0) / dur), a = Math.round(from + (target - from) * ease(p));
+      if (a !== self.state.angle) self.setState({ angle: a });
+      if (p < 1) requestAnimationFrame(frame); else { self.announce(target); done(); }
+    };
+    requestAnimationFrame(frame);
+  }
+  touch() { var self = this; this._tok = (this._tok || 0) + 1; clearTimeout(this._holdT); clearTimeout(this._resumeT); this._resumeT = setTimeout(function () { if (self.state.step === 1) self.autoRun(false); }, 7000); }
+  stopLoop() { this._tok = (this._tok || 0) + 1; clearTimeout(this._holdT); clearTimeout(this._resumeT); }
+  go(n) { var self = this; if (this._busy) return; this._busy = true; this.stopLoop(); this.hush(); this._lastK = null; var say = this._say && this._say[n]; if (say) this.speak(say); this.setState({ anim: 'away' }); setTimeout(function () { self._busy = false; var s = self.state; if (n === 1) setTimeout(function () { if (self.state.step === 1) self.autoRun(true); }, 650); if (n > s.max) progMarkDay(); self.setState({ step: n, vidOn: false, max: Math.max(s.max, n), anim: 'rise' }); }, 430); }
+  setAngle(a) {
+    a = Math.max(0, Math.min(180, Math.round(a)));
+    if (Math.abs(a) <= 4) a = 0; if (Math.abs(a - 90) <= 4) a = 90; if (a >= 176) a = 180; /* catch the key angles */
+    var k = a === 0 ? 'lines' : (a < 90 ? 'graduation' : 'layers'), seen = Object.assign({}, this.state.seen); seen[k] = 1;
+    this.setState({ angle: a, seen: seen }); var self = this; clearTimeout(this._annT); this._annT = setTimeout(function () { self.announce(a); }, 350);
+  }
+  renderVals() {
+    var self = this, s = this.state, step = s.step;
+    var ja = s.lang === 'ja', LG = s.lang || 'en', tr = function (e, j) { return LG === 'ja' ? j : (LG === 'en' ? e : ((XL[LG] && XL[LG][e]) || e)); };
+    var T = {
+      lines: { n: tr('Lines', 'ライン'), sum: tr('Held down at 0°. Maximum weight & bulk — no interior movement.', '0°で下に引いて持つ。重さとボリュームが最大 — インテリアの動きはありません。'), bg: 'radial-gradient(130% 100% at 50% 30%, #FF8A5C 0%, #EE4B2B 50%, #8E1C10 100%)', c: '#EE4B2B' },
+      graduation: { n: tr('Graduation', 'グラデーション'), sum: tr('Held out less than 90°. Condensed weight — the interior is discouraged from moving.', '90°未満で持ち上げる。重さが凝縮され — インテリアは動きにくくなります。'), bg: 'radial-gradient(130% 100% at 50% 30%, #F6D774 0%, #D4A92A 50%, #7A5A08 100%)', c: '#D4A92A' },
+      layers: { n: tr('Layers', 'レイヤー'), sum: tr('Held out 90° or greater. Removes weight — the interior is encouraged to move.', '90°以上で持ち上げる。重さを取り除き — インテリアが動きやすくなります。'), bg: 'radial-gradient(130% 100% at 50% 30%, #B3A8FF 0%, #7B6CF0 50%, #33258F 100%)', c: '#7B6CF0' }
+    };
+    var PINK = 'radial-gradient(130% 100% at 50% 30%, #FF7AA8 0%, #F0306E 52%, #9A0F48 100%)', INK = 'radial-gradient(130% 100% at 50% 30%, #3A3A44 0%, #1E1E24 60%, #0E0E12 100%)', NAVY = 'radial-gradient(130% 100% at 50% 30%, #3B3F6E 0%, #1F2242 60%, #0D0F22 100%)';
+    var a = s.angle, k = a === 0 ? 'lines' : (a < 90 ? 'graduation' : 'layers'), t = T[k];
+    /* arc geometry: centre (120,170), radius 150; 0° points down, 90° right, 180° up */
+    var P = function (deg, r) { var q = deg * Math.PI / 180; return [120 + r * Math.sin(q), 170 + r * Math.cos(q)]; };
+    var h = P(a, 150), sw0 = P(0, 150);
+    var sweep = a < 1 ? '' : 'M' + sw0[0].toFixed(1) + ' ' + sw0[1].toFixed(1) + ' A150 150 0 0 0 ' + h[0].toFixed(1) + ' ' + h[1].toFixed(1);
+    var ticks = []; for (var dd = 0; dd <= 180; dd += 5) { var mj = dd % 90 === 0, md = !mj && dd % 15 === 0, q1 = P(dd, 156), q2 = P(dd, 150 + (mj ? 22 : md ? 15 : 10)); ticks.push({ x1: q1[0].toFixed(1), y1: q1[1].toFixed(1), x2: q2[0].toFixed(1), y2: q2[1].toFixed(1), w: mj ? 2.5 : 1, op: mj ? 1 : (md ? .6 : .3), c: mj ? '#DA1F26' : '#FFFFFF' }); }
+    var wedgeNow = a < 1 ? '' : (function () { var e = P(a, 150); return 'M120 170 L120 320 A150 150 0 0 0 ' + e[0].toFixed(1) + ' ' + e[1].toFixed(1) + ' Z'; })();
+    var segs20 = function (v) { var o = []; for (var ii = 0; ii < 20; ii++) o.push({ on: ii < Math.round(v * 20) ? '1' : '.16' }); return o; };
+    var arcDone = s.seen.lines && s.seen.graduation && s.seen.layers;
+    /* lab */
+    var S = ['square', 'round', 'triangle'], SN = { square: tr('Square', 'スクエア'), round: tr('Round', 'ラウンド'), triangle: tr('Triangle', 'トライアングル') }, SY = { square: '■', round: '●', triangle: '▲' };
+    var E = [['lines', T.lines.n, '0°', '#EE4B2B'], ['graduation', T.graduation.n, tr('< 90°', '90°未満'), '#D4A92A'], ['layers', T.layers.n, tr('90°+', '90°以上'), '#7B6CF0']];
+    var IMG = [['03622c7acfa0194c5b0a587443c1d4b9', '504401fac39802776850a3863c56f209', '6a14447bb59ed94047150144d4d9d5c9'], ['9dbe863dfa54169cae3e8dce5900f79b', '19666ce8d2142bee9a6241904695c8b0', '2d11da0b70aeba5991a39c3363433eaf'], ['de604fa3118d9d619e8546c5138539da', 'fa23b7649a29dd71c3ea37945ba79d0e', 'c59b90ac3916d03a4b42a6d72aa77b8b']];
+    var WHERE = {
+      lines: function (x) { return tr('A ' + (x === 'triangle' ? 'triangular' : x) + ' line, in the perimeter. Think of a bob — your one-length line.', SN[x] + 'のライン。ペリメーター（外周）で作ります。ボブ — ワンレングスのラインをイメージしてください。'); },
+      graduation: function (x) { return tr(SN[x] + ' graduation happens a little in the interior.', SN[x] + '・グラデーションは、インテリアで少しだけ起こります。'); },
+      layers: function (x) { return ({ square: tr('Layers happen outside to create the silhouette. Direct the hair up and out.', 'レイヤーは外側でシルエットを作ります。髪を上と外に向けて引き出します。'), round: tr('Layers happen outside to create the silhouette. Direct the hair straight out.', 'レイヤーは外側でシルエットを作ります。髪をまっすぐ外へ引き出します。'), triangle: tr('Layers happen outside to create the silhouette. Direct the hair straight out to a diagonal line.', 'レイヤーは外側でシルエットを作ります。髪をまっすぐ外へ、ダイアゴナルライン（斜め）に向けて引き出します。') })[x]; }
+    };
+    var nGot = Object.keys(s.got).length;
+    var rows = E.map(function (e, ri) { return { l: e[1], c: e[3], cells: S.map(function (x, ci) { var id = e[0] + '-' + x, open = !!s.got[id], on = s.sel === id; return { sym: SY[x], img: 'img/head-coming-soon.svg?v=p1-12121211' || IMG[ri][ci], rot: open ? 'transform:rotateY(180deg)' : '', ring: on ? 'inset 0 0 0 3px ' + e[3] + ', 0 0 18px ' + e[3] : 'inset 0 0 0 1px rgba(255,255,255,.15)', pressed: on ? 'true' : 'false', aria: SN[x] + ' · ' + e[1] + (open ? tr(' (collected)', '（獲得済み）') : ''), pick: function () { var g = Object.assign({}, self.state.got); var fresh = !g[id]; g[id] = 1; self.setState({ got: g, sel: id, pts: self.state.pts + (fresh ? 1 : 0), colPop: fresh ? Date.now() : self.state.colPop }); self.speak(SN[x] + ' · ' + e[1] + tr('. ', '。') + WHERE[e[0]](x)); } }; }) }; });
+    var selE = null, selS = null; if (s.sel) { var sp = s.sel.split('-'); selE = E.filter(function (e) { return e[0] === sp[0]; })[0]; selS = sp[1]; }
+    var labDone = nGot >= 9;
+    /* technique cards (steps 3–5): content from lessons 2.2 Lines / Graduation / Layers */
+    var TK = { 3: 'lines', 4: 'graduation', 5: 'layers' };
+    var SK = { sq: SN.square, ro: SN.round, tr: SN.triangle }, SKY = { sq: '■', ro: '●', tr: '▲' };
+    var lineW = function (sh) { return tr('A ' + sh + ' line, happening in the perimeter. Think of a bob — your one-length line.', ''); };
+    var TD = {
+      lines: { num: '04', sub: tr('3 basic Line Shapes', '3つの基本ライン・シェイプ'), range: '0°', w: { sq: tr('A square line, happening in the perimeter. Think of a bob — your one-length line.', 'スクエアのライン。ペリメーター（外周）で作ります。ボブ — ワンレングスのラインをイメージしてください。'), ro: tr('A round line, happening in the perimeter. Think of a bob — your one-length line.', 'ラウンドのライン。ペリメーター（外周）で作ります。ボブ — ワンレングスのラインをイメージしてください。'), tr: tr('A triangular line, happening in the perimeter. Think of a bob — your one-length line.', 'トライアングルのライン。ペリメーター（外周）で作ります。ボブ — ワンレングスのラインをイメージしてください。') }, img: { sq: ['50e5a8cc5301cdaf6f2581f10d7f1883', '927452bac62628666207d6255ee0110e'], ro: ['ee943b194424734621eab320a65945d7', '1c0379303bd448ee8233e6fead9a4448'], tr: ['5e9378d39152e9dd716a2a188b0e8e5f', '56f4364837c45e919f3bd6239a985db7'] } },
+      graduation: { num: '05', sub: tr('3 basic Graduation Shapes', '3つの基本グラデーション・シェイプ'), range: tr('Less than 90°', '90°未満'), w: { sq: tr('Square graduation happens a little in the interior.', 'スクエア・グラデーションは、インテリアで少しだけ起こります。'), ro: tr('Round graduation happens a little in the interior.', 'ラウンド・グラデーションは、インテリアで少しだけ起こります。'), tr: tr('Triangle graduation happens a little in the interior.', 'トライアングル・グラデーションは、インテリアで少しだけ起こります。') }, img: { sq: ['6f610163873cf74de6c7febf05e1778f', 'ac4cdb4cd8c7fd0ebcceaa4bf3583d0b'], ro: ['8339ca9f4e132cf0177c171d7f7c2762', '93fcd23e8000020da994838fa7e9823c'], tr: ['3af4d339ff38eac9e6c1f47b12dc9910', '1b01ef37eb2bbff7715e80c5c0864ce8'] } },
+      layers: { num: '06', sub: tr('3 basic Layering Shapes', '3つの基本レイヤー・シェイプ'), range: tr('90° or greater', '90°以上'), w: { sq: tr('Layers happen outside to create the silhouette. For a square, direct the hair up and out.', 'レイヤーは外側でシルエットを作ります。スクエアでは、髪を上と外に向けて引き出します。'), ro: tr('Layers happen outside to create the silhouette. For round, direct the hair straight out.', 'レイヤーは外側でシルエットを作ります。ラウンドでは、髪をまっすぐ外へ引き出します。'), tr: tr('Layers happen outside to create the silhouette. For a triangle, direct the hair straight out to a diagonal line.', 'レイヤーは外側でシルエットを作ります。トライアングルでは、髪をまっすぐ外へ、ダイアゴナルラインに向けて引き出します。') }, img: { sq: ['6bf170005132282fca231bdbc9a38202', '8ac860734e3ef287384b54def7b3fa8f'], ro: ['5a8b5e6f16eec13a11236167495080da', '846d59004540ff5ef7c703d85d06b0e4'], tr: ['d368e65479953c1b1e338b3ca92f7702', 'd22de4aa323c2cc414b69c37c1f49223'] } }
+    };
+    var tk = TK[step] || 'lines', td = TD[tk], tt = s.tab[tk], tSeen = s.sh[tk];
+    var techDone = function (key) { return Object.keys(s.sh[key]).length >= 3; };
+    var techSay = function (key) { var x = s.tab[key]; return SK[x] + ' · ' + T[key].n + tr('. ', '。') + TD[key].w[x]; };
+    /* where (step 7) */
+    var WD = {
+      lines: { name: T.lines.n, range: '0°', img: '5fa7447fd007a221bb009b1323fe267e', where: tr('Lines happen in the perimeter. Think of a bob — your one-length line.', 'ラインはペリメーター（外周）で起こります。ボブ — ワンレングスのラインをイメージしてください。'), dirs: [] },
+      graduation: { name: T.graduation.n, range: tr('Less than 90°', '90°未満'), img: '2fd5e10313d54f6398d2036efda4f754', where: tr('Graduation starts when the hair is held below 90° — around 45°. It happens a little in the interior.', 'グラデーションは、髪を90°より下 — 約45°で持つところから始まります。インテリアで少しだけ起こります。'), dirs: [] },
+      layers: { name: T.layers.n, range: '90° – 180°', img: '03bb083ec13c60494b6d95d13ae9ee2b', where: tr('Layers live above 90°. At 180° you are definitely layering. Layers happen outside to create the silhouette.', 'レイヤーは90°より上にあります。180°なら確実にレイヤーです。レイヤーは外側でシルエットを作ります。'), dirs: [] }
+    };
+    var wd = WD[s.wt], whereDone = Object.keys(s.wseen).length >= 3;
+    /* knowledge check (step 8): questions from lesson 2.2 Review */
+    var Q = [
+      { kind: tr('IDENTIFY', '見分ける'), prompt: tr('The hair is held down from where it lives, at 0°. Which technique is this?', '髪を生えている位置から0°で下に引いて持っています。これはどのテクニック？'), opts: [T.lines.n, T.graduation.n, T.layers.n], a: 0, area: 'arc', why: tr('Lines: held down from where it lives at 0°. The maximum amount of weight and bulk, with NO interior movement.', 'ライン：生えている位置から0°で下に引いて持つ。重さとボリュームが最大で、インテリアの動きはありません。') },
+      { kind: tr('PREDICT', '予測する'), prompt: tr('A section is held out from where it lives at 45°. What happens to the weight?', 'セクションを生えている位置から45°で持ち上げます。重さはどうなる？'), opts: [tr('Diffused — weight and bulk are removed', '分散 — 重さとボリュームが取り除かれる'), tr('Condensed — weight and bulk are created', '凝縮 — 重さとボリュームが生まれる'), tr('Unchanged — 45° has no effect on weight', '変わらない — 45°は重さに影響しない')], a: 1, area: 'arc', why: tr('Anything held out less than 90° is Graduation. It creates weight and bulk and discourages the interior hair to move.', '90°未満で持つものはすべてグラデーションです。重さとボリュームを生み、インテリアの髪を動きにくくします。') },
+      { kind: tr('DECIDE', '判断する'), prompt: tr('Your client wants the interior hair to move and less bulk. Where does your elevation need to be?', 'お客様はインテリアの髪を動かし、ボリュームを減らしたいと考えています。エレベーションはどこにすべき？'), opts: [tr('At 0°', '0°'), tr('Less than 90°', '90°未満'), tr('90° or greater', '90°以上')], a: 2, area: 'arc', why: tr('Layers — 90° or greater — encourage the interior hair to move and remove weight and bulk.', 'レイヤー（90°以上）は、インテリアの髪を動きやすくし、重さとボリュームを取り除きます。') },
+      { kind: tr('UNDERSTAND', '理解する'), prompt: tr('A silhouette is made up of which two things?', 'シルエットは、どの2つでできていますか？'), opts: [tr('A shape and an elevation', 'シェイプとエレベーション'), tr('A length and a texture', '長さと質感'), tr('A section and a guide', 'セクションとガイド')], a: 0, area: 'matrix', why: tr('Silhouettes are made up of 3 basic Shapes (Square, Round, Triangle) and Elevation (Lines, Graduation, Layers).', 'シルエットは、3つの基本シェイプ（スクエア・ラウンド・トライアングル）とエレベーション（ライン・グラデーション・レイヤー）でできています。') },
+      { kind: tr('DECIDE', '判断する'), prompt: tr('You have a Square · Lines silhouette. Which single change gives you Square · Layers?', 'スクエア・ラインのシルエットがあります。スクエア・レイヤーにするには、どの1つを変えますか？'), opts: [tr('Change the shape to Round', 'シェイプをラウンドに変える'), tr('Raise the elevation to 90° or greater', 'エレベーションを90°以上に上げる'), tr('Lower the elevation to less than 90°', 'エレベーションを90°未満に下げる')], a: 1, area: 'matrix', why: tr('The shape stays Square. Only the elevation moves — from 0° (Lines) to 90° or greater (Layers). One variable, a different silhouette.', 'シェイプはスクエアのまま。動くのはエレベーションだけ — 0°（ライン）から90°以上（レイヤー）へ。変数はひとつ、シルエットは別物になります。') },
+      { kind: tr('UNDERSTAND', '理解する'), prompt: tr('Where do layers happen?', 'レイヤーはどこで起こりますか？'), opts: [tr('In the perimeter', 'ペリメーター（外周）'), tr('A little in the interior', 'インテリアで少しだけ'), tr('Outside, to create the silhouette', '外側で、シルエットを作る')], a: 2, area: 'matrix', why: tr('Lines happen in the perimeter. Graduation happens a little in the interior. Layers happen outside to create the silhouette.', 'ラインはペリメーターで起こります。グラデーションはインテリアで少しだけ。レイヤーは外側でシルエットを作ります。') },
+      { kind: tr('PREDICT', '予測する'), prompt: tr('Your client tilts her head forward. What happens to the elevation lines?', 'お客様が頭を前に傾けました。エレベーションのラインはどうなる？'), opts: [tr('They stay where they are', 'その場に留まる'), tr('They tilt forward with the head', '頭と一緒に前に傾く'), tr('They no longer apply', '適用されなくなる')], a: 1, area: 'arc', why: tr('The lines are not stuck on the head. If the head tilts forward, so do these lines.', 'ラインは頭に固定されていません。頭が前に傾けば、ラインも傾きます。') }
+    ];
+    var NQ = Q.length, q = Q[Math.min(s.qi, NQ - 1)], answered = s.qpick !== null, right = answered && s.qpick === q.a;
+    var score = NQ - s.qmiss.length;
+    var missedAreas = {}; s.qmiss.forEach(function (i) { missedAreas[Q[i].area] = 1; });
+    var review = [];
+    if (s.qdone && missedAreas.arc) review.push({ l: tr('Practise: The Elevation Arc', '練習：エレベーション・アーク'), go: function () { self.go(1); } });
+    if (s.qdone && missedAreas.matrix) review.push({ l: tr('Practise: Nine-Silhouette Lab', '練習：9シルエット・ラボ'), go: function () { self.go(2); } });
+    /* recap (step 9) */
+    var RT_JA = ['シルエットは、3つの基本シェイプとエレベーションでできている。', 'ライン — 0° — 重さが最大、動きなし。', 'グラデーション — 90°未満 — 重さがあり、動きに支えられる。', 'レイヤー — 90°〜180° — 重さなし、動きが最大。', 'ラインはペリメーター、グラデーションはインテリアで少し、レイヤーは外側でシルエットを作る。', 'ラインは頭に固定されていない — 頭が前に傾けば、ラインも傾く。'], RT = ['Silhouettes are made up of 3 basic shapes and elevation.', 'Lines — 0° — the most weight, no movement.', 'Graduation — below 90° — weight, supported by movement.', 'Layers — 90° to 180° — no weight, the most movement.', 'Lines happen in the perimeter, graduation a little in the interior, layers outside to create the silhouette.', 'The lines are not stuck on the head — if the head tilts forward, so do they.'].map(function (e, i) { return tr(e, RT_JA[i]); });
+    var allTicked = s.ticks.every(Boolean);
+    /* what the voice reads when a card opens */
+    this._say = {
+      0: tr('9 Core Silhouettes. Silhouettes are made up of 3 basic shapes and elevation. Square. Round. Triangle.', '9つのコアシルエット。シルエットは、3つの基本シェイプとエレベーションでできています。スクエア。ラウンド。トライアングル。'),
+      3: techSay('lines'), 4: techSay('graduation'), 5: techSay('layers'),
+      6: tr('Understand the system. Three shapes times three elevations equals nine silhouettes. Not nine haircuts. Nine design techniques you adapt to every individual client.', 'システムを理解しよう。3つのシェイプかける3つのエレベーションは、9つのシルエット。9つのヘアカットではありません。お客様一人ひとりに合わせて使いこなす、9つのデザインテクニックです。'),
+      7: WD[s.wt].name + tr('. ', '。') + WD[s.wt].where,
+      8: s.qdone ? '' : q.prompt
+    };
+    this._sums = { lines: T.lines.sum, graduation: T.graduation.sum, layers: T.layers.sum };
+    this._Q = Q;
+    /* deck + peek: CARDS[i] = what waits after step i */
+    var CARDS = [
+      { kick: tr('Up next · Explore', '次へ · 探る'), title: tr('The Elevation Arc', 'エレベーション・アーク'), tease: tr('Why one degree changes everything.', '1°の違いが、すべてを変える。'), bg: 'radial-gradient(120% 80% at 30% 40%, #2A1416 0%, #0B0B0D 60%, #050506 100%)', need: '' },
+      { kick: tr('Up next · Explore', '次へ · 探る'), title: tr('Nine-Silhouette Lab', '9シルエット・ラボ'), tease: tr('Three shapes × three elevations. Collect them all.', '3つのシェイプ × 3つのエレベーション。全部集めよう。'), bg: INK, need: tr('Find all three techniques on the arc to unlock', 'アークで3つのテクニックをすべて見つけて解除') },
+      { kick: tr('Up next · Explore', '次へ · 探る'), title: T.lines.n, tease: tr('The perimeter. Your one-length line.', 'ペリメーター。ワンレングスのライン。'), bg: T.lines.bg, need: tr('Collect all nine silhouettes to unlock', '9つのシルエットをすべて集めて解除') },
+      { kick: tr('Up next · Explore', '次へ · 探る'), title: T.graduation.n, tease: tr('Weight, a little in the interior.', 'インテリアに少しだけ重さを。'), bg: T.graduation.bg, need: tr('Look at all three Line shapes to unlock', '3つのライン・シェイプをすべて見て解除') },
+      { kick: tr('Up next · Explore', '次へ · 探る'), title: T.layers.n, tease: tr('Outside — where the silhouette is made.', '外側 — シルエットが生まれる場所。'), bg: T.layers.bg, need: tr('Look at all three Graduation shapes to unlock', '3つのグラデーション・シェイプをすべて見て解除') },
+      { kick: tr('Up next · Understand', '次へ · 理解する'), title: '3 × 3 = 9', tease: tr('Nine techniques. Not nine haircuts.', '9つのテクニック。9つのヘアカットではない。'), bg: INK, need: tr('Look at all three Layering shapes to unlock', '3つのレイヤー・シェイプをすべて見て解除') },
+      { kick: tr('Up next · Understand', '次へ · 理解する'), title: tr('Where each technique lives', '各テクニックの場所'), tease: tr('Perimeter. Interior. Outside.', 'ペリメーター。インテリア。外側。'), bg: T[s.wt].bg, need: '' },
+      { kick: tr('Up next · Review', '次へ · 復習'), title: tr('Knowledge Check', '知識チェック'), tease: tr('7 questions. Show your Design Mindset.', '7つの質問。デザインマインドセットを示そう。'), bg: NAVY, need: tr('Look at all three techniques to unlock', '3つのテクニックをすべて見て解除') },
+      { kick: tr('Up next · Review', '次へ · 復習'), title: tr('Recap', 'まとめ'), tease: tr('What can you explain without looking?', '見ないで説明できるのはどれ？'), bg: PINK, need: tr('Finish the knowledge check to unlock', '知識チェックを終えて解除') },
+      { kick: tr('Finish line', 'ゴール'), title: tr('Close the lesson', 'レッスンを閉じる'), tease: tr('Put this card back in your wallet.', 'このカードをウォレットに戻そう。'), bg: PINK, need: tr('Tick all six to unlock', '6つすべてにチェックして解除') }
+    ];
+    var locked = (step === 1 && !arcDone) || (step === 2 && !labDone) || (step >= 3 && step <= 5 && !techDone(TK[step])) || (step === 7 && !whereDone) || (step === 8 && !s.qdone) || (step === 9 && !allTicked);
+    var C = CARDS[step] || CARDS[9];
+    var prog = [s.vid ? 1 : 0.35, Object.keys(s.seen).length / 3, nGot / 9, Object.keys(s.sh.lines).length / 3, Object.keys(s.sh.graduation).length / 3, Object.keys(s.sh.layers).length / 3, 1, Object.keys(s.wseen).length / 3, s.qdone ? 1 : s.qi / NQ, s.ticks.filter(Boolean).length / 6];
+    var pop = 'animation:pop .45s ease';
+    var DONE = 10;
+    var L = {
+      label: tr('2.2 · 9 Core Silhouettes', '2.2 · 9つのコアシルエット'), _lm: 1,
+      observe: tr('Observe', '観察'), t1a: tr('9 Core', '9つのコア'), t1b: tr('Silhouettes', 'シルエット'), idea: tr('The idea', 'ポイント'),
+      ideaA: tr('Silhouettes are made up of', 'シルエットは'), ideaB: tr('3 basic Shapes', '3つの基本シェイプ'), amp: tr('&', 'と'), ideaC: tr('Elevation', 'エレベーション'), ideaD: tr('.', 'でできています。'),
+      sq: SN.square, ro: SN.round, tri: SN.triangle, listen: tr('Listen', '聞く'),
+      arcK: tr('Explore · The Elevation Arc', '探る · エレベーション・アーク'), found: tr('found', '発見'), weight: tr('Weight', '重さ'), move: tr('Movement', '動き'),
+      labK: tr('Explore · The Lab', '探る · ラボ'), labT: tr('Collect all nine.', '9つすべて集めよう。'), collected: tr('collected', '獲得'),
+      flipA: tr('Tap a card to flip it. Every silhouette is', 'カードをタップしてめくろう。すべてのシルエットは'), flipB: tr('one shape', 'ひとつのシェイプ'), flipC: tr(' and ', 'と'), flipD: tr('one elevation', 'ひとつのエレベーション'), flipE: tr('.', 'でできています。'),
+      explore: tr('Explore', '探る'), seen: tr('seen', '確認'),
+      nineK: tr('Understand · The system', '理解する · システム'), shapes3: tr('3 shapes', '3つのシェイプ'), elev3: tr('3 elevations', '3つのエレベーション'), sils: tr('silhouettes', 'シルエット'),
+      notNine: tr('Not nine haircuts.', '9つのヘアカットではない。'), nineD: tr('Nine design techniques you adapt to every individual client.', 'お客様一人ひとりに合わせて使いこなす、9つのデザインテクニック。'),
+      whereK: tr('Understand · Where it lives', '理解する · どこにあるか'), whereT: tr('Where each technique lives', '各テクニックの場所'), tilt: tr('The lines aren\'t stuck on the head. If the head tilts forward, so do these lines.', 'ラインは頭に固定されていません。頭が前に傾けば、ラインも傾きます。'),
+      kcK: tr('Review · Knowledge Check', '復習 · 知識チェック'), firstTry: tr('First-try score', '1回目の正解数'), retake: tr('Retake check', 'もう一度チェック'),
+      recapK: tr('Review · Recap', '復習 · まとめ'), recapT: tr('Tick what you can explain without looking.', '見ないで説明できるものにチェック。'),
+      done: tr('Lesson complete', 'レッスン完了'), dt1: tr('You can read', '9つのシルエットすべてを'), dt2: tr('all nine silhouettes.', '読み取れるようになりました。'), mind: tr('Design Mindset', 'デザインマインドセット'),
+      kc: tr('Knowledge check', '知識チェック'), first: tr('first try', '1回目で正解'), pk: tr('Lesson 2.2', 'レッスン 2.2'), pt: tr('9 Core Silhouettes', '9つのコアシルエット'),
+      nk: tr('Up next · Lesson 3.0', '次へ · レッスン 3.0'), nt1: tr('Introduction', 'レイヤリング'), nt2: tr('to Layering', '入門'), ntease: tr('Where the hair moves, and how you control it.', '髪がどこで動き、どうコントロールするか。'),
+      replay: tr('Replay', 'もう一度'), back: tr('Back to Contents', '目次へ戻る'), tabFs: ja ? '11px' : '13px'
+    };
+    var V = {
+      toastOn: !!s.toast, toast: s.toast || '',
+      L: Object.assign(L, langMenuVals(self, s.lang || 'en', function () { self.hush(); self._lastK = null; })), toggleLang: function () { self.setState({ langMenu: !self.state.langMenu }); },
+      sayObs: function () { self.speak(self._say[0]); },
+      segs: prog.map(function (p, i) { return { st: (i < step || step === DONE) ? 'width:100%' : (i === step ? 'width:' + Math.round(p * 100) + '%;transition:width .4s' : 'width:0') }; }),
+      pts: s.pts, ptAnim: '',
+      isObs: step === 0, isArc: step === 1, isLab: step === 2, isTech: step >= 3 && step <= 5, isNine: step === 6, isWhere: step === 7, isQuiz: step === 8, isRecap: step === 9, isDone: step === DONE, showStack: step < DONE,
+      stack1: C.bg, stack2: (CARDS[step + 1] || CARDS[9]).bg,
+      cardCls: s.anim === 'away' ? 'away' : 'rise',
+      playVid: function () { self.hush(); self.setState({ vid: true, vidOn: true }); }, vidOn: !!s.vidOn && step === 0, vidLabel: tr('Watch · 1:46', '見る · 1:46'),
+      tC: t.c, wedgeNow: wedgeNow, nFound: Object.keys(s.seen).length, wSeg: segs20(Math.max(0.04, 1 - a / 135)), mSeg: segs20(Math.min(1, Math.max(0.04, a / 135))),
+      techs: E.map(function (e) { var on = e[0] === k, ok = !!s.seen[e[0]]; return { l: e[1], r: e[0] === 'lines' ? '0°' : (e[0] === 'graduation' ? tr('Less than 90°', '90°未満') : tr('More than 90°', '90°以上')), c: e[3], mark: ok ? '✓' : '', st: on ? 'color:#FFFFFF' : 'color:rgba(255,255,255,.45)', line: on ? 'width:100%' : 'width:0', go: function () { self.touch(); self.setAngle(e[0] === 'lines' ? 0 : (e[0] === 'graduation' ? 45 : 135)); } }; }),
+      angle: a, tName: t.n, tSum: t.sum, arcBg: t.bg, arcAria: 'Elevation arc. Hair held at ' + a + ' degrees: ' + t.n + '. Drag the handle.',
+      angAnim: (a === 0 || a === 90 || a === 180) ? pop : '',
+      hx: h[0].toFixed(1), hy: h[1].toFixed(1), sweep: sweep, ticks: ticks,
+      gradFill: k === 'graduation' ? 'rgba(255,255,255,.28)' : 'rgba(255,255,255,.08)', layFill: k === 'layers' ? 'rgba(255,255,255,.28)' : 'rgba(255,255,255,.08)',
+      wPct: Math.round(100 * Math.max(0.04, 1 - a / 135)), mPct: Math.round(100 * Math.min(1, Math.max(0.04, a / 135))),
+      found: E.map(function (e) { var ok = !!s.seen[e[0]]; return { l: e[1], mark: ok ? '✓' : '○', st: ok ? 'background:#FFFFFF;color:' + e[3] : 'background:rgba(255,255,255,.14);color:#FFFFFF' }; }),
+      arcDown: function (e) { self.touch(); self._drag = true; try { e.currentTarget.setPointerCapture(e.pointerId); } catch (x) {} self.arcAt(e); },
+      arcMove: function (e) { if (self._drag) { self.touch(); self.arcAt(e); } },
+      arcUp: function () { self._drag = false; },
+      rows: rows, nGot: nGot, colAnim: s.colPop && Date.now() - s.colPop < 500 ? pop : '',
+      hasSel: !!selE, noSel: !selE, selTitle: selE ? SN[selS] + ' · ' + selE[1] : '', selRange: selE ? selE[2] : '', selCol: selE ? selE[3] : '#FFFFFF', selWhere: selE ? WHERE[selE[0]](selS) : '',
+      /* technique card */
+      tBg: T[tk].bg, tNum: td.num, tN: T[tk].n, tRange: td.range, tSub: td.sub,
+      tTabs: ['sq', 'ro', 'tr'].map(function (x) { var on = x === tt; return { sym: SKY[x], l: SK[x], pressed: on ? 'true' : 'false', dot: tSeen[x] ? '1' : '0', st: on ? 'background:#FFFFFF;color:' + T[tk].c : 'background:rgba(255,255,255,.16);color:#FFFFFF', pick: function () { var tb = Object.assign({}, self.state.tab), sh = Object.assign({}, self.state.sh), m = Object.assign({}, sh[tk]); var fresh = !m[x]; tb[tk] = x; m[x] = 1; sh[tk] = m; self.setState({ tab: tb, sh: sh, tPopAt: Date.now(), pts: self.state.pts + (fresh ? 1 : 0) }); self.speak(SK[x] + ' · ' + T[tk].n + tr('. ', '。') + td.w[x]); } }; }),
+      tDiag: 'img/head-coming-soon.svg?v=p1-12121211' || td.img[tt][0], tModel: 'img/head-coming-soon.svg?v=p1-12121211' || td.img[tt][1], tDiagAlt: 'Head diagram: ' + SK[tt].toLowerCase() + ' ' + T[tk].n.toLowerCase() + ' shape', tModelAlt: 'Model in profile with a ' + SK[tt].toLowerCase() + ' ' + T[tk].n.toLowerCase() + ' haircut',
+      tPop: s.tPopAt && Date.now() - s.tPopAt < 500 ? 'animation:rise .4s both' : '',
+      tTitle: SK[tt] + ' · ' + T[tk].n, tWhere: td.w[tt], tCount: Object.keys(tSeen).length,
+      /* where card */
+      wImgH: '252px', wInfoTop: '428px', wIsLines: s.wt === 'lines', wIsGrad: s.wt === 'graduation', wIsLay: s.wt === 'layers', wLinesLabel: T.lines.n,
+      wBg: T[s.wt].bg, wImg: 'img/head-coming-soon.svg?v=p1-12121211' || LI(wd.img, s.lang), wAlt: 'Elevation arc, ' + wd.name.toLowerCase() + ' highlighted', wName: wd.name, wRange: wd.range, wWhere: wd.where, wDirs: wd.dirs,
+      wTabs: ['lines', 'graduation', 'layers'].map(function (x) { var on = x === s.wt; return { l: WD[x].name, pressed: on ? 'true' : 'false', dot: s.wseen[x] ? '1' : '0', st: on ? 'background:#FFFFFF;color:' + T[x].c : 'background:rgba(255,255,255,.16);color:#FFFFFF', pick: function () { var w = Object.assign({}, self.state.wseen); w[x] = 1; self.setState({ wt: x, wseen: w }); self.speak(WD[x].name + tr('. ', '。') + WD[x].where); } }; }),
+      /* quiz */
+      partyOn: !!s.party, inQuiz: !s.qdone, quizDone: s.qdone, answered: answered && !s.qdone,
+      qHead: s.qdone ? tr('Done', '完了') : (s.qi + 1) + ' / ' + NQ, qKind: q.kind, qPrompt: q.prompt,
+      qBars: Q.map(function (x, i) { var miss = s.qmiss.indexOf(i) >= 0; return { c: (i < s.qi || s.qdone) ? (miss ? '#FF8A8A' : '#8EE0BE') : (i === s.qi ? 'rgba(255,255,255,.7)' : 'rgba(255,255,255,.18)') }; }),
+      qOpts: q.opts.map(function (txt, i) { var picked = answered && i === s.qpick, isA = i === q.a; return { text: txt, mark: 'ABC'[i], st: picked ? (isA ? 'background:#8EE0BE;color:#14162A' : 'background:#FF8A8A;color:#14162A') : 'background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);color:#FFFFFF', badge: picked ? 'background:#14162A;color:#FFFFFF' : 'background:rgba(255,255,255,.14);color:#FFFFFF', pick: function () { if (self.state.qpick !== null) return; var miss = self.state.qmiss, R = self.state.qrev; var first = !R && miss.indexOf(self.state.qi) < 0; if (i !== q.a && first) miss = miss.concat([self.state.qi]); self.setState({ qpick: i, qmiss: miss, pts: self.state.pts + (i === q.a && first && !self.state.retake ? 5 : 0) }); self.hush(); self.sfx(i === q.a ? 'tada' : 'buzz'); if (i === q.a) { self.setState({ party: Date.now() }); clearTimeout(self._partyT); self._partyT = setTimeout(function () { self.setState({ party: 0 }); }, 1800); } } }; }),
+      fbBg: right ? '#8EE0BE' : '#FFD2D2', verdict: right ? tr('Correct.', '正解！') : tr('Not quite — here is the principle.', '惜しい — ポイントはこちら。'), qWhy: q.why,
+      qActLabel: right ? (s.qi === NQ - 1 ? tr('See results', '結果を見る') : tr('Next question', '次の質問')) : tr('Try again', 'もう一度'),
+      qAct: function () { if (!right) { self.setState({ qpick: null }); return; } var R = self.state.qrev; if (R) { if (R.i + 1 < R.list.length) { var nq = R.list[R.i + 1]; self.speak(Q[nq].prompt); self.setState({ qrev: { list: R.list, i: R.i + 1 }, qi: nq, qpick: null, party: 0 }); } else self.setState({ qrev: null, reviewed: true, qdone: true, qpick: null, party: 0 }); return; } if (self.state.qi === NQ - 1) self.setState({ qdone: true, qpick: null, qmiss0: self.state.qmiss0 == null ? self.state.qmiss.length : self.state.qmiss0 }); else { var nx = self.state.qi + 1; self.speak(Q[nx].prompt); self.setState({ qi: nx, qpick: null, party: 0 }); } },
+      score: score, review: review,
+      qSummary: score === NQ ? tr('You can read shape and elevation as separate decisions. That is the foundation for Module 3.', 'シェイプとエレベーションを別々の判断として読み取れています。これがモジュール3の土台です。') : tr('Revisit the area below, then retake the check. Completion reflects understanding, not time spent.', '下のエリアを見直してから、もう一度チェックしましょう。完了は、かけた時間ではなく理解で決まります。'),
+      qRestart: function () { self.speak(Q[0].prompt); self.setState({ qi: 0, qpick: null, qmiss: [], qdone: false, party: 0, retake: true, qrev: null }); },
+      /* recap */
+      checks: RT.map(function (txt, i) { var on = s.ticks[i]; return { text: txt, mark: on ? '✓' : '', pressed: on ? 'true' : 'false', st: on ? 'background:#FFFFFF;color:#9A0F48' : 'background:rgba(255,255,255,.14);color:#FFFFFF', box: on ? 'background:#F0306E;color:#FFFFFF' : 'box-shadow:inset 0 0 0 2px rgba(255,255,255,.7)', pick: function () { var n = self.state.ticks.slice(); n[i] = !n[i]; self.setState({ ticks: n }); } }; }),
+      doneHint: allTicked ? tr('Ready. Swipe up to close the lesson.', '準備完了。上にスワイプしてレッスンを閉じよう。') : tr('Tick all six to complete the lesson.', '6つすべてにチェックしてレッスンを完了。'),
+      /* peek */
+      showPeek: step < DONE, peekLocked: locked, peekOpen: !locked && step < DONE,
+      peekBg: C.bg, peekKicker: locked ? tr('Locked', 'ロック中') : C.kick, peekTitle: C.title, peekTease: locked ? C.need : C.tease,
+      peekBlur: locked ? 'blur(3px)' : 'none', peekAria: locked ? C.need : 'Next: ' + C.title,
+      peekBtn: locked ? 'background:rgba(255,255,255,.18)' : 'background:#FFFFFF;animation:peek 1.6s ease-in-out infinite',
+      peekAnim: locked ? 'opacity:.9' : 'animation:peek 2.4s ease-in-out infinite',
+      next: function () { if (!locked && step < DONE) self.go(step + 1); },
+      canBack: step > 0 && step < DONE, back: function () { if (step > 0) self.go(step - 1); },
+      pkDown: function (e) { self._py = e.clientY; }, pkUp: function (e) { if (self._py != null && self._py - e.clientY > 30 && !locked && step < DONE) self.go(step + 1); self._py = null; },
+      restart: function () { self.setState(self.fresh()); }
+    };
+    var lgG = s.lang || 'en', missedN = s.qmiss.length, complete = !!s.passed, inRev = !!s.qrev;
+    if (s.qdone && !s.passed && (missedN === 0 || s.reviewed) && !s.retake) { setTimeout(function () { if (!self.state.passed) self.setState({ passed: true }); }, 0); complete = true; }
+    V.revOn = s.qdone && missedN > 0 && !s.reviewed && !inRev; V.revLbl = gmt('Review what you missed', lgG);
+    V.startRev = function () { var list = self.state.qmiss.slice(); if (!list.length) return; self.hush(); self.speak(Q[list[0]].prompt); self.setState({ qrev: { list: list, i: 0 }, qdone: false, qi: list[0], qpick: null, party: 0 }); if (self.state.step !== 8) self.go(8); };
+    if (inRev) { V.qHead = gmt('Review what you missed', lgG) + ' · ' + (s.qrev.i + 1) + ' / ' + s.qrev.list.length; if (right) V.qActLabel = s.qrev.i + 1 < s.qrev.list.length ? gmt('Next missed question', lgG) : tr('Done', '完了'); V.canBack = false; }
+    if (s.reviewed && s.qdone) { V.qSummary = tr('You can read shape and elevation as separate decisions. That is the foundation for Module 3.', 'シェイプとエレベーションを別々の判断として読み取れています。これがモジュール3の土台です。'); V.review = []; }
+    V.rwMax = 53; V.rwComplete = complete; V.rwNot = !complete; V.rwStamp = gmt('COMPLETE', lgG); V.rwStampOp = complete ? 1 : 0; V.rwAlmost = gmt('Almost there.', lgG); V.rwReview = gmt('Review what you missed', lgG); V.rwRec = gmt('Recommended next', lgG);
+    V.rwDoneK = complete ? L.done : gmt('Not complete yet', lgG);
+    V.rwLeft = gmt('Not complete yet', lgG) + ' · ' + (lgG === 'ja' ? missedN + '問を復習' : missedN + ' ' + gmt('to review', lgG));
+    if (!s.qdone && !inRev && missedN === 0 && step === DONE) V.rwLeft = gmt('Not complete yet', lgG);
+    if (step === DONE && complete && !this._cele) { this._cele = true; setTimeout(function () { self.sfx('tada'); self.setState({ party: Date.now() }); setTimeout(function () { self.setState({ party: 0 }); }, 1800); }, 500); }
+    if (step !== DONE) this._cele = false;
+    var TT = [L.t1a + ' ' + L.t1b].concat(CARDS.map(function (c) { return c.title; }));
+    var rec = { pts: s.pts, max: 53, first: s.qdone || s.passed ? NQ - (s.qmiss0 != null ? s.qmiss0 : missedN) : 0, qs: NQ, complete: step === DONE && complete, card: (step < DONE && !inRev) ? step : null, cards: 11, href: 'Ch2Deck.dc.html', sub: gmt('Card', lgG) + ' ' + (Math.min(step, 10) + 1) + '/11 · ' + (TT[step] || '') };
+    var rk = JSON.stringify(rec); if (rk !== this._rk) { this._rk = rk; progLesson('2.2', rec); }
+    return V;
+  }
+  arcAt(e) {
+    var r = e.currentTarget.getBoundingClientRect(), sx = 358 / r.width, x = (e.clientX - r.left) * sx - 120, y = (e.clientY - r.top) * sx - 170;
+    var deg = Math.atan2(x, y) * 180 / Math.PI; /* 0 = down, 90 = right, 180 = up */
+    if (x < 0) deg = y < 0 ? 180 : 0;
+    this.setAngle(deg);
+  }
+}
+</script>
+
+
+</body></html>
