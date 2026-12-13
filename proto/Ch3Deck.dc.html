@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="mahd-build" content="p2-12131925 2026-12-13">
+<script>window.__resources={"https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js":"vendor/react.production.min.js?v=p2-12131925","https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js":"vendor/react-dom.production.min.js?v=p2-12131925"};(function(){var ic=document.createElement("link");ic.rel="icon";ic.href="data:,";document.head.appendChild(ic);function fit(){var w=window.innerWidth||390;document.documentElement.style.zoom=w<390?String(w/390):"";}fit();addEventListener("resize",fit);addEventListener("DOMContentLoaded",function(){var b=document.createElement("div");b.id="mahd-build";b.textContent="build p2-12131925 · 2026-12-13";document.body.appendChild(b);});})();(function(){var MISS="head-coming-soon.svg";window.__mahdNoModel=false;
+function ov(c){if(!c||c.__mahdOv||!c.parentNode)return;c.__mahdOv=1;var p=c.parentNode;if(getComputedStyle(p).position==="static")p.style.position="relative";var d=document.createElement("div");d.className="mahd-3d-ph";d.style.cssText="position:absolute;left:"+c.offsetLeft+"px;top:"+c.offsetTop+"px;width:"+(c.offsetWidth||c.width)+"px;height:"+(c.offsetHeight||c.height)+"px;display:flex;align-items:center;justify-content:center;background:#3A393F;pointer-events:none;z-index:5;border-radius:inherit";d.innerHTML='<div style="padding:12px 16px;border:1.5px dashed rgba(255,255,255,.5);border-radius:14px;color:#F1F1F3;font:700 14px/1.3 Mulish,Helvetica,Arial,sans-serif;text-align:center">3D head coming soon</div>';p.appendChild(d);}
+function sweep(){var cs=document.querySelectorAll("canvas");for(var i=0;i<cs.length;i++)if(cs[i].__mahdGL)ov(cs[i]);}
+var gc=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(t){if(/webgl/.test(String(t))){this.__mahdGL=1;if(window.__mahdNoModel){var c=this;setTimeout(function(){ov(c);},0);}}return gc.apply(this,arguments);};
+var f=window.fetch;window.fetch=function(u){var s=typeof u==="string"?u:(u&&u.url)||"";if(s.indexOf(MISS)>=0){window.__mahdNoModel=true;setTimeout(sweep,0);setTimeout(sweep,400);return new Promise(function(){});}return f.apply(this,arguments);};})();</script>
+<style>html,body{background:#FFFFFF;overflow-x:hidden}#dc-root{max-width:390px;margin:0 auto}#mahd-build{position:fixed;right:4px;bottom:2px;z-index:99999;font:600 9px/1.2 -apple-system,Helvetica,Arial,sans-serif;color:rgba(40,39,45,.55);background:rgba(255,255,255,.7);padding:1px 4px;border-radius:4px;pointer-events:none}</style>
+
+<script src="vendor/dc-runtime.js?v=p2-12131925"></script>
+<meta name="hz:slide-selector" content="[data-canvas-width]"><meta name="hz:canvas-width" content="390"><meta name="hz:canvas-height" content="844"></head>
+<body>
+<x-dc>
+<helmet>
+<style>/* cyrillic-ext */
+
+/* cyrillic */
+
+/* vietnamese */
+
+/* latin-ext */
+
+/* latin */
+@font-face {
+  font-family: 'Mulish';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/50220d00.woff2?v=p2-12131925") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+
+/* cyrillic */
+
+/* vietnamese */
+
+/* latin-ext */
+
+/* latin */
+@font-face {
+  font-family: 'Mulish';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/50220d00.woff2?v=p2-12131925") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+
+/* cyrillic */
+
+/* vietnamese */
+
+/* latin-ext */
+
+/* latin */
+@font-face {
+  font-family: 'Mulish';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/50220d00.woff2?v=p2-12131925") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+
+/* cyrillic */
+
+/* vietnamese */
+
+/* latin-ext */
+
+/* latin */
+@font-face {
+  font-family: 'Mulish';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("fonts/50220d00.woff2?v=p2-12131925") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+
+/* cyrillic */
+
+/* vietnamese */
+
+/* latin-ext */
+
+/* latin */
+@font-face {
+  font-family: 'Mulish';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("fonts/50220d00.woff2?v=p2-12131925") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+
+/* cyrillic */
+
+/* greek-ext */
+
+/* greek */
+
+/* math */
+
+/* symbols */
+
+/* vietnamese */
+
+/* latin-ext */
+
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/665db5e1.woff2?v=p2-12131925") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+
+/* cyrillic */
+
+/* greek-ext */
+
+/* greek */
+
+/* math */
+
+/* symbols */
+
+/* vietnamese */
+
+/* latin-ext */
+
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/665db5e1.woff2?v=p2-12131925") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+
+/* cyrillic */
+
+/* greek-ext */
+
+/* greek */
+
+/* math */
+
+/* symbols */
+
+/* vietnamese */
+
+/* latin-ext */
+
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/665db5e1.woff2?v=p2-12131925") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+
+/* cyrillic */
+
+/* greek-ext */
+
+/* greek */
+
+/* math */
+
+/* symbols */
+
+/* vietnamese */
+
+/* latin-ext */
+
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/665db5e1.woff2?v=p2-12131925") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin */
+
+</style>
+
+<style>
+body{margin:0}
+@keyframes rise{0%{transform:translateY(120px) scale(.92);opacity:0}100%{transform:none;opacity:1}}
+@keyframes away{0%{transform:none;opacity:1}100%{transform:translateY(-140%) rotate(-7deg) scale(.9);opacity:0}}
+@keyframes peek{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes glow{0%,100%{box-shadow:0 0 0 rgba(255,255,255,0)}50%{box-shadow:0 0 34px rgba(255,255,255,.45)}}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.3)}100%{transform:scale(1)}}
+@keyframes stamp{0%{transform:scale(2.4) rotate(-14deg);opacity:0}70%{transform:scale(.92) rotate(-14deg);opacity:1}100%{transform:scale(1) rotate(-14deg);opacity:1}}
+@keyframes slidein{0%{transform:translateY(-120%) rotate(6deg)}70%{transform:translateY(8px) rotate(-1deg)}100%{transform:none}}
+@keyframes lift2{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes burst{0%{transform:translate(0,0) scale(.3);opacity:0}25%{transform:translate(calc(var(--dx)*.4),-120px) scale(1.5);opacity:1}100%{transform:translate(var(--dx),-330px) scale(1) rotate(25deg);opacity:0}}
+@keyframes tada{0%{transform:scale(.2) rotate(-8deg);opacity:0}55%{transform:scale(1.25) rotate(3deg);opacity:1}80%{transform:scale(1)}100%{transform:scale(1);opacity:1}}
+.pty{position:absolute;bottom:90px;font-size:44px;line-height:1;animation:burst 1.5s cubic-bezier(.2,.8,.3,1) both}
+.away{animation:away .45s cubic-bezier(.5,0,.8,.3) forwards}
+.rise{animation:rise .55s cubic-bezier(.2,.9,.25,1.1) both}
+.card{position:absolute;left:16px;right:16px;top:96px;height:600px;border-radius:30px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.flat{background:#1C1C21;box-shadow:inset 0 3px 0 #8EE0BE, inset 0 0 0 1px rgba(255,255,255,.06), 0 30px 60px rgba(0,0,0,.45)}
+.kick{font:800 11px/1 Mulish, sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.mint{color:#8EE0BE}
+.big{position:absolute;right:-10px;top:-40px;font:900 260px/1 Roboto, sans-serif;letter-spacing:-.06em;pointer-events:none}
+.pill{all:unset;cursor:pointer;box-sizing:border-box;display:block;text-align:center;border-radius:999px;background:#DA1F26;color:#FFFFFF;font:800 14px/1 Mulish, sans-serif}
+.ghost{all:unset;cursor:pointer;box-sizing:border-box;display:block;text-align:center;border-radius:999px;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.85);color:#FFFFFF;font:800 14px/1 Mulish, sans-serif}
+.more{font:800 12px/1 Mulish, sans-serif;text-decoration:underline;text-underline-offset:3px;opacity:.8;white-space:nowrap}
+</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;position:relative;overflow:hidden;font-family:Mulish, sans-serif;color:#FFFFFF;background:#0E0E11" data-canvas-width="390" data-canvas-height="844" data-document-role="page" data-label="Chapter 3 · Sectioning &amp; Direction — card deck">
+  <!-- story progress + header -->
+  <div style="position:absolute;left:16px;right:16px;top:14px;z-index:20">
+    <div style="display:flex;gap:4px">
+      <sc-for list="{{segs}}" as="sg" hint-placeholder-count="7"><div style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.18);overflow:hidden"><div style="height:3px;border-radius:2px;background:#8EE0BE;{{sg.st}}"></div></div></sc-for>
+    </div>
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-top:10px">
+      <div style="display:flex;align-items:center;gap:4px"><a href="ContentsWalletColor.dc.html" aria-label="{{L.close}}" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;margin-left:-8px;color:#FFFFFF;text-decoration:none"><svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></a><sc-if value="{{canBack}}" hint-placeholder-val="{{false}}"><button type="button" sc-camel-on-click="{{back}}" aria-label="{{L.prev}}" style="all:unset;cursor:pointer;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22);display:flex;align-items:center;justify-content:center"><svg width="16" height="16" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button></sc-if></div>
+      <div style="flex:1;margin:0 8px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:800 10px/1 Mulish, sans-serif;letter-spacing:.06em;text-transform:uppercase;opacity:.8">{{L.label}}</div>
+      <div style="display:flex;align-items:center;gap:8px">
+        <button type="button" sc-camel-on-click="{{sayCard}}" aria-label="{{L.listen}}" style="all:unset;cursor:pointer;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22);display:flex;align-items:center;justify-content:center"><svg width="14" height="14" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="#FFFFFF"></path><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"></path></svg></button>
+        <span style="position:relative;display:inline-block"><button type="button" sc-camel-on-click="{{toggleLang}}" aria-label="{{L.langAria}}" aria-haspopup="menu" aria-expanded="{{L.langMenuOn}}" style="all:unset;display:inline-flex;align-items:center;gap:5px;cursor:pointer;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28);font:800 11px/1 Mulish, sans-serif;letter-spacing:.04em;white-space:nowrap"><svg width="13" height="13" sc-camel-view-box="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" style="flex:none"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.6 2.8 2.6 15.2 0 18M12 3c-2.6 2.8-2.6 15.2 0 18"></path></svg>{{L.langBtn}}</button><sc-if value="{{L.langMenuOn}}" hint-placeholder-val="{{false}}"><div role="menu" style="position:absolute;top:calc(100% + 8px);right:0;z-index:300;min-width:168px;padding:6px;border-radius:16px;background:#FFFFFF;box-shadow:0 12px 32px rgba(0,0,0,.28);color:#28272D"><sc-for list="{{L.langs}}" as="lg" hint-placeholder-count="5"><button type="button" role="menuitemradio" aria-checked="{{lg.on}}" sc-camel-on-click="{{lg.pick}}" style="all:unset;cursor:pointer;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:10px 12px;border-radius:10px;font:700 14px/1.2 Mulish, sans-serif;background:{{lg.bg}};color:#28272D"><span>{{lg.name}}</span><span style="color:#DA1F26;font-weight:900;opacity:{{lg.tick}}">✓</span></button></sc-for></div></sc-if></span>
+        <div style="display:inline-flex;align-items:center;gap:5px;font:800 12px/1 Mulish, sans-serif;color:#FFD08A" aria-label="{{L.ptsAria}}"><svg width="14" height="14" sc-camel-view-box="0 0 24 24" fill="#FFD08A" aria-hidden="true"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"></path></svg><span>{{pts}}</span></div>
+      </div>
+    </div>
+  </div>
+  <sc-if value="{{toastOn}}" hint-placeholder-val="{{false}}"><div role="status" style="position:absolute;left:20px;right:20px;top:62px;z-index:30;border-radius:16px;background:#FFFFFF;color:#1C1C21;padding:12px 14px;font:700 12px/1.45 Mulish, sans-serif;box-shadow:0 12px 30px rgba(0,0,0,.4)">{{toast}}</div></sc-if>
+  <sc-if value="{{showStack}}" hint-placeholder-val="{{true}}">
+    <div style="position:absolute;left:30px;right:30px;top:96px;height:600px;border-radius:30px;background:#2A2A31;transform:translateY(-22px) scale(.88);opacity:.5"></div>
+    <div style="position:absolute;left:24px;right:24px;top:96px;height:600px;border-radius:30px;background:#232329;transform:translateY(-11px) scale(.94);opacity:.8"></div>
+  </sc-if>
+  <!-- ===== 0 · OBSERVE · cover (gradient, 3D head cycles the three sections) ===== -->
+  <sc-if value="{{isObs}}" hint-placeholder-val="{{true}}">
+    <div class="card {{cardCls}}" style="background:radial-gradient(130% 100% at 50% 30%, #8EE0BE 0%, #3F9478 52%, #18493E 100%)">
+      <div class="big" style="color:rgba(255,255,255,.12)">03</div>
+      <div style="position:relative;padding:26px 24px 0">
+        <div class="kick" style="color:#D9FFF0">{{L.observe}} · {{L.chap}} 3</div>
+        <h1 style="margin:10px 0 0;font:900 38px/1 Roboto, sans-serif;letter-spacing:-.01em">{{L.t1a}}<br>{{L.t1b}}</h1>
+      </div>
+      <div style="position:absolute;left:20px;right:20px;top:136px;height:250px;border-radius:20px;background:rgba(0,0,0,.22);overflow:hidden;touch-action:none;user-select:none">
+        <canvas data-sec3d="{{secUid}}" width="318" height="250" role="img" aria-label="{{L.cov3d}}" style="display:block;width:318px;height:250px;cursor:grab"></canvas>
+        <div style="position:absolute;left:12px;top:10px;font:800 9px/1 Mulish, sans-serif;letter-spacing:.16em;text-transform:uppercase;opacity:.85;pointer-events:none">3D · {{covMode}}</div>
+      </div>
+      <div style="position:absolute;left:20px;right:20px;bottom:20px;display:flex;flex-direction:column;gap:8px">
+        <sc-for list="{{obsQ}}" as="q" hint-placeholder-count="3"><button type="button" sc-camel-on-click="{{q.pick}}" aria-pressed="{{q.on}}" style="all:unset;cursor:pointer;box-sizing:border-box;min-height:46px;border-radius:14px;background:rgba(0,0,0,.24);padding:8px 14px;display:flex;align-items:center;gap:10px;font:800 14px/1.2 Mulish, sans-serif"><span style="font:900 12px/1 Roboto, sans-serif;opacity:.8">{{q.n}}</span><span>{{q.label}}</span><span style="margin-left:auto;font:900 13px/1 Roboto, sans-serif">{{q.tick}}</span></button></sc-for>
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- ===== SECTIONING LAB · mint 3D head, stripes in code (cards 1 and 4) ===== -->
+  <sc-if value="{{isSec}}" hint-placeholder-val="{{false}}">
+    <div class="card flat {{cardCls}}" style="display:flex;flex-direction:column;gap:10px;padding:22px 16px 16px;box-sizing:border-box">
+      <div style="padding:0 4px;flex:none">
+        <div class="kick mint">{{sKick}} · {{sSeen}}/{{sN}}</div>
+        <h2 style="margin:8px 0 0;font:900 24px/1.08 Roboto, sans-serif">{{sTitle}}</h2>
+      </div>
+      <div style="flex:none;display:flex;justify-content:center;gap:6px"><sc-for list="{{secViews}}" as="v" hint-placeholder-count="3"><button type="button" sc-camel-on-click="{{v.pick}}" aria-pressed="{{v.on}}" style="all:unset;cursor:pointer;padding:7px 12px;border-radius:999px;font:800 11px/1 Mulish, sans-serif;{{v.st}}">{{v.label}}</button></sc-for></div>
+      <div style="flex:0 0 250px;position:relative;border-radius:18px;background:radial-gradient(120% 100% at 50% 40%,#3A3944 0%,#1E1D24 100%);overflow:hidden;touch-action:none;user-select:none">
+        <canvas data-sec3d="{{secUid}}" width="326" height="250" role="img" aria-label="{{sTitle}}" style="display:block;width:100%;height:250px;cursor:grab"></canvas>
+      </div>
+      <div style="flex:none;text-align:center;font:700 9.5px/1 Mulish, sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.55">3D · {{L.drag}}</div>
+      <div role="group" style="flex:none;display:flex;gap:6px"><sc-for list="{{sOpts}}" as="o" hint-placeholder-count="3"><button type="button" sc-camel-on-click="{{o.pick}}" aria-pressed="{{o.on}}" style="all:unset;cursor:pointer;box-sizing:border-box;flex:1;text-align:center;padding:12px 4px;border-radius:999px;font:800 13px/1 Mulish, sans-serif;{{o.st}}">{{o.label}}{{o.tick}}</button></sc-for></div>
+      <div style="flex:1 1 auto;min-height:0;overflow:auto;border-radius:16px;background:{{sPanelBg}};color:{{sPanelFg}};padding:12px 14px;box-sizing:border-box;border-left:4px solid {{sEdge}}">
+        <div style="font:900 16px/1.15 Roboto, sans-serif">{{sHead}}</div>
+        <sc-if value="{{sHasText}}" hint-placeholder-val="{{true}}"><div style="margin-top:6px;font:600 13px/1.45 Mulish, sans-serif">{{sText}}</div></sc-if>
+        <sc-if value="{{sPh}}" hint-placeholder-val="{{false}}"><div style="margin-top:8px;border-radius:10px;border:2px dashed #DA1F26;padding:8px 10px;font:800 11px/1.35 Mulish, sans-serif;color:#DA1F26;background:#FFF5F5">{{sPhText}}</div></sc-if>
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- ===== BOOK MODEL · converted book 3D model, views as chips (cards 2, 3, 6) ===== -->
+  <sc-if value="{{isModel}}" hint-placeholder-val="{{false}}">
+    <div class="card flat {{cardCls}}" style="display:flex;flex-direction:column;gap:10px;padding:22px 16px 16px;box-sizing:border-box">
+      <div style="padding:0 4px;flex:none">
+        <div class="kick mint">{{mKick}} · {{mSeen}}/{{mN}}</div>
+        <h2 style="margin:8px 0 0;font:900 {{mFs}}/1.08 Roboto, sans-serif">{{mTitle}}</h2>
+        <sc-if value="{{mHasSub}}" hint-placeholder-val="{{true}}"><div style="margin-top:6px;font:700 13px/1.4 Mulish, sans-serif;opacity:.9">{{mSub}}</div></sc-if>
+      </div>
+      <div style="flex:0 0 {{mH}};position:relative;border-radius:18px;background:radial-gradient(110% 90% at 50% 40%,#202027 0%,#0B0B0E 100%);overflow:hidden;touch-action:none;user-select:none">
+        <canvas data-d3="{{d3Key}}" data-w="326" data-h="{{mHn}}" width="326" height="{{mHn}}" role="img" aria-label="{{mTitle}}" style="display:block;width:326px;height:{{mH}};cursor:grab"></canvas>
+      </div>
+      <div style="flex:none;text-align:center;font:700 9.5px/1 Mulish, sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.55">3D · {{L.drag}}</div>
+      <div role="group" style="flex:none;display:flex;gap:6px;flex-wrap:wrap;justify-content:center"><sc-for list="{{mOpts}}" as="o" hint-placeholder-count="3"><button type="button" sc-camel-on-click="{{o.pick}}" aria-pressed="{{o.on}}" style="all:unset;cursor:pointer;padding:10px 13px;border-radius:999px;font:800 12px/1 Mulish, sans-serif;white-space:nowrap;{{o.st}}">{{o.label}}{{o.tick}}</button></sc-for></div>
+      <sc-if value="{{mHasPanel}}" hint-placeholder-val="{{true}}"><div style="flex:1 1 auto;min-height:0;overflow:auto;border-radius:16px;background:#FFFFFF;color:#14162A;padding:12px 14px;box-sizing:border-box;border-left:4px solid #2A3CF0">
+        <div style="font:900 16px/1.15 Roboto, sans-serif">{{mHead}}</div>
+        <sc-if value="{{mHasText}}" hint-placeholder-val="{{true}}"><div style="margin-top:6px;font:600 13px/1.45 Mulish, sans-serif">{{mText}}</div></sc-if>
+        <sc-if value="{{mPh}}" hint-placeholder-val="{{false}}"><div style="margin-top:8px;border-radius:10px;border:2px dashed #DA1F26;padding:8px 10px;font:800 11px/1.35 Mulish, sans-serif;color:#DA1F26;background:#FFF5F5">{{mPhText}}</div></sc-if>
+      </div></sc-if>
+    </div>
+  </sc-if>
+
+  <!-- ===== DIRECTION LAB · C · Arc, side view (card 7) ===== -->
+  <sc-if value="{{isArcSide}}" hint-placeholder-val="{{false}}">
+    <div class="card flat {{cardCls}}" style="display:flex;flex-direction:column;gap:10px;padding:22px 16px 16px;box-sizing:border-box">
+      <div style="padding:0 4px;flex:none">
+        <div class="kick mint">{{L.labK}} · {{aSeen}}/5</div>
+        <h2 style="margin:8px 0 0;font:900 24px/1.08 Roboto, sans-serif">{{L.labT}}</h2>
+      </div>
+      <div style="position:relative;flex:0 0 372px">
+        <svg width="326" height="372" sc-camel-view-box="0 0 326 372" aria-hidden="true" style="position:absolute;left:0;top:0;pointer-events:none"><path sc-camel-d="M{{arcPath}}" fill="none" stroke="rgba(142,224,190,.35)" stroke-width="1.5" stroke-dasharray="4 5"></path></svg>
+        <div style="position:absolute;left:4px;top:52px;width:176px;height:268px;border-radius:16px;background:radial-gradient(110% 90% at 50% 40%,#202027 0%,#0B0B0E 100%);overflow:hidden;touch-action:none;user-select:none"><canvas data-d3="{{d3Key}}" data-w="176" data-h="268" width="176" height="268" role="img" aria-label="{{L.labT}}" style="display:block;width:176px;height:268px;cursor:grab"></canvas></div>
+        <sc-for list="{{aBtns}}" as="b" hint-placeholder-count="5"><button type="button" sc-camel-on-click="{{b.pick}}" aria-pressed="{{b.on}}" style="all:unset;cursor:pointer;box-sizing:border-box;position:absolute;{{b.pos}};width:84px;height:32px;border-radius:999px;display:flex;align-items:center;justify-content:center;font:800 11.5px/1 Mulish, sans-serif;{{b.st}}">{{b.label}}{{b.tick}}</button></sc-for>
+        <div style="position:absolute;right:4px;top:348px;width:130px;text-align:right;font:700 9.5px/1.4 Mulish, sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.5">3D · {{L.drag}}</div>
+      </div>
+      <div style="flex:none;padding:0 2px"><div style="font:900 17px/1.15 Roboto, sans-serif">{{aName}}</div><div style="margin-top:4px;font:700 13px/1.3 Mulish, sans-serif;color:#8EE0BE">{{aRes}}</div></div>
+      <div style="flex:none;display:flex;flex-direction:column;gap:6px;padding:0 2px"><div style="position:relative;height:8px;border-radius:999px;background:linear-gradient(90deg,#3F9478,#8EE0BE)"><div style="position:absolute;top:-5px;width:6px;height:18px;margin-left:-3px;border-radius:3px;background:#FFFFFF;transition:left .35s;{{aMk}}"></div></div><div style="display:flex;justify-content:space-between;font:800 10px/1 Mulish, sans-serif;letter-spacing:.12em;opacity:.7"><span>{{L.weight}}</span><span>{{L.movement}}</span></div></div>
+    </div>
+  </sc-if>
+
+  <!-- ===== OVER-DIRECTION · C · Arc, top view (cards 8 Plane, 9 Pole) ===== -->
+  <sc-if value="{{isArcTop}}" hint-placeholder-val="{{false}}">
+    <div class="card flat {{cardCls}}" style="display:flex;flex-direction:column;gap:10px;padding:22px 16px 16px;box-sizing:border-box">
+      <div style="padding:0 4px;flex:none">
+        <div class="kick mint">{{tKick}} · {{tSeen}}/3</div>
+        <h2 style="margin:8px 0 0;font:900 24px/1.08 Roboto, sans-serif">{{L.topT}}</h2>
+        <div style="margin-top:6px;font:700 13px/1.4 Mulish, sans-serif;opacity:.9">{{L.topS}}</div>
+      </div>
+      <div style="position:relative;flex:0 0 372px">
+        <svg width="326" height="372" sc-camel-view-box="0 0 326 372" aria-hidden="true" style="position:absolute;left:0;top:0;pointer-events:none"><path sc-camel-d="M{{arcPath2}}" fill="none" stroke="rgba(142,224,190,.35)" stroke-width="1.5" stroke-dasharray="4 5"></path></svg>
+        <div style="position:absolute;left:4px;top:56px;width:190px;height:262px;border-radius:16px;background:radial-gradient(110% 90% at 50% 45%,#34333B 0%,#1E1D24 100%);overflow:hidden;touch-action:none;user-select:none"><canvas data-arc="{{tKey}}" data-w="190" data-h="262" width="190" height="262" role="img" aria-label="{{L.topT}}" style="display:block;width:190px;height:262px;cursor:grab"></canvas></div>
+        <sc-for list="{{tBtns}}" as="b" hint-placeholder-count="3"><button type="button" sc-camel-on-click="{{b.pick}}" aria-pressed="{{b.on}}" style="all:unset;cursor:pointer;box-sizing:border-box;position:absolute;{{b.pos}};width:88px;height:32px;border-radius:999px;display:flex;align-items:center;justify-content:center;font:800 12px/1 Mulish, sans-serif;{{b.st}}">{{b.label}}{{b.tick}}</button></sc-for>
+        <div style="position:absolute;left:6px;top:326px;width:96px;font:700 9.5px/1.4 Mulish, sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.5">{{L.topView}}</div>
+      </div>
+      <div style="flex:none;padding:0 2px"><div style="font:900 17px/1.15 Roboto, sans-serif">{{tName}}</div><div style="margin-top:4px;font:700 13px/1.35 Mulish, sans-serif;color:#8EE0BE">{{tSub}}</div></div>
+    </div>
+  </sc-if>
+
+  <!-- ===== PICK · rounds of choose-one (cards 5, 10, 12) ===== -->
+  <sc-if value="{{isPick}}" hint-placeholder-val="{{false}}">
+    <div class="card flat {{cardCls}}" style="display:flex;flex-direction:column;gap:10px;padding:22px 16px 16px;box-sizing:border-box">
+      <div style="padding:0 4px;flex:none">
+        <div style="display:flex;justify-content:space-between;gap:10px"><div class="kick mint">{{pKick}}</div><div class="kick" style="opacity:.7;white-space:nowrap">{{pHead}}</div></div>
+        <div style="display:flex;gap:4px;margin-top:10px"><sc-for list="{{pBars}}" as="b" hint-placeholder-count="3"><div style="flex:1;height:6px;border-radius:3px;background:{{b.c}}"></div></sc-for></div>
+        <h2 style="margin:12px 0 0;font:900 22px/1.12 Roboto, sans-serif">{{pPrompt}}</h2>
+      </div>
+      <sc-if value="{{pHasImg}}" hint-placeholder-val="{{true}}"><div style="flex:0 0 {{pImgH}};border-radius:18px;background:{{pImgBg}};overflow:hidden;position:relative"><img sc-camel-src="{{pImg}}" alt="{{pImgAlt}}" style="width:100%;height:100%;display:block;object-fit:contain;{{pImgPop}}"></div></sc-if>
+      <sc-if value="{{pAsk}}" hint-placeholder-val="{{true}}"><div role="group" style="flex:none;display:flex;flex-direction:column;gap:7px"><sc-for list="{{pOpts}}" as="o" hint-placeholder-count="3"><button type="button" sc-camel-on-click="{{o.pick}}" style="all:unset;cursor:pointer;min-height:46px;box-sizing:border-box;border-radius:16px;padding:8px 14px;display:flex;align-items:center;gap:12px;font:800 14px/1.3 Mulish, sans-serif;{{o.st}}"><span style="flex:0 0 26px;height:26px;border-radius:50%;text-align:center;font:900 12px/26px Roboto, sans-serif;{{o.badge}}">{{o.mark}}</span>{{o.text}}</button></sc-for></div></sc-if>
+      <sc-if value="{{pFb}}" hint-placeholder-val="{{false}}"><div style="flex:1 1 auto;min-height:0;overflow:auto;border-radius:18px;background:{{pFbBg}};color:#14162A;padding:14px 16px;box-sizing:border-box;display:flex;flex-direction:column;gap:8px;animation:fadein .3s both">
+        <div style="font:900 16px/1.15 Roboto, sans-serif">{{pVerdict}}</div>
+        <div style="font:600 13px/1.45 Mulish, sans-serif;flex:1">{{pWhy}}</div>
+        <button type="button" sc-camel-on-click="{{pAct}}" class="pill" style="flex:none;height:42px;line-height:42px;width:100%">{{pActLabel}}</button>
+      </div></sc-if>
+      <sc-if value="{{pAllDone}}" hint-placeholder-val="{{false}}"><div style="flex:none;text-align:center;font:800 13px/1.3 Mulish, sans-serif;color:#8EE0BE">{{L.allDone}}</div></sc-if>
+      <sc-if value="{{partyOn}}" hint-placeholder-val="{{false}}"><div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;z-index:5"><span class="pty" style="left:20%;--dx:-40px">🎉</span><span class="pty" style="left:50%;--dx:20px;animation-delay:.08s">✨</span><span class="pty" style="left:75%;--dx:40px;animation-delay:.16s">🎊</span></div></sc-if>
+    </div>
+  </sc-if>
+
+
+  <!-- ===== FLOW · Side/Top grid (from the e-book), predict, then reveal ===== -->
+  <sc-if value="{{isFlow}}" hint-placeholder-val="{{false}}">
+    <div class="card flat {{cardCls}}" style="display:flex;flex-direction:column;gap:8px;padding:20px 14px 14px;box-sizing:border-box">
+      <div style="padding:0 4px;flex:none">
+        <div class="kick mint">{{L.flowK}} · {{fN}}/4</div>
+        <h2 style="margin:6px 0 0;font:900 24px/1.05 Roboto, sans-serif">{{L.flowT}}</h2>
+        <div style="margin-top:5px;font:700 12px/1.4 Mulish, sans-serif;opacity:.9">{{L.flowS}}</div>
+      </div>
+      <div style="flex:none;display:flex;gap:6px;padding-left:50px;font:800 9px/1 Mulish, sans-serif;letter-spacing:.16em;opacity:.7"><div style="flex:1;text-align:center">{{L.fSide}}</div><div style="flex:1;text-align:center">{{L.fTop}}</div></div>
+      <div style="flex:none;display:flex;gap:6px;align-items:center;height:112px"><div style="width:44px;font:800 10px/1.2 Mulish, sans-serif;color:#FF8A7A">{{L.fOn}}</div><div style="flex:1;height:100%"><img sc-camel-src="{{fSideOn}}" alt="" style="width:100%;height:100%;display:block;object-fit:contain"></div><div style="flex:1;height:100%"><img sc-camel-src="{{fTopOn}}" alt="" style="width:100%;height:100%;display:block;object-fit:contain"></div></div>
+      <sc-for list="{{fRows}}" as="r" hint-placeholder-count="2"><div style="flex:none;display:flex;gap:6px;align-items:center;height:118px"><div style="width:44px;font:800 10px/1.2 Mulish, sans-serif;color:#FF8A7A">{{L.fOff}}<div style="color:#FFFFFF;opacity:.85;margin-top:3px">{{r.label}}</div></div>
+        <sc-for list="{{r.tiles}}" as="t" hint-placeholder-count="2"><button type="button" sc-camel-on-click="{{t.pick}}" aria-label="{{t.aria}}" style="all:unset;cursor:pointer;position:relative;flex:1;height:100%;border-radius:16px;background:#000000;overflow:hidden;box-shadow:{{t.ring}}"><img sc-camel-src="{{t.src}}" alt="" style="width:100%;height:100%;display:block;object-fit:contain"><sc-if value="{{t.done}}" hint-placeholder-val="{{false}}"><span style="position:absolute;right:6px;bottom:6px;width:22px;height:22px;border-radius:50%;background:#8EE0BE;color:#14162A;text-align:center;font:900 12px/22px Roboto, sans-serif">✓</span></sc-if></button></sc-for>
+      </div></sc-for>
+      <div style="flex:none;font:800 12px/1.3 Mulish, sans-serif;opacity:.8;text-align:center">{{fHint}}</div>
+      <sc-if value="{{fOpen}}" hint-placeholder-val="{{false}}"><div style="position:absolute;left:12px;right:12px;top:118px;z-index:4;border-radius:20px;background:#FFFFFF;color:#14162A;padding:14px;box-shadow:0 18px 40px rgba(0,0,0,.6);animation:fadein .25s both">
+        <div style="display:flex;justify-content:space-between;align-items:center"><div style="font:800 10px/1 Mulish, sans-serif;letter-spacing:.16em;color:#3F9478">{{fpKick}}</div><button type="button" sc-camel-on-click="{{fClose}}" aria-label="{{L.close}}" style="all:unset;cursor:pointer;width:28px;height:28px;border-radius:50%;background:#EDEDF0;text-align:center;font:900 14px/28px Roboto, sans-serif">✕</button></div>
+        <div style="margin-top:6px;font:900 17px/1.2 Roboto, sans-serif">{{fpTitle}}</div>
+        <div style="margin-top:10px;height:170px;border-radius:14px;background:#000000;overflow:hidden"><img sc-camel-src="{{fpSrc}}" alt="" style="width:100%;height:100%;display:block;object-fit:contain"></div>
+        <sc-if value="{{fpAsk}}" hint-placeholder-val="{{true}}"><div style="margin-top:12px;display:flex;gap:8px"><sc-for list="{{fpOpts}}" as="o" hint-placeholder-count="2"><button type="button" sc-camel-on-click="{{o.pick}}" style="all:unset;cursor:pointer;flex:1;height:46px;border-radius:14px;text-align:center;font:800 15px/46px Mulish, sans-serif;{{o.st}}">{{o.text}}</button></sc-for></div></sc-if>
+        <sc-if value="{{fpWrong}}" hint-placeholder-val="{{false}}"><div style="margin-top:10px;border-radius:14px;background:#FFD2D2;padding:10px 12px;font:700 13px/1.4 Mulish, sans-serif">{{fpWrongText}}</div><button type="button" sc-camel-on-click="{{fpAgain}}" class="pill" style="margin-top:10px;height:44px;line-height:44px;width:100%">{{L.tryAgain}}</button></sc-if>
+        <sc-if value="{{fpRight}}" hint-placeholder-val="{{false}}"><div style="margin-top:10px;border-radius:14px;background:#DFF5EC;padding:10px 12px"><div style="font:900 15px/1.25 Roboto, sans-serif">{{fpAnswer}}</div><div style="margin-top:5px;font:600 12px/1.4 Mulish, sans-serif">{{L.fWhy}}</div></div><button type="button" sc-camel-on-click="{{fClose}}" class="pill" style="margin-top:10px;height:44px;line-height:44px;width:100%">{{L.gotIt}}</button></sc-if>
+      </div></sc-if>
+      <sc-if value="{{partyOn}}" hint-placeholder-val="{{false}}"><div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;z-index:5"><span class="pty" style="left:20%;--dx:-40px">🎉</span><span class="pty" style="left:50%;--dx:20px;animation-delay:.08s">✨</span><span class="pty" style="left:75%;--dx:40px;animation-delay:.16s">🎊</span></div></sc-if>
+    </div>
+  </sc-if>
+
+  <!-- ===== 6 · REVIEW · Knowledge check (flat charcoal, neutral tiles) ===== -->
+  <sc-if value="{{isQuiz}}" hint-placeholder-val="{{false}}">
+    <div class="card flat {{cardCls}}">
+      <div style="position:relative;padding:24px 20px 0">
+        <div style="display:flex;justify-content:space-between;gap:10px"><div class="kick mint" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{kKick}}</div><div class="kick" style="opacity:.7;white-space:nowrap">{{kHead}}</div></div>
+        <div style="display:flex;gap:4px;margin-top:10px"><sc-for list="{{kBars}}" as="b" hint-placeholder-count="4"><div style="flex:1;height:6px;border-radius:3px;background:{{b.c}}"></div></sc-for></div>
+      </div>
+      <sc-if value="{{kIn}}" hint-placeholder-val="{{true}}">
+        <div style="position:absolute;left:16px;right:16px;top:64px;height:164px;border-radius:18px;overflow:hidden;background:#111114"><div role="img" aria-label="{{kQ.topic}}" style="width:100%;height:100%;background:#FFFFFF url('{{kQ.poster}}') center/contain no-repeat"></div></div>
+        <sc-if value="{{kAnswered}}" hint-placeholder-val="{{false}}">
+          <div style="position:absolute;left:16px;right:16px;top:64px;min-height:164px;box-sizing:border-box;border-radius:18px;background:{{kFbBg}};color:#14162A;padding:14px 16px;animation:fadein .3s both;display:flex;flex-direction:column;gap:8px;z-index:3">
+            <div style="font:900 16px/1.1 Roboto, sans-serif">{{kVerdict}}</div>
+            <div style="font:600 13px/1.4 Mulish, sans-serif;flex:1">{{kWhy}} <sc-if value="{{kHasMore}}" hint-placeholder-val="{{false}}"><button type="button" sc-camel-on-click="{{kMoreTap}}" class="more" style="all:unset;cursor:pointer;font:800 12px/1 Mulish, sans-serif;text-decoration:underline;text-underline-offset:3px">{{kMoreLbl}}</button></sc-if></div>
+            <button type="button" sc-camel-on-click="{{kAct}}" class="pill" style="height:42px;line-height:42px;width:100%">{{kActLabel}}</button>
+          </div>
+        </sc-if>
+        <div style="position:absolute;left:20px;right:20px;top:242px"><div class="kick" style="font-size:10px;color:#8EE0BE">{{kQ.topic}}</div><div style="margin-top:6px;font:800 19px/1.25 Roboto, sans-serif">{{kQ.prompt}}</div></div>
+        <div style="position:absolute;left:16px;right:16px;bottom:16px;display:flex;flex-direction:column;gap:8px">
+          <sc-for list="{{kOpts}}" as="o" hint-placeholder-count="3"><button type="button" sc-camel-on-click="{{o.pick}}" style="all:unset;cursor:pointer;min-height:48px;box-sizing:border-box;border-radius:16px;padding:8px 14px;display:flex;align-items:center;gap:12px;font:800 14px/1.3 Mulish, sans-serif;{{o.st}}"><span style="flex:0 0 26px;height:26px;border-radius:50%;text-align:center;font:900 12px/26px Roboto, sans-serif;{{o.badge}}">{{o.mark}}</span>{{o.text}}</button></sc-for>
+        </div>
+      </sc-if>
+      <sc-if value="{{kDone}}" hint-placeholder-val="{{false}}">
+        <div style="position:absolute;left:20px;right:20px;top:76px;text-align:center">
+          <div class="kick" style="opacity:.7">{{L.firstScore}}</div>
+          <div style="margin-top:6px;font:900 90px/1 Roboto, sans-serif;animation:pop .6s ease">{{kScore}}<span style="opacity:.35;font-size:44px">/{{kN}}</span></div>
+        </div>
+        <div style="position:absolute;left:16px;right:16px;top:214px;display:flex;flex-direction:column;gap:6px">
+          <sc-for list="{{kResults}}" as="r" hint-placeholder-count="4"><div style="height:44px;border-radius:14px;background:#26262C;padding:0 14px;display:flex;align-items:center;justify-content:space-between;gap:8px;font:800 13px/1 Mulish, sans-serif"><span>{{r.topic}}</span><span style="font-size:11px;letter-spacing:.06em;color:{{r.c}};text-align:right">{{r.label}}</span></div></sc-for>
+        </div>
+        <div style="position:absolute;left:16px;right:16px;bottom:16px;display:flex;flex-direction:column;gap:8px">
+          <sc-if value="{{revOn}}" hint-placeholder-val="{{false}}"><button type="button" sc-camel-on-click="{{startRev}}" class="pill" style="height:50px;line-height:50px">{{revLbl}}</button></sc-if>
+          <button type="button" sc-camel-on-click="{{kRestart}}" class="ghost" style="height:48px;line-height:48px">{{L.retake}}</button>
+        </div>
+      </sc-if>
+      <sc-if value="{{partyOn}}" hint-placeholder-val="{{false}}"><div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;z-index:5">
+        <span class="pty" style="left:18%;--dx:-40px;animation-delay:0s">🥳</span><span class="pty" style="left:42%;--dx:10px;animation-delay:.06s">🎉</span><span class="pty" style="left:66%;--dx:46px;animation-delay:.12s">🎊</span><span class="pty" style="left:30%;--dx:-70px;animation-delay:.18s">✨</span><span class="pty" style="left:80%;--dx:20px;animation-delay:.22s">🥳</span>
+      </div></sc-if>
+    </div>
+  </sc-if>
+
+  <!-- ===== REVIEW · Recap (4 steps) ===== -->
+  <sc-if value="{{isRecap}}" hint-placeholder-val="{{false}}">
+    <div class="card flat {{cardCls}}">
+      <div style="position:relative;padding:26px 22px 0">
+        <div class="kick mint">{{L.recapK}}</div>
+        <h2 style="margin:10px 0 0;font:900 28px/1.05 Roboto, sans-serif">{{L.recapT}}</h2>
+        <div style="margin-top:8px;font:700 14px/1.4 Mulish, sans-serif;opacity:.85">{{L.recapS}}</div>
+      </div>
+      <div style="position:absolute;left:16px;right:16px;top:150px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px">
+        <sc-for list="{{rTechs}}" as="t" hint-placeholder-count="4"><button type="button" sc-camel-on-click="{{t.pick}}" aria-pressed="{{t.on}}" style="all:unset;cursor:pointer;height:84px;border-radius:18px;padding:12px 14px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;{{t.st}}"><span style="font:800 10px/1 Mulish, sans-serif;letter-spacing:.16em;opacity:.7">{{t.step}}</span><span style="font:900 16px/1.1 Roboto, sans-serif">{{t.label}} {{t.tick}}</span></button></sc-for>
+      </div>
+      <div style="position:absolute;left:16px;right:16px;top:340px;bottom:16px;box-sizing:border-box;border-radius:20px;background:#FFFFFF;color:#1C1C21;padding:16px 18px;overflow:auto;{{rPop}}">
+        <div style="font:900 19px/1.1 Roboto, sans-serif">{{rTitle}}</div>
+        <div style="margin-top:8px;font:600 14px/1.45 Mulish, sans-serif">{{rText}}</div>
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- ===== 8 · REWARD (gradient) ===== -->
+  <sc-if value="{{isDone}}" hint-placeholder-val="{{false}}">
+    <sc-if value="{{partyOn}}" hint-placeholder-val="{{false}}"><div aria-hidden="true" style="position:absolute;inset:0;pointer-events:none;z-index:5">
+      <span class="pty" style="left:18%;--dx:-40px;animation-delay:0s">🥳</span><span class="pty" style="left:42%;--dx:10px;animation-delay:.06s">🎉</span><span class="pty" style="left:66%;--dx:46px;animation-delay:.12s">🎊</span><span class="pty" style="left:30%;--dx:-70px;animation-delay:.18s">✨</span><span class="pty" style="left:56%;--dx:70px;animation-delay:.1s">🎉</span><span class="pty" style="left:80%;--dx:20px;animation-delay:.22s">🥳</span><span class="pty" style="left:8%;--dx:30px;animation-delay:.26s">🎊</span>
+      <div style="position:absolute;left:0;right:0;top:40%;text-align:center;font:900 56px/1 Roboto, sans-serif;color:#FFFFFF;text-shadow:0 6px 24px rgba(0,0,0,.35);animation:tada .9s cubic-bezier(.2,1.4,.4,1) both">🎉</div>
+    </div></sc-if>
+    <div style="position:absolute;left:0;right:0;top:92px;text-align:center">
+      <div class="kick" style="color:#FFD08A">{{rwDoneK}}</div>
+      <sc-if value="{{rwComplete}}" hint-placeholder-val="{{true}}"><div style="margin-top:10px;font:900 32px/1.08 Roboto, sans-serif;padding:0 20px">{{L.dt1}}<br>{{L.dt2}}</div></sc-if><sc-if value="{{rwNot}}" hint-placeholder-val="{{false}}"><div style="margin-top:10px;font:900 32px/1.08 Roboto, sans-serif">{{rwAlmost}}</div></sc-if>
+      <div style="margin-top:10px;display:inline-flex;align-items:center;gap:6px;font:800 13px/1 Mulish, sans-serif;color:#FFD08A"><svg width="14" height="14" sc-camel-view-box="0 0 24 24" fill="#FFD08A" aria-hidden="true"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"></path></svg>{{pts}} / {{rwMax}}</div>
+      <div style="margin-top:10px;font:700 13px/1 Mulish, sans-serif;opacity:.8">{{L.kc}} · {{kScore}}/{{kN}} {{L.first}}</div>
+    </div>
+    <div style="position:absolute;left:20px;right:20px;top:270px;height:380px">
+      <div style="position:absolute;left:14px;right:14px;top:0;height:200px;border-radius:24px;background:radial-gradient(130% 100% at 50% 30%, #8EE0BE 0%, #3F9478 52%, #18493E 100%);animation:slidein .8s cubic-bezier(.2,.9,.3,1.05) both;box-shadow:0 18px 40px rgba(0,0,0,.5)">
+        <div class="kick" style="position:absolute;left:18px;top:16px;font-size:10px;color:#D9FFF0">{{L.pk}}</div>
+        <div style="position:absolute;left:18px;right:120px;top:32px;font:900 24px/1.05 Roboto, sans-serif">{{L.pt}}</div>
+        <div style="position:absolute;right:18px;top:66px;opacity:{{rwStampOp}}"><div style="padding:7px 12px;border:3px solid #FFFFFF;border-radius:8px;font:900 14px/1 Roboto, sans-serif;letter-spacing:.12em;animation:stamp .5s .75s both">{{rwStamp}}</div></div>
+      </div>
+      <sc-if value="{{rwComplete}}" hint-placeholder-val="{{true}}"><a href="ContentsWalletColor.dc.html" style="position:absolute;left:0;right:0;top:118px;height:220px;border-radius:26px;text-decoration:none;color:#FFFFFF;background:radial-gradient(130% 100% at 50% 30%, #FF5A4E 0%, #DA1F26 50%, #6E0A0E 100%);box-shadow:0 -10px 30px rgba(0,0,0,.35), 0 0 40px rgba(255,90,78,.35);animation:lift2 2.4s 1.3s ease-in-out infinite">
+        <div aria-hidden="true" style="position:absolute;right:6px;top:-20px;font:900 150px/1 Roboto, sans-serif;color:rgba(255,255,255,.16)">✓</div>
+        <div class="kick" style="position:absolute;left:20px;top:22px;font-size:10px;opacity:.9">{{rwRec}}</div>
+        <div style="position:absolute;left:20px;top:40px;font:900 28px/1.05 Roboto, sans-serif">{{L.nt1}}<br>{{L.nt2}}</div>
+        <div style="position:absolute;left:20px;bottom:22px;font:700 14px/1.35 Mulish, sans-serif;max-width:230px;opacity:.9">{{L.ntease}}</div>
+        <div style="position:absolute;right:18px;bottom:18px;width:48px;height:48px;border-radius:50%;background:#FFFFFF;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#6E0A0E" stroke-width="2.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></div>
+      </a></sc-if><sc-if value="{{rwNot}}" hint-placeholder-val="{{false}}"><div style="position:absolute;left:0;right:0;top:118px;height:220px;border-radius:26px;background:radial-gradient(130% 100% at 50% 30%, #8E8A9A 0%, #4E4A5C 55%, #24202E 100%);box-shadow:0 -10px 30px rgba(0,0,0,.35);color:#FFFFFF;padding:24px 20px;box-sizing:border-box"><div class="kick" style="font-size:10px;line-height:1.3;opacity:.9">{{rwLeft}}</div><button type="button" sc-camel-on-click="{{startRev}}" class="pill" style="position:absolute;left:20px;right:20px;bottom:22px;height:54px;line-height:54px">{{rwReview}}</button></div></sc-if>
+    </div>
+    <div style="position:absolute;left:24px;right:24px;bottom:28px;display:flex;gap:10px">
+      <button type="button" sc-camel-on-click="{{restart}}" class="ghost" style="flex:1;height:52px;line-height:52px">{{L.replay}}</button>
+      <a href="ContentsWalletColor.dc.html" class="pill" style="flex:1;height:52px;line-height:52px;text-decoration:none">{{L.back}}</a>
+    </div>
+  </sc-if>
+
+  <!-- next-card peek (gradient) -->
+  <sc-if value="{{showPeek}}" hint-placeholder-val="{{true}}">
+    <button type="button" sc-camel-on-click="{{next}}" sc-camel-on-pointer-down="{{pkDown}}" sc-camel-on-pointer-up="{{pkUp}}" disabled="{{peekLocked}}" aria-label="{{peekAria}}" style="all:unset;position:absolute;left:16px;right:16px;bottom:0;height:126px;border-radius:26px 26px 0 0;overflow:hidden;cursor:pointer;background:{{peekBg}};box-shadow:0 -14px 30px rgba(0,0,0,.4);{{peekAnim}};touch-action:none">
+      <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.25))"></div>
+      <div style="position:absolute;left:50%;top:9px;width:40px;height:4px;margin-left:-20px;border-radius:2px;background:rgba(255,255,255,.6)"></div>
+      <div style="position:absolute;left:22px;right:80px;top:26px">
+        <div class="kick" style="font-size:10px;opacity:.85">{{peekKicker}}</div>
+        <div style="margin-top:6px;font:900 22px/1.1 Roboto, sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;filter:{{peekBlur}}">{{peekTitle}}</div>
+        <div style="margin-top:6px;font:700 13px/1.3 Mulish, sans-serif;opacity:.9">{{peekTease}}</div>
+      </div>
+      <div style="position:absolute;right:20px;top:34px;width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;{{peekBtn}}">
+        <sc-if value="{{peekOpen}}" hint-placeholder-val="{{true}}"><svg width="20" height="20" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.6" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"></path></svg></sc-if>
+        <sc-if value="{{peekLocked}}" hint-placeholder-val="{{false}}"><svg width="18" height="18" sc-camel-view-box="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg></sc-if>
+      </div>
+    </button>
+  </sc-if>
+  <sc-if value="{{canBack}}" hint-placeholder-val="{{false}}"><button type="button" sc-camel-on-click="{{back}}" aria-label="{{L.prev}}" style="all:unset;position:absolute;left:0;top:96px;width:14px;height:600px;cursor:w-resize;z-index:15"></button></sc-if>
+  <sc-if value="{{peekOpen}}" hint-placeholder-val="{{true}}"><button type="button" sc-camel-on-click="{{next}}" aria-label="{{L.nextCard}}" style="all:unset;position:absolute;right:0;top:96px;width:14px;height:600px;cursor:e-resize;z-index:15"></button></sc-if>
+</div>
+</x-dc>
+
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;startCard&quot;:{&quot;editor&quot;:null},&quot;preview&quot;:{&quot;editor&quot;:null},&quot;$preview&quot;:{&quot;width&quot;:390,&quot;height&quot;:844}}">
+var XL = {"ja": {"Elevation": "エレベーション", "Shape": "シェイプ", "Exterior + Interior": "エクステリア＋インテリア", "Lines · Graduation · Layers": "ライン · グラデーション · レイヤー", "Square · Round · Triangle": "スクエア · ラウンド · トライアングル", "Head · Plane · Pole": "頭 · 面 · ポール", "Creative judgement by the stylist": "スタイリストのクリエイティブな判断", "Blunt · Chipping · Point": "ブラント · チッピング · ポイント", "Start with the Silhouette": "まずはシルエットから", "Next: Sectioning": "次：セクショニング", "Next: Direction": "次：ディレクション", "Next: Design line": "次：デザインライン", "The Design Process · Your roadmap": "デザインプロセス · ロードマップ", "UP NEXT": "次はこれ", "Design line": "デザインライン", "Open all four pictures to unlock": "4つの絵をすべて開いてロック解除", "All four done. Swipe up.": "4つすべて完了。上にスワイプ。", "Close": "閉じる", "Correct": "正解", "Flow / Over-Direction": "フロー / オーバーディレクション", "Got it": "わかった", "Not quite": "惜しい", "Off Base": "オフベース", "Over-Directed Back": "後ろにオーバーディレクション", "Over-Directed Forward": "前にオーバーディレクション", "Predict": "予想", "Tap each Off Base picture.": "オフベースの絵をそれぞれタップ。", "The reason why this happens is because shorter hair pushes longer hair.": "これは、短い髪が長い髪を押すからです。", "When the hair is Over-Directed Back, the hair will Flow Forward.": "髪を後ろにオーバーディレクションすると、髪は前へ流れます。", "When the hair is Over-Directed Forward, the hair will Flow Back.": "髪を前にオーバーディレクションすると、髪は後ろへ流れます。", "When the hair is Over-Directed in one direction to be cut, the “Flow” will be in the opposite direction.": "カットのために髪を一方向にオーバーディレクションすると、「フロー」は反対方向になります。", "Where will the Flow go?": "フローはどちらへ？", "Look at all four ways to unlock": "4つすべてを見てロック解除", "Out from the Vertical Plane": "垂直面から外へ", "Up from the Horizontal Plane": "水平面から上へ", "Drag to turn": "ドラッグで回転", "Side": "サイド", "Back": "バック", "Top": "トップ", "Read more": "続きを読む", "Show less": "閉じる", "SILHOUETTE": "シルエット", "SECTIONING": "セクショニング", "DIRECTION": "ディレクション", "CUTTING TECHNIQUE": "カッティング・テクニック", "Noun: the dark shape of someone or something visible against a lighter background.": "名詞：明るい背景に対して見える、人や物の暗い形。", "Interior": "インテリア", "Interior silhouette": "インテリア・シルエット", "Profile drawing of a bob haircut with the interior highlighted": "インテリアを強調したボブのプロフィール図", "Layers and graduation live in the interior silhouette": "レイヤーとグラデーションは、インテリア・シルエットにあります。", "Fringe": "前髪", "Exterior · 1 of 3": "エクステリア · 1／3", "Profile drawing of a bob haircut with the fringe highlighted": "前髪を強調したボブのプロフィール図", "The fringe is one of the three exterior areas. There are many ways to create a fringe. Most of the time, you'll create the fringe with a round or square line technique. The fringe can also be created with graduation.": "前髪は、エクステリアの3つのエリアのひとつです。前髪の作り方はたくさんあります。多くの場合、ラウンドまたはスクエアのラインテクニックで前髪を作ります。グラデーションで作ることもできます。", "Face Frame": "フェイスフレーム", "Exterior · 2 of 3": "エクステリア · 2／3", "Profile drawing of a bob haircut with the face frame highlighted": "フェイスフレームを強調したボブのプロフィール図", "The face frame is one of the three exterior areas. Most of the time, you'll create the face-frame with a diagonal line technique. The face-frame can also be created with texturizing techniques, such as slide-cutting.": "フェイスフレームは、エクステリアの3つのエリアのひとつです。多くの場合、ダイアゴナル（斜め）のラインテクニックでフェイスフレームを作ります。スライドカットなどのテクスチャーテクニックで作ることもできます。", "Length": "レングス", "Exterior · 3 of 3": "エクステリア · 3／3", "Profile drawing of a bob haircut with the length highlighted": "レングスを強調したボブのプロフィール図", "The length is one of the three exterior areas. Most of the time, you'll create the length with a round, square or diagonal line technique. The length can also be created with graduation sometimes.": "レングスは、エクステリアの3つのエリアのひとつです。多くの場合、ラウンド、スクエア、またはダイアゴナルのラインテクニックでレングスを作ります。グラデーションで作ることもあります。", "Layers · Graduation": "レイヤー · グラデーション", "When designing for layers and graduation, the majority of the design is in the interior.": "レイヤーとグラデーションをデザインするとき、デザインの大部分はインテリアにあります。", "Exterior": "エクステリア", "Lines": "ライン", "When designing for lines, the majority of the design is in the exterior. It has three main areas:": "ラインをデザインするとき、デザインの大部分はエクステリアにあります。主なエリアは3つです：", "Understand · 4.2": "理解する · 4.2", "Interior: Shapes + Elevations": "インテリア：シェイプ＋エレベーション", "Lines · 0º": "ライン · 0º", "The hair is held down from where it lives 0º. This technique creates the maximum amount of weight and bulk. It has NO interior movement.": "髪を生えている位置から0ºで下に持ちます。このテクニックは重さとボリュームを最大にします。インテリアの動きはありません。", "Graduation": "グラデーション", "Less than 90º": "90º未満", "Graduation · Less than 90º": "グラデーション · 90º未満", "The hair is held out from where it lives, less than 90º. This technique creates weight and bulk. It also discourages the interior hair to move.": "髪を生えている位置から90º未満で持ち上げます。このテクニックは重さとボリュームを作ります。インテリアの髪の動きも抑えます。", "Layers": "レイヤー", "90º or greater": "90º以上", "Layers · 90º or Greater": "レイヤー · 90º以上", "The hair is held out from where it lives 90º or Greater. This technique encourages the interior hair to move. It also removes weight and bulk.": "髪を生えている位置から90º以上で持ち上げます。このテクニックはインテリアの髪に動きを出します。重さとボリュームも取り除きます。", "Understand · 4.3": "理解する · 4.3", "3 Basic Sectioning Concepts": "3つの基本セクショニング", "Vertical": "バーティカル", "Horizontal": "ホリゾンタル", "Diagonal": "ダイアゴナル", "Understand · 4.4": "理解する · 4.4", "3 Ways to Visualize Direction": "ディレクションを捉える3つの方法", "Out from the Head": "頭から外へ", "90º Out from the Head": "頭から90º外へ", "Out from the Plane": "面から外へ", "90º Out from the Horizontal Plane · 90º Out from the Vertical Plane": "水平面から90º外へ · 垂直面から90º外へ", "90º Out from the Horizontal Plane": "水平面から90º外へ", "90º Out from the Vertical Plane": "垂直面から90º外へ", "Out from the Pole": "ポールから外へ", "90º Out from a Vertical Pole": "垂直のポールから90º外へ", "Understand · 4.6": "理解する · 4.6", "3 Basic Cutting Techniques": "3つの基本カッティング・テクニック", "Blunt Cut": "ブラントカット", "Chipping": "チッピング", "Point Cutting": "ポイントカット", "The hair is over-directed forward to be cut. Where will the Flow be?": "髪を前方にオーバーダイレクションしてカットします。フローはどちらに出る？", "Forward": "前方", "Back (the opposite direction)": "後方（反対方向）", "Straight down": "真下", "When the Hair is Over-Directed in one direction to be cut, the “Flow” will be in the opposite direction. The reason why this happens is because shorter hair pushes longer hair.": "髪をある方向にオーバーダイレクションしてカットすると、「フロー」は反対方向に出ます。短い髪が長い髪を押すためです。", "Step 1 · Silhouette · Shape": "ステップ1 · シルエット · シェイプ", "Round": "ラウンド", "Square": "スクエア", "Triangle": "トライアングル", "Step 1 · Silhouette · Elevation": "ステップ1 · シルエット · エレベーション", "Line": "ライン", "Step 2 · Section": "ステップ2 · セクション", "Step 3 · Direction": "ステップ3 · ディレクション", "On Base": "オンベース", "Over-directed Forward": "前方オーバーダイレクション", "Over-directed Backward": "後方オーバーダイレクション", "Step 4 · Cutting Technique": "ステップ4 · カッティング・テクニック", "Blunt": "ブラント", "Chip": "チップ", "Point": "ポイント", "Flow": "フロー", "The hair is over-directed back to be cut. Where will the Flow be?": "髪を後方にオーバーダイレクションしてカットします。フローはどちらに出る？", "Back": "バック", "Forward (the opposite direction)": "前方（反対方向）", "Silhouette": "シルエット", "Which three areas make up the Exterior Silhouette?": "エクステリア・シルエットを作る3つのエリアは？", "Fringe, Face Frame, Length": "フリンジ、フェイスフレーム、レングス", "Crown, Nape, Occipital": "クラウン、ネープ、オクシピタル", "Square, Round, Triangle": "スクエア、ラウンド、トライアングル", "Exterior Silhouette: Fringe, Face Frame, Length.": "エクステリア・シルエット：フリンジ、フェイスフレーム、レングス。", "The Interior Silhouette is made up of…": "インテリア・シルエットは何でできている？", "Fringe + Length": "フリンジ＋レングス", "Shapes + Elevations": "シェイプ＋エレベーション", "Sections + Direction": "セクション＋ディレクション", "Interior Silhouette: Shapes + Elevations. 3 Basic Shapes (Square, Round, Triangle) and 3 Basic Elevations (Lines, Graduation, Layers).": "インテリア・シルエット：シェイプ＋エレベーション。3つの基本シェイプ（スクエア、ラウンド、トライアングル）と3つの基本エレベーション（ライン、グラデーション、レイヤー）。", "Direction": "方向", "Which is NOT one of the 3 Ways to Visualize Direction?": "ディレクションを捉える3つの方法に含まれないのは？", "Out from the Fringe": "フリンジから外へ", "3 Ways to Visualize Direction: Out from the Head, Out from the Plane, Out from the Pole.": "ディレクションを捉える3つの方法：頭から外へ、面から外へ、ポールから外へ。", "The Design Process": "デザイン・プロセス", "In the Design Process, what is Step 1?": "デザイン・プロセスのステップ1は？", "Section": "セクション", "Cutting Technique": "カッティング・テクニック", "Step 1 Silhouette (Shape + Elevation), Step 2 Section, Step 3 Direction, Step 4 Cutting Technique.": "ステップ1 シルエット（シェイプ＋エレベーション）、ステップ2 セクション、ステップ3 ディレクション、ステップ4 カッティング・テクニック。", "STEP 1": "ステップ1", "Shape + Elevation. Exterior: Fringe, Face Frame, Length. Interior: Shapes + Elevations.": "シェイプ＋エレベーション。エクステリア：フリンジ、フェイスフレーム、レングス。インテリア：シェイプ＋エレベーション。", "STEP 2": "ステップ2", "Vertical · Horizontal · Diagonal": "バーティカル · ホリゾンタル · ダイアゴナル", "STEP 3": "ステップ3", "On Base · Over-directed Forward · Over-directed Backward": "オンベース · 前方オーバーダイレクション · 後方オーバーダイレクション", "STEP 4": "ステップ4", "Blunt · Chip · Point": "ブラント · チップ · ポイント", "Up next · Understand": "次へ · 理解する", "The word, first.": "まずは言葉から。", "Where the weight lives": "重さはどこにある？", "Interior or exterior?": "インテリア？ エクステリア？", "Up next · Observe": "次へ · 観察する", "Interior & Exterior Silhouettes": "インテリア＆エクステリア・シルエット", "Find all four areas.": "4つのエリアをすべて見つけよう。", "Flip both cards to unlock": "両方のカードをめくって解除", "Lines. Graduation. Layers.": "ライン。グラデーション。レイヤー。", "Find all four areas to unlock": "4つのエリアをすべて見つけて解除", "Sectioning": "セクショニング", "Vertical. Horizontal. Diagonal.": "バーティカル。ホリゾンタル。ダイアゴナル。", "Look at all three elevations to unlock": "3つのエレベーションをすべて見てロック解除", "Head. Plane. Pole.": "頭。面。ポール。", "Look at all three sections to unlock": "3つのセクションをすべて見てロック解除", "Predict it first.": "まず予想しよう。", "Look at all three ways to unlock": "3つの方法をすべて見てロック解除", "Blunt. Chip. Point.": "ブラント。チップ。ポイント。", "Answer the Flow question to unlock": "フローの質問に答えてロック解除", "Up next · Decide": "次へ · 決める", "Build a design": "デザインを組み立てる", "One choice for every step.": "各ステップでひとつずつ選ぼう。", "Look at all three techniques to unlock": "3つのテクニックをすべて見てロック解除", "Up next · Review": "次へ · 復習", "Knowledge check": "知識チェック", "5 questions. Watch, then answer.": "5問。見てから答えよう。", "Save a design to unlock": "デザインを保存してロック解除", "Recap": "まとめ", "Say every step out loud.": "すべてのステップを声に出して言おう。", "Finish the knowledge check to unlock": "知識チェックを終えてロック解除", "Finish line": "ゴール", "Close the chapter": "チャプターを閉じる", "Put this card back in your wallet.": "このカードをウォレットに戻そう。", "Recall all four steps to unlock": "4つのステップをすべて思い出してロック解除", "The development of haircut involves a series of decisions that influence other elements of the haircut down the line.": "ヘアカットを作り上げるには一連の判断が必要で、それぞれの判断がその後のヘアカットの他の要素に影響します。", "Designing a Haircut.": "ヘアカットをデザインする。", "Silhouette.": "シルエット。", "Where the": "重さは", "weight lives": "どこにある？", "When designing a haircut, we must consider the interior and the exterior silhouettes.": "ヘアカットをデザインするときは、インテリアとエクステリアの両方のシルエットを考える必要があります。", "Tap each card.": "各カードをタップ。", "Interior & Exterior": "インテリア＆エクステリア", "Silhouettes ": "シルエット", "Flow.": "フロー。", "Hair is directed out from where it naturally grows.": "髪は自然に生えている位置から外へ向けられます。", "Build a design.": "デザインを組み立てよう。", "The Design Process.": "デザイン・プロセス。", "Say each step out loud before you read it.": "読む前に、各ステップを声に出して言おう。", "Chapter complete.": "チャプター完了。", "Eventually, with practice, it will become natural and you will do most of this processing subconsciously.": "やがて練習を重ねれば自然になり、この判断の大半を無意識に行えるようになります。", "Close lesson, back to contents": "レッスンを閉じて目次へ", "Back to the previous card": "前のカードへ戻る", "Next card": "次のカード", "Chapter 5 · Designing a Haircut": "チャプター5 · ヘアカットをデザインする", "Listen": "聞く", "Design Mindset points": "デザインマインドセット・ポイント", "Observe": "観察する", "Chapter": "チャプター", "Understand": "理解する", "Tap to reveal": "タップして表示", "Observe · Tap to find": "観察 · タップして見つける", "found": "発見", "Designing": "ヘアカットを", "a Haircut": "デザインする", "What": "どんな", "…Why?": "…なぜ？", "Placeholder · one line from Michael to come": "仮置き · Michaelからの一文を追加予定", "Understand · 4.5": "理解する · 4.5", "Try again": "もう一度", "Decide · The Design Process": "決める · デザイン・プロセス", "My design": "マイデザイン", "DESIGN SAVED ✓": "デザイン保存済み ✓", "Build another design": "別のデザインを作る", "Correct on the first try": "1回目で正解", "Retake the check": "もう一度チェック", "Review · Recap": "復習 · まとめ", "The Design": "デザイン・", "Process.": "プロセス。", "Chapter 5": "チャプター5", "Designing a Haircut": "ヘアカットをデザインする", "Choose your": "次の", "next chapter": "チャプターを選ぶ", "Back to the wallet.": "ウォレットに戻ろう。", "Replay": "もう一度", "Back to Contents": "目次へ戻る", "Why?": "なぜ？", "Tap each one.": "ひとつずつタップしよう。", "Correct.": "正解！", "Not quite — here is the principle.": "惜しい — ポイントはこちら。", "Save my design": "デザインを保存", "Pick one in every step": "各ステップでひとつ選ぼう", "Review · Knowledge check": "復習 · 知識チェック", "Done": "完了", "See results": "結果を見る", "Next question": "次の質問", "Reviewed": "復習済み", "Needed a retry": "やり直しが必要", "First try": "1回目で正解", "Locked": "ロック中", "Next:": "次：", "Chapter complete": "チャプター完了", "Finish the knowledge check": "知識チェックを終える"}, "vi": {"Elevation": "Độ nâng", "Shape": "Hình dạng", "Exterior + Interior": "Phần ngoài + Phần trong", "Lines · Graduation · Layers": "Đường · Tầng nặng · Tầng", "Square · Round · Triangle": "Vuông · Tròn · Tam giác", "Head · Plane · Pole": "Đầu · Mặt phẳng · Cột", "Creative judgement by the stylist": "Do stylist tự quyết định sáng tạo", "Blunt · Chipping · Point": "Cắt thẳng · Cắt răng cưa · Cắt mũi kéo", "Start with the Silhouette": "Bắt đầu với Dáng tóc", "Next: Sectioning": "Tiếp: Chia phần", "Next: Direction": "Tiếp: Hướng", "Next: Design line": "Tiếp: Đường thiết kế", "The Design Process · Your roadmap": "Quy trình thiết kế · Lộ trình", "UP NEXT": "TIẾP THEO", "Design line": "Đường thiết kế", "Open all four pictures to unlock": "Mở cả bốn hình để mở khóa", "All four done. Swipe up.": "Đã xong cả bốn. Vuốt lên.", "Close": "Đóng", "Correct": "Đúng", "Flow / Over-Direction": "Flow / Kéo lệch hướng", "Got it": "Đã hiểu", "Not quite": "Chưa đúng", "Off Base": "Lệch gốc", "Over-Directed Back": "Kéo lệch ra sau", "Over-Directed Forward": "Kéo lệch ra trước", "Predict": "Dự đoán", "Tap each Off Base picture.": "Chạm vào từng hình Lệch gốc.", "The reason why this happens is because shorter hair pushes longer hair.": "Lý do là tóc ngắn đẩy tóc dài.", "When the hair is Over-Directed Back, the hair will Flow Forward.": "Khi tóc được kéo lệch ra sau, tóc sẽ chảy về phía trước.", "When the hair is Over-Directed Forward, the hair will Flow Back.": "Khi tóc được kéo lệch ra trước, tóc sẽ chảy về phía sau.", "When the hair is Over-Directed in one direction to be cut, the “Flow” will be in the opposite direction.": "Khi tóc được kéo lệch về một hướng để cắt, “Flow” sẽ theo hướng ngược lại.", "Where will the Flow go?": "Flow sẽ đi về đâu?", "Look at all four ways to unlock": "Xem cả bốn cách để mở khóa", "Out from the Vertical Plane": "Ra khỏi mặt phẳng dọc", "Up from the Horizontal Plane": "Lên từ mặt phẳng ngang", "Drag to turn": "Kéo để xoay", "Side": "Bên", "Back": "Sau", "Top": "Trên", "Read more": "Đọc thêm", "Show less": "Thu gọn", "SILHOUETTE": "DÁNG TÓC", "SECTIONING": "CHIA PHẦN", "DIRECTION": "HƯỚNG", "CUTTING TECHNIQUE": "KỸ THUẬT CẮT", "Noun: the dark shape of someone or something visible against a lighter background.": "Danh từ: hình dạng tối của một người hay vật hiện lên trên nền sáng hơn.", "Interior": "Phần trong", "Interior silhouette": "Dáng tóc phần trong", "Profile drawing of a bob haircut with the interior highlighted": "Hình vẽ nghiêng kiểu bob, tô sáng phần trong", "Layers and graduation live in the interior silhouette": "Tầng và tạo khối nằm ở dáng tóc phần trong", "Fringe": "Tóc mái", "Exterior · 1 of 3": "Phần ngoài · 1/3", "Profile drawing of a bob haircut with the fringe highlighted": "Hình vẽ nghiêng kiểu bob, tô sáng tóc mái", "The fringe is one of the three exterior areas. There are many ways to create a fringe. Most of the time, you'll create the fringe with a round or square line technique. The fringe can also be created with graduation.": "Tóc mái là một trong ba vùng của phần ngoài. Có nhiều cách để tạo tóc mái. Phần lớn thời gian, bạn sẽ tạo tóc mái bằng kỹ thuật đường cắt tròn hoặc vuông. Tóc mái cũng có thể được tạo bằng kỹ thuật tạo khối.", "Face Frame": "Khung mặt", "Exterior · 2 of 3": "Phần ngoài · 2/3", "Profile drawing of a bob haircut with the face frame highlighted": "Hình vẽ nghiêng kiểu bob, tô sáng khung mặt", "The face frame is one of the three exterior areas. Most of the time, you'll create the face-frame with a diagonal line technique. The face-frame can also be created with texturizing techniques, such as slide-cutting.": "Khung mặt là một trong ba vùng của phần ngoài. Phần lớn thời gian, bạn sẽ tạo khung mặt bằng kỹ thuật đường cắt chéo. Khung mặt cũng có thể được tạo bằng các kỹ thuật tạo kết cấu, như cắt trượt (slide-cutting).", "Length": "Độ dài", "Exterior · 3 of 3": "Phần ngoài · 3/3", "Profile drawing of a bob haircut with the length highlighted": "Hình vẽ nghiêng kiểu bob, tô sáng độ dài", "The length is one of the three exterior areas. Most of the time, you'll create the length with a round, square or diagonal line technique. The length can also be created with graduation sometimes.": "Độ dài là một trong ba vùng của phần ngoài. Phần lớn thời gian, bạn sẽ tạo độ dài bằng kỹ thuật đường cắt tròn, vuông hoặc chéo. Đôi khi độ dài cũng có thể được tạo bằng kỹ thuật tạo khối.", "Layers · Graduation": "Tầng · Tạo khối", "When designing for layers and graduation, the majority of the design is in the interior.": "Khi thiết kế tầng và tạo khối, phần lớn thiết kế nằm ở phần trong.", "Exterior": "Phần ngoài", "Lines": "Đường cắt", "When designing for lines, the majority of the design is in the exterior. It has three main areas:": "Khi thiết kế đường cắt, phần lớn thiết kế nằm ở phần ngoài. Có ba vùng chính:", "Understand · 4.2": "Hiểu · 4.2", "Interior: Shapes + Elevations": "Phần trong: Hình dạng + Độ nâng", "Lines · 0º": "Đường cắt · 0º", "The hair is held down from where it lives 0º. This technique creates the maximum amount of weight and bulk. It has NO interior movement.": "Tóc được kéo xuống từ vị trí mọc ở 0º. Kỹ thuật này tạo ra khối lượng và độ dày tối đa. Phần trong KHÔNG chuyển động.", "Graduation": "Tạo khối", "Less than 90º": "Dưới 90º", "Graduation · Less than 90º": "Tạo khối · Dưới 90º", "The hair is held out from where it lives, less than 90º. This technique creates weight and bulk. It also discourages the interior hair to move.": "Tóc được kéo ra từ vị trí mọc, dưới 90º. Kỹ thuật này tạo khối lượng và độ dày. Nó cũng hạn chế tóc phần trong chuyển động.", "Layers": "Tầng", "90º or greater": "Từ 90º trở lên", "Layers · 90º or Greater": "Tầng · Từ 90º trở lên", "The hair is held out from where it lives 90º or Greater. This technique encourages the interior hair to move. It also removes weight and bulk.": "Tóc được kéo ra từ vị trí mọc ở 90º trở lên. Kỹ thuật này khuyến khích tóc phần trong chuyển động. Nó cũng giảm khối lượng và độ dày.", "Understand · 4.3": "Hiểu · 4.3", "3 Basic Sectioning Concepts": "3 khái niệm chia phần cơ bản", "Vertical": "Dọc", "Horizontal": "Ngang", "Diagonal": "Chéo", "Understand · 4.4": "Hiểu · 4.4", "3 Ways to Visualize Direction": "3 cách hình dung hướng", "Out from the Head": "Ra khỏi đầu", "90º Out from the Head": "Ra 90º khỏi đầu", "Out from the Plane": "Ra khỏi mặt phẳng", "90º Out from the Horizontal Plane · 90º Out from the Vertical Plane": "Ra 90º khỏi mặt phẳng ngang · Ra 90º khỏi mặt phẳng dọc", "90º Out from the Horizontal Plane": "Ra 90º khỏi mặt phẳng ngang", "90º Out from the Vertical Plane": "Ra 90º khỏi mặt phẳng dọc", "Out from the Pole": "Ra khỏi trụ", "90º Out from a Vertical Pole": "Ra 90º khỏi một trụ dọc", "Understand · 4.6": "Hiểu · 4.6", "3 Basic Cutting Techniques": "3 kỹ thuật cắt cơ bản", "Blunt Cut": "Cắt bằng", "Chipping": "Cắt chíp", "Point Cutting": "Cắt mũi kéo", "The hair is over-directed forward to be cut. Where will the Flow be?": "Tóc được kéo lệch ra trước để cắt. Dòng chảy (Flow) sẽ ở đâu?", "Forward": "Ra trước", "Back (the opposite direction)": "Ra sau (hướng ngược lại)", "Straight down": "Thẳng xuống", "When the Hair is Over-Directed in one direction to be cut, the “Flow” will be in the opposite direction. The reason why this happens is because shorter hair pushes longer hair.": "Khi tóc được kéo lệch về một hướng để cắt, “Dòng chảy” sẽ đi theo hướng ngược lại. Lý do là tóc ngắn hơn đẩy tóc dài hơn.", "Step 1 · Silhouette · Shape": "Bước 1 · Dáng tóc · Hình dạng", "Round": "Tròn", "Square": "Vuông", "Triangle": "Tam giác", "Step 1 · Silhouette · Elevation": "Bước 1 · Dáng tóc · Độ nâng", "Line": "Đường cắt", "Step 2 · Section": "Bước 2 · Phần chia", "Step 3 · Direction": "Bước 3 · Hướng", "On Base": "Đúng gốc (On Base)", "Over-directed Forward": "Kéo lệch ra trước", "Over-directed Backward": "Kéo lệch ra sau", "Step 4 · Cutting Technique": "Bước 4 · Kỹ thuật cắt", "Blunt": "Cắt bằng", "Chip": "Cắt chíp", "Point": "Cắt mũi kéo", "Flow": "Dòng chảy", "The hair is over-directed back to be cut. Where will the Flow be?": "Tóc được kéo lệch ra sau để cắt. Dòng chảy sẽ ở đâu?", "Back": "Sau", "Forward (the opposite direction)": "Ra trước (hướng ngược lại)", "Silhouette": "Dáng tóc", "Which three areas make up the Exterior Silhouette?": "Ba vùng nào tạo nên dáng tóc phần ngoài?", "Fringe, Face Frame, Length": "Tóc mái, Khung mặt, Độ dài", "Crown, Nape, Occipital": "Đỉnh đầu, Gáy, Xương chẩm", "Square, Round, Triangle": "Vuông, Tròn, Tam giác", "Exterior Silhouette: Fringe, Face Frame, Length.": "Dáng tóc phần ngoài: Tóc mái, Khung mặt, Độ dài.", "The Interior Silhouette is made up of…": "Dáng tóc phần trong được tạo nên từ…", "Fringe + Length": "Tóc mái + Độ dài", "Shapes + Elevations": "Hình dạng + Độ nâng", "Sections + Direction": "Phần chia + Hướng", "Interior Silhouette: Shapes + Elevations. 3 Basic Shapes (Square, Round, Triangle) and 3 Basic Elevations (Lines, Graduation, Layers).": "Dáng tóc phần trong: Hình dạng + Độ nâng. 3 hình dạng cơ bản (Vuông, Tròn, Tam giác) và 3 độ nâng cơ bản (Đường cắt, Tạo khối, Tầng).", "Direction": "Hướng", "Which is NOT one of the 3 Ways to Visualize Direction?": "Đâu KHÔNG phải là một trong 3 cách hình dung hướng?", "Out from the Fringe": "Ra khỏi tóc mái", "3 Ways to Visualize Direction: Out from the Head, Out from the Plane, Out from the Pole.": "3 cách hình dung hướng: Ra khỏi đầu, Ra khỏi mặt phẳng, Ra khỏi trụ.", "The Design Process": "Quy trình thiết kế", "In the Design Process, what is Step 1?": "Trong quy trình thiết kế, Bước 1 là gì?", "Section": "Phần chia", "Cutting Technique": "Kỹ thuật cắt", "Step 1 Silhouette (Shape + Elevation), Step 2 Section, Step 3 Direction, Step 4 Cutting Technique.": "Bước 1 Dáng tóc (Hình dạng + Độ nâng), Bước 2 Phần chia, Bước 3 Hướng, Bước 4 Kỹ thuật cắt.", "STEP 1": "BƯỚC 1", "Shape + Elevation. Exterior: Fringe, Face Frame, Length. Interior: Shapes + Elevations.": "Hình dạng + Độ nâng. Phần ngoài: Tóc mái, Khung mặt, Độ dài. Phần trong: Hình dạng + Độ nâng.", "STEP 2": "BƯỚC 2", "Vertical · Horizontal · Diagonal": "Dọc · Ngang · Chéo", "STEP 3": "BƯỚC 3", "On Base · Over-directed Forward · Over-directed Backward": "Đúng gốc · Kéo lệch ra trước · Kéo lệch ra sau", "STEP 4": "BƯỚC 4", "Blunt · Chip · Point": "Cắt bằng · Cắt chíp · Cắt mũi kéo", "Up next · Understand": "Tiếp theo · Hiểu", "The word, first.": "Trước hết là từ ngữ.", "Where the weight lives": "Khối lượng nằm ở đâu", "Interior or exterior?": "Phần trong hay phần ngoài?", "Up next · Observe": "Tiếp theo · Quan sát", "Interior & Exterior Silhouettes": "Dáng tóc phần trong & phần ngoài", "Find all four areas.": "Tìm cả bốn vùng.", "Flip both cards to unlock": "Lật cả hai thẻ để mở khóa", "Lines. Graduation. Layers.": "Đường cắt. Tạo khối. Tầng.", "Find all four areas to unlock": "Tìm cả bốn vùng để mở khóa", "Sectioning": "Chia phần", "Vertical. Horizontal. Diagonal.": "Dọc. Ngang. Chéo.", "Look at all three elevations to unlock": "Xem cả ba độ nâng để mở khóa", "Head. Plane. Pole.": "Đầu. Mặt phẳng. Trụ.", "Look at all three sections to unlock": "Xem cả ba cách chia phần để mở khóa", "Predict it first.": "Hãy dự đoán trước.", "Look at all three ways to unlock": "Xem cả ba cách để mở khóa", "Blunt. Chip. Point.": "Cắt bằng. Cắt chíp. Mũi kéo.", "Answer the Flow question to unlock": "Trả lời câu hỏi về dòng chảy để mở khóa", "Up next · Decide": "Tiếp theo · Quyết định", "Build a design": "Xây dựng một thiết kế", "One choice for every step.": "Mỗi bước một lựa chọn.", "Look at all three techniques to unlock": "Xem cả ba kỹ thuật để mở khóa", "Up next · Review": "Tiếp theo · Ôn tập", "Knowledge check": "Kiểm tra kiến thức", "5 questions. Watch, then answer.": "5 câu hỏi. Xem, rồi trả lời.", "Save a design to unlock": "Lưu một thiết kế để mở khóa", "Recap": "Tóm tắt", "Say every step out loud.": "Nói to từng bước.", "Finish the knowledge check to unlock": "Hoàn thành bài kiểm tra kiến thức để mở khóa", "Finish line": "Về đích", "Close the chapter": "Kết thúc chương", "Put this card back in your wallet.": "Cất thẻ này lại vào ví của bạn.", "Recall all four steps to unlock": "Nhớ lại cả bốn bước để mở khóa", "The development of haircut involves a series of decisions that influence other elements of the haircut down the line.": "Việc phát triển một kiểu tóc gồm một chuỗi quyết định, ảnh hưởng đến các yếu tố khác của kiểu tóc về sau.", "Designing a Haircut.": "Thiết kế một kiểu tóc.", "Silhouette.": "Dáng tóc.", "Where the": "Khối lượng", "weight lives": "nằm ở đâu", "When designing a haircut, we must consider the interior and the exterior silhouettes.": "Khi thiết kế một kiểu tóc, chúng ta phải cân nhắc cả dáng tóc phần trong và phần ngoài.", "Tap each card.": "Chạm vào từng thẻ.", "Interior & Exterior": "Phần trong & phần ngoài", "Silhouettes ": "Dáng tóc", "Flow.": "Dòng chảy.", "Hair is directed out from where it naturally grows.": "Tóc được hướng ra từ nơi nó mọc tự nhiên.", "Build a design.": "Xây dựng một thiết kế.", "The Design Process.": "Quy trình thiết kế.", "Say each step out loud before you read it.": "Nói to từng bước trước khi đọc.", "Chapter complete.": "Hoàn thành chương.", "Eventually, with practice, it will become natural and you will do most of this processing subconsciously.": "Rồi với luyện tập, điều này sẽ trở nên tự nhiên và bạn sẽ xử lý phần lớn một cách vô thức.", "Close lesson, back to contents": "Đóng bài học, về mục lục", "Back to the previous card": "Quay lại thẻ trước", "Next card": "Thẻ tiếp theo", "Chapter 5 · Designing a Haircut": "Chương 5 · Thiết kế một kiểu tóc", "Listen": "Nghe", "Design Mindset points": "Điểm tư duy thiết kế", "Observe": "Quan sát", "Chapter": "Chương", "Understand": "Hiểu", "Tap to reveal": "Chạm để xem", "Observe · Tap to find": "Quan sát · Chạm để tìm", "found": "đã tìm", "Designing": "Thiết kế", "a Haircut": "một kiểu tóc", "What": "", "…Why?": "nào? …Tại sao?", "Placeholder · one line from Michael to come": "Tạm thời · Michael sẽ bổ sung một dòng", "Understand · 4.5": "Hiểu · 4.5", "Try again": "Thử lại", "Decide · The Design Process": "Quyết định · Quy trình thiết kế", "My design": "Thiết kế của tôi", "DESIGN SAVED ✓": "ĐÃ LƯU THIẾT KẾ ✓", "Build another design": "Xây dựng thiết kế khác", "Correct on the first try": "Đúng ngay lần đầu", "Retake the check": "Làm lại bài kiểm tra", "Review · Recap": "Ôn tập · Tóm tắt", "The Design": "Quy trình", "Process.": "thiết kế.", "Chapter 5": "Chương 5", "Designing a Haircut": "Thiết kế một kiểu tóc", "Choose your": "Chọn", "next chapter": "chương tiếp theo", "Back to the wallet.": "Quay lại ví.", "Replay": "Xem lại", "Back to Contents": "Về mục lục", "Why?": "Tại sao?", "Tap each one.": "Chạm vào từng mục.", "Correct.": "Chính xác!", "Not quite — here is the principle.": "Chưa đúng — đây là nguyên tắc.", "Save my design": "Lưu thiết kế", "Pick one in every step": "Chọn một ở mỗi bước", "Review · Knowledge check": "Ôn tập · Kiểm tra kiến thức", "Done": "Xong", "See results": "Xem kết quả", "Next question": "Câu tiếp theo", "Reviewed": "Đã ôn", "Needed a retry": "Cần làm lại", "First try": "Đúng lần đầu", "Locked": "Đang khóa", "Next:": "Tiếp:", "Chapter complete": "Hoàn thành chương", "Finish the knowledge check": "Hoàn thành bài kiểm tra kiến thức"}, "it": {"Elevation": "Elevazione", "Shape": "Forma", "Exterior + Interior": "Esterno + Interno", "Lines · Graduation · Layers": "Linee · Graduazione · Strati", "Square · Round · Triangle": "Quadrato · Rotondo · Triangolo", "Head · Plane · Pole": "Testa · Piano · Palo", "Creative judgement by the stylist": "Giudizio creativo dello stilista", "Blunt · Chipping · Point": "Netto · Chipping · Punta", "Start with the Silhouette": "Inizia dalla Silhouette", "Next: Sectioning": "Prossimo: Sezionatura", "Next: Direction": "Prossimo: Direzione", "Next: Design line": "Prossimo: Linea di design", "The Design Process · Your roadmap": "Il processo di design · Il tuo percorso", "UP NEXT": "PROSSIMO", "Design line": "Linea di design", "Open all four pictures to unlock": "Apri tutte e quattro le immagini per sbloccare", "All four done. Swipe up.": "Tutti e quattro fatti. Scorri in su.", "Close": "Chiudi", "Correct": "Corretto", "Flow / Over-Direction": "Flow / Sovra-direzione", "Got it": "Capito", "Not quite": "Non proprio", "Off Base": "Fuori base", "Over-Directed Back": "Sovra-diretto indietro", "Over-Directed Forward": "Sovra-diretto in avanti", "Predict": "Prevedi", "Tap each Off Base picture.": "Tocca ogni immagine Fuori base.", "The reason why this happens is because shorter hair pushes longer hair.": "Succede perché i capelli più corti spingono quelli più lunghi.", "When the hair is Over-Directed Back, the hair will Flow Forward.": "Quando i capelli sono sovra-diretti indietro, il Flow va in avanti.", "When the hair is Over-Directed Forward, the hair will Flow Back.": "Quando i capelli sono sovra-diretti in avanti, il Flow va indietro.", "When the hair is Over-Directed in one direction to be cut, the “Flow” will be in the opposite direction.": "Quando i capelli sono sovra-diretti in una direzione per il taglio, il “Flow” andrà nella direzione opposta.", "Where will the Flow go?": "Dove andrà il Flow?", "Look at all four ways to unlock": "Guarda tutti e quattro i modi per sbloccare", "Out from the Vertical Plane": "In fuori dal piano verticale", "Up from the Horizontal Plane": "In su dal piano orizzontale", "Drag to turn": "Trascina per ruotare", "Side": "Lato", "Back": "Dietro", "Top": "Sopra", "Read more": "Leggi di più", "Show less": "Mostra meno", "SILHOUETTE": "SILHOUETTE", "SECTIONING": "SEZIONATURA", "DIRECTION": "DIREZIONE", "CUTTING TECHNIQUE": "TECNICA DI TAGLIO", "Noun: the dark shape of someone or something visible against a lighter background.": "Nome: la forma scura di qualcuno o qualcosa visibile su uno sfondo più chiaro.", "Interior": "Interno", "Interior silhouette": "Silhouette interna", "Profile drawing of a bob haircut with the interior highlighted": "Disegno di profilo di un bob con l’interno evidenziato", "Layers and graduation live in the interior silhouette": "Strati e graduazione vivono nella silhouette interna", "Fringe": "Frangia", "Exterior · 1 of 3": "Esterno · 1 di 3", "Profile drawing of a bob haircut with the fringe highlighted": "Disegno di profilo di un bob con la frangia evidenziata", "The fringe is one of the three exterior areas. There are many ways to create a fringe. Most of the time, you'll create the fringe with a round or square line technique. The fringe can also be created with graduation.": "La frangia è una delle tre aree esterne. Ci sono molti modi per creare una frangia. Nella maggior parte dei casi, la crei con una tecnica a linea rotonda o quadrata. La frangia si può creare anche con la graduazione.", "Face Frame": "Contorno viso", "Exterior · 2 of 3": "Esterno · 2 di 3", "Profile drawing of a bob haircut with the face frame highlighted": "Disegno di profilo di un bob con il contorno viso evidenziato", "The face frame is one of the three exterior areas. Most of the time, you'll create the face-frame with a diagonal line technique. The face-frame can also be created with texturizing techniques, such as slide-cutting.": "Il contorno viso è una delle tre aree esterne. Nella maggior parte dei casi, lo crei con una tecnica a linea diagonale. Il contorno viso si può creare anche con tecniche di texturizzazione, come lo slide-cutting.", "Length": "Lunghezza", "Exterior · 3 of 3": "Esterno · 3 di 3", "Profile drawing of a bob haircut with the length highlighted": "Disegno di profilo di un bob con la lunghezza evidenziata", "The length is one of the three exterior areas. Most of the time, you'll create the length with a round, square or diagonal line technique. The length can also be created with graduation sometimes.": "La lunghezza è una delle tre aree esterne. Nella maggior parte dei casi, la crei con una tecnica a linea rotonda, quadrata o diagonale. A volte la lunghezza si può creare anche con la graduazione.", "Layers · Graduation": "Strati · Graduazione", "When designing for layers and graduation, the majority of the design is in the interior.": "Quando progetti strati e graduazione, la maggior parte del design è nell’interno.", "Exterior": "Esterno", "Lines": "Linee", "When designing for lines, the majority of the design is in the exterior. It has three main areas:": "Quando progetti le linee, la maggior parte del design è nell’esterno. Ha tre aree principali:", "Understand · 4.2": "Comprendi · 4.2", "Interior: Shapes + Elevations": "Interno: Forme + Elevazioni", "Lines · 0º": "Linee · 0º", "The hair is held down from where it lives 0º. This technique creates the maximum amount of weight and bulk. It has NO interior movement.": "I capelli sono tenuti giù da dove crescono a 0º. Questa tecnica crea la massima quantità di peso e volume. NON ha movimento interno.", "Graduation": "Graduazione", "Less than 90º": "Meno di 90º", "Graduation · Less than 90º": "Graduazione · Meno di 90º", "The hair is held out from where it lives, less than 90º. This technique creates weight and bulk. It also discourages the interior hair to move.": "I capelli sono tenuti fuori da dove crescono, a meno di 90º. Questa tecnica crea peso e volume. Frena anche il movimento dei capelli interni.", "Layers": "Strati", "90º or greater": "90º o più", "Layers · 90º or Greater": "Strati · 90º o più", "The hair is held out from where it lives 90º or Greater. This technique encourages the interior hair to move. It also removes weight and bulk.": "I capelli sono tenuti fuori da dove crescono a 90º o più. Questa tecnica incoraggia il movimento dei capelli interni. Toglie anche peso e volume.", "Understand · 4.3": "Comprendi · 4.3", "3 Basic Sectioning Concepts": "3 concetti base di sezionatura", "Vertical": "Verticale", "Horizontal": "Orizzontale", "Diagonal": "Diagonale", "Understand · 4.4": "Comprendi · 4.4", "3 Ways to Visualize Direction": "3 modi di visualizzare la direzione", "Out from the Head": "In fuori dalla testa", "90º Out from the Head": "90º in fuori dalla testa", "Out from the Plane": "In fuori dal piano", "90º Out from the Horizontal Plane · 90º Out from the Vertical Plane": "90º in fuori dal piano orizzontale · 90º in fuori dal piano verticale", "90º Out from the Horizontal Plane": "90º in fuori dal piano orizzontale", "90º Out from the Vertical Plane": "90º in fuori dal piano verticale", "Out from the Pole": "In fuori dal palo", "90º Out from a Vertical Pole": "90º in fuori da un palo verticale", "Understand · 4.6": "Comprendi · 4.6", "3 Basic Cutting Techniques": "3 tecniche di taglio base", "Blunt Cut": "Taglio netto", "Chipping": "Chipping", "Point Cutting": "Taglio a punta", "The hair is over-directed forward to be cut. Where will the Flow be?": "I capelli sono sovradirezionati in avanti per il taglio. Dove sarà il Flusso?", "Forward": "In avanti", "Back (the opposite direction)": "Indietro (la direzione opposta)", "Straight down": "Dritto in giù", "When the Hair is Over-Directed in one direction to be cut, the “Flow” will be in the opposite direction. The reason why this happens is because shorter hair pushes longer hair.": "Quando i capelli sono sovradirezionati in una direzione per il taglio, il “Flusso” sarà nella direzione opposta. Succede perché i capelli più corti spingono quelli più lunghi.", "Step 1 · Silhouette · Shape": "Passo 1 · Silhouette · Forma", "Round": "Rotondo", "Square": "Quadrato", "Triangle": "Triangolo", "Step 1 · Silhouette · Elevation": "Passo 1 · Silhouette · Elevazione", "Line": "Linea", "Step 2 · Section": "Passo 2 · Sezione", "Step 3 · Direction": "Passo 3 · Direzione", "On Base": "In base", "Over-directed Forward": "Sovradirezionato in avanti", "Over-directed Backward": "Sovradirezionato all’indietro", "Step 4 · Cutting Technique": "Passo 4 · Tecnica di taglio", "Blunt": "Taglio netto", "Chip": "Chip", "Point": "Punta", "Flow": "Flusso", "The hair is over-directed back to be cut. Where will the Flow be?": "I capelli sono sovradirezionati indietro per il taglio. Dove sarà il Flusso?", "Back": "Retro", "Forward (the opposite direction)": "In avanti (la direzione opposta)", "Silhouette": "Silhouette", "Which three areas make up the Exterior Silhouette?": "Quali tre aree formano la silhouette esterna?", "Fringe, Face Frame, Length": "Frangia, Contorno viso, Lunghezza", "Crown, Nape, Occipital": "Corona, Nuca, Occipitale", "Square, Round, Triangle": "Quadrato, Rotondo, Triangolo", "Exterior Silhouette: Fringe, Face Frame, Length.": "Silhouette esterna: Frangia, Contorno viso, Lunghezza.", "The Interior Silhouette is made up of…": "La silhouette interna è composta da…", "Fringe + Length": "Frangia + Lunghezza", "Shapes + Elevations": "Forme + Elevazioni", "Sections + Direction": "Sezioni + Direzione", "Interior Silhouette: Shapes + Elevations. 3 Basic Shapes (Square, Round, Triangle) and 3 Basic Elevations (Lines, Graduation, Layers).": "Silhouette interna: Forme + Elevazioni. 3 forme base (Quadrato, Rotondo, Triangolo) e 3 elevazioni base (Linee, Graduazione, Strati).", "Direction": "Direzione", "Which is NOT one of the 3 Ways to Visualize Direction?": "Quale NON è uno dei 3 modi di visualizzare la direzione?", "Out from the Fringe": "In fuori dalla frangia", "3 Ways to Visualize Direction: Out from the Head, Out from the Plane, Out from the Pole.": "3 modi di visualizzare la direzione: In fuori dalla testa, dal piano, dal palo.", "The Design Process": "Il processo di design", "In the Design Process, what is Step 1?": "Nel processo di design, qual è il Passo 1?", "Section": "Sezione", "Cutting Technique": "Tecnica di taglio", "Step 1 Silhouette (Shape + Elevation), Step 2 Section, Step 3 Direction, Step 4 Cutting Technique.": "Passo 1 Silhouette (Forma + Elevazione), Passo 2 Sezione, Passo 3 Direzione, Passo 4 Tecnica di taglio.", "STEP 1": "PASSO 1", "Shape + Elevation. Exterior: Fringe, Face Frame, Length. Interior: Shapes + Elevations.": "Forma + Elevazione. Esterno: Frangia, Contorno viso, Lunghezza. Interno: Forme + Elevazioni.", "STEP 2": "PASSO 2", "Vertical · Horizontal · Diagonal": "Verticale · Orizzontale · Diagonale", "STEP 3": "PASSO 3", "On Base · Over-directed Forward · Over-directed Backward": "In base · Sovradirezionato in avanti · Sovradirezionato all’indietro", "STEP 4": "PASSO 4", "Blunt · Chip · Point": "Taglio netto · Chip · Punta", "Up next · Understand": "Prossimo · Comprendi", "The word, first.": "Prima la parola.", "Where the weight lives": "Dove vive il peso", "Interior or exterior?": "Interno o esterno?", "Up next · Observe": "Prossimo · Osserva", "Interior & Exterior Silhouettes": "Silhouette interna ed esterna", "Find all four areas.": "Trova tutte e quattro le aree.", "Flip both cards to unlock": "Gira entrambe le carte per sbloccare", "Lines. Graduation. Layers.": "Linee. Graduazione. Strati.", "Find all four areas to unlock": "Trova tutte e quattro le aree per sbloccare", "Sectioning": "Sezionatura", "Vertical. Horizontal. Diagonal.": "Verticale. Orizzontale. Diagonale.", "Look at all three elevations to unlock": "Guarda tutte e tre le elevazioni per sbloccare", "Head. Plane. Pole.": "Testa. Piano. Palo.", "Look at all three sections to unlock": "Guarda tutte e tre le sezioni per sbloccare", "Predict it first.": "Prima prevedi.", "Look at all three ways to unlock": "Guarda tutti e tre i modi per sbloccare", "Blunt. Chip. Point.": "Netto. Chip. Punta.", "Answer the Flow question to unlock": "Rispondi alla domanda sul Flusso per sbloccare", "Up next · Decide": "Prossimo · Decidi", "Build a design": "Costruisci un design", "One choice for every step.": "Una scelta per ogni passo.", "Look at all three techniques to unlock": "Guarda tutte e tre le tecniche per sbloccare", "Up next · Review": "Prossimo · Ripasso", "Knowledge check": "Verifica", "5 questions. Watch, then answer.": "5 domande. Guarda, poi rispondi.", "Save a design to unlock": "Salva un design per sbloccare", "Recap": "Riepilogo", "Say every step out loud.": "Di’ ogni passo ad alta voce.", "Finish the knowledge check to unlock": "Completa la verifica per sbloccare", "Finish line": "Traguardo", "Close the chapter": "Chiudi il capitolo", "Put this card back in your wallet.": "Rimetti questa carta nel portafoglio.", "Recall all four steps to unlock": "Ricorda tutti e quattro i passi per sbloccare", "The development of haircut involves a series of decisions that influence other elements of the haircut down the line.": "Lo sviluppo di un taglio comporta una serie di decisioni che influenzano gli altri elementi del taglio lungo il percorso.", "Designing a Haircut.": "Progettare un taglio.", "Silhouette.": "Silhouette.", "Where the": "Dove vive", "weight lives": "il peso", "When designing a haircut, we must consider the interior and the exterior silhouettes.": "Quando progettiamo un taglio, dobbiamo considerare la silhouette interna e quella esterna.", "Tap each card.": "Tocca ogni carta.", "Interior & Exterior": "Interno & esterno", "Silhouettes ": "Silhouette", "Flow.": "Flusso.", "Hair is directed out from where it naturally grows.": "I capelli sono diretti in fuori da dove crescono naturalmente.", "Build a design.": "Costruisci un design.", "The Design Process.": "Il processo di design.", "Say each step out loud before you read it.": "Di’ ogni passo ad alta voce prima di leggerlo.", "Chapter complete.": "Capitolo completato.", "Eventually, with practice, it will become natural and you will do most of this processing subconsciously.": "Con la pratica diventerà naturale e farai gran parte di questo processo in modo inconscio.", "Close lesson, back to contents": "Chiudi la lezione, torna all’indice", "Back to the previous card": "Torna alla carta precedente", "Next card": "Carta successiva", "Chapter 5 · Designing a Haircut": "Capitolo 5 · Progettare un taglio", "Listen": "Ascolta", "Design Mindset points": "Punti mentalità del design", "Observe": "Osserva", "Chapter": "Capitolo", "Understand": "Comprendi", "Tap to reveal": "Tocca per scoprire", "Observe · Tap to find": "Osserva · Tocca per trovare", "found": "trovate", "Designing": "Progettare", "a Haircut": "un taglio", "What": "Quale", "…Why?": "…Perché?", "Placeholder · one line from Michael to come": "Segnaposto · una riga di Michael in arrivo", "Understand · 4.5": "Comprendi · 4.5", "Try again": "Riprova", "Decide · The Design Process": "Decidi · Il processo di design", "My design": "Il mio design", "DESIGN SAVED ✓": "DESIGN SALVATO ✓", "Build another design": "Costruisci un altro design", "Correct on the first try": "Corrette al primo tentativo", "Retake the check": "Ripeti la verifica", "Review · Recap": "Ripasso · Riepilogo", "The Design": "Il processo", "Process.": "di design.", "Chapter 5": "Capitolo 5", "Designing a Haircut": "Progettare un taglio", "Choose your": "Scegli il", "next chapter": "prossimo capitolo", "Back to the wallet.": "Torna al portafoglio.", "Replay": "Ripeti", "Back to Contents": "Torna all’indice", "Why?": "Perché?", "Tap each one.": "Toccale una per una.", "Correct.": "Corretto!", "Not quite — here is the principle.": "Non proprio — ecco il principio.", "Save my design": "Salva il mio design", "Pick one in every step": "Scegline uno per passo", "Review · Knowledge check": "Ripasso · Verifica", "Done": "Fatto", "See results": "Vedi i risultati", "Next question": "Domanda successiva", "Reviewed": "Ripassata", "Needed a retry": "Serviva un altro tentativo", "First try": "Al primo tentativo", "Locked": "Bloccato", "Next:": "Avanti:", "Chapter complete": "Capitolo completato", "Finish the knowledge check": "Completa la verifica"}, "es": {"Elevation": "Elevación", "Shape": "Forma", "Exterior + Interior": "Exterior + Interior", "Lines · Graduation · Layers": "Líneas · Graduación · Capas", "Square · Round · Triangle": "Cuadrado · Redondo · Triángulo", "Head · Plane · Pole": "Cabeza · Plano · Poste", "Creative judgement by the stylist": "Criterio creativo del estilista", "Blunt · Chipping · Point": "Recto · Chipping · Punta", "Start with the Silhouette": "Empieza por la Silueta", "Next: Sectioning": "Siguiente: Seccionado", "Next: Direction": "Siguiente: Dirección", "Next: Design line": "Siguiente: Línea de diseño", "The Design Process · Your roadmap": "El proceso de diseño · Tu hoja de ruta", "UP NEXT": "SIGUIENTE", "Design line": "Línea de diseño", "Open all four pictures to unlock": "Abre las cuatro imágenes para desbloquear", "All four done. Swipe up.": "Las cuatro listas. Desliza hacia arriba.", "Close": "Cerrar", "Correct": "Correcto", "Flow / Over-Direction": "Flow / Sobredirección", "Got it": "Entendido", "Not quite": "No exactamente", "Off Base": "Fuera de base", "Over-Directed Back": "Sobredirigido hacia atrás", "Over-Directed Forward": "Sobredirigido hacia adelante", "Predict": "Predice", "Tap each Off Base picture.": "Toca cada imagen Fuera de base.", "The reason why this happens is because shorter hair pushes longer hair.": "Esto ocurre porque el cabello más corto empuja al más largo.", "When the hair is Over-Directed Back, the hair will Flow Forward.": "Cuando el cabello se sobredirige hacia atrás, fluye hacia adelante.", "When the hair is Over-Directed Forward, the hair will Flow Back.": "Cuando el cabello se sobredirige hacia adelante, fluye hacia atrás.", "When the hair is Over-Directed in one direction to be cut, the “Flow” will be in the opposite direction.": "Cuando el cabello se sobredirige en una dirección para cortarlo, el “Flow” irá en la dirección opuesta.", "Where will the Flow go?": "¿Hacia dónde irá el Flow?", "Look at all four ways to unlock": "Mira las cuatro formas para desbloquear", "Out from the Vertical Plane": "Hacia fuera del plano vertical", "Up from the Horizontal Plane": "Hacia arriba desde el plano horizontal", "Drag to turn": "Arrastra para girar", "Side": "Lado", "Back": "Atrás", "Top": "Arriba", "Read more": "Leer más", "Show less": "Mostrar menos", "SILHOUETTE": "SILUETA", "SECTIONING": "SECCIONADO", "DIRECTION": "DIRECCIÓN", "CUTTING TECHNIQUE": "TÉCNICA DE CORTE", "Noun: the dark shape of someone or something visible against a lighter background.": "Sustantivo: la forma oscura de alguien o algo visible sobre un fondo más claro.", "Interior": "Interior", "Interior silhouette": "Silueta interior", "Profile drawing of a bob haircut with the interior highlighted": "Dibujo de perfil de un bob con el interior resaltado", "Layers and graduation live in the interior silhouette": "Las capas y la graduación viven en la silueta interior", "Fringe": "Flequillo", "Exterior · 1 of 3": "Exterior · 1 de 3", "Profile drawing of a bob haircut with the fringe highlighted": "Dibujo de perfil de un bob con el flequillo resaltado", "The fringe is one of the three exterior areas. There are many ways to create a fringe. Most of the time, you'll create the fringe with a round or square line technique. The fringe can also be created with graduation.": "El flequillo es una de las tres áreas exteriores. Hay muchas formas de crear un flequillo. La mayoría de las veces lo crearás con una técnica de línea redonda o cuadrada. El flequillo también se puede crear con graduación.", "Face Frame": "Marco facial", "Exterior · 2 of 3": "Exterior · 2 de 3", "Profile drawing of a bob haircut with the face frame highlighted": "Dibujo de perfil de un bob con el marco facial resaltado", "The face frame is one of the three exterior areas. Most of the time, you'll create the face-frame with a diagonal line technique. The face-frame can also be created with texturizing techniques, such as slide-cutting.": "El marco facial es una de las tres áreas exteriores. La mayoría de las veces lo crearás con una técnica de línea diagonal. El marco facial también se puede crear con técnicas de texturizado, como el corte deslizado (slide-cutting).", "Length": "Largo", "Exterior · 3 of 3": "Exterior · 3 de 3", "Profile drawing of a bob haircut with the length highlighted": "Dibujo de perfil de un bob con el largo resaltado", "The length is one of the three exterior areas. Most of the time, you'll create the length with a round, square or diagonal line technique. The length can also be created with graduation sometimes.": "El largo es una de las tres áreas exteriores. La mayoría de las veces lo crearás con una técnica de línea redonda, cuadrada o diagonal. A veces el largo también se puede crear con graduación.", "Layers · Graduation": "Capas · Graduación", "When designing for layers and graduation, the majority of the design is in the interior.": "Al diseñar capas y graduación, la mayor parte del diseño está en el interior.", "Exterior": "Exterior", "Lines": "Líneas", "When designing for lines, the majority of the design is in the exterior. It has three main areas:": "Al diseñar líneas, la mayor parte del diseño está en el exterior. Tiene tres áreas principales:", "Understand · 4.2": "Comprende · 4.2", "Interior: Shapes + Elevations": "Interior: Formas + Elevaciones", "Lines · 0º": "Líneas · 0º", "The hair is held down from where it lives 0º. This technique creates the maximum amount of weight and bulk. It has NO interior movement.": "El cabello se sostiene hacia abajo desde donde nace a 0º. Esta técnica crea la máxima cantidad de peso y volumen. NO tiene movimiento interior.", "Graduation": "Graduación", "Less than 90º": "Menos de 90º", "Graduation · Less than 90º": "Graduación · Menos de 90º", "The hair is held out from where it lives, less than 90º. This technique creates weight and bulk. It also discourages the interior hair to move.": "El cabello se sostiene hacia fuera desde donde nace, a menos de 90º. Esta técnica crea peso y volumen. También frena el movimiento del cabello interior.", "Layers": "Capas", "90º or greater": "90º o más", "Layers · 90º or Greater": "Capas · 90º o más", "The hair is held out from where it lives 90º or Greater. This technique encourages the interior hair to move. It also removes weight and bulk.": "El cabello se sostiene hacia fuera desde donde nace a 90º o más. Esta técnica favorece el movimiento del cabello interior. También quita peso y volumen.", "Understand · 4.3": "Comprende · 4.3", "3 Basic Sectioning Concepts": "3 conceptos básicos de seccionado", "Vertical": "Vertical", "Horizontal": "Horizontal", "Diagonal": "Diagonal", "Understand · 4.4": "Comprende · 4.4", "3 Ways to Visualize Direction": "3 formas de visualizar la dirección", "Out from the Head": "Hacia fuera de la cabeza", "90º Out from the Head": "90º hacia fuera de la cabeza", "Out from the Plane": "Hacia fuera del plano", "90º Out from the Horizontal Plane · 90º Out from the Vertical Plane": "90º hacia fuera del plano horizontal · 90º hacia fuera del plano vertical", "90º Out from the Horizontal Plane": "90º hacia fuera del plano horizontal", "90º Out from the Vertical Plane": "90º hacia fuera del plano vertical", "Out from the Pole": "Hacia fuera del poste", "90º Out from a Vertical Pole": "90º hacia fuera de un poste vertical", "Understand · 4.6": "Comprende · 4.6", "3 Basic Cutting Techniques": "3 técnicas de corte básicas", "Blunt Cut": "Corte recto", "Chipping": "Chipping", "Point Cutting": "Punteado", "The hair is over-directed forward to be cut. Where will the Flow be?": "El cabello se sobredirecciona hacia delante para cortarlo. ¿Hacia dónde irá el Flujo?", "Forward": "Hacia delante", "Back (the opposite direction)": "Hacia atrás (la dirección opuesta)", "Straight down": "Recto hacia abajo", "When the Hair is Over-Directed in one direction to be cut, the “Flow” will be in the opposite direction. The reason why this happens is because shorter hair pushes longer hair.": "Cuando el cabello se sobredirecciona en una dirección para cortarlo, el “Flujo” irá en la dirección opuesta. Esto sucede porque el cabello más corto empuja al más largo.", "Step 1 · Silhouette · Shape": "Paso 1 · Silueta · Forma", "Round": "Redondo", "Square": "Cuadrado", "Triangle": "Triángulo", "Step 1 · Silhouette · Elevation": "Paso 1 · Silueta · Elevación", "Line": "Línea", "Step 2 · Section": "Paso 2 · Sección", "Step 3 · Direction": "Paso 3 · Dirección", "On Base": "En base", "Over-directed Forward": "Sobredireccionado hacia delante", "Over-directed Backward": "Sobredireccionado hacia atrás", "Step 4 · Cutting Technique": "Paso 4 · Técnica de corte", "Blunt": "Corte recto", "Chip": "Chip", "Point": "Punteado", "Flow": "Flujo", "The hair is over-directed back to be cut. Where will the Flow be?": "El cabello se sobredirecciona hacia atrás para cortarlo. ¿Hacia dónde irá el Flujo?", "Back": "Atrás", "Forward (the opposite direction)": "Hacia delante (la dirección opuesta)", "Silhouette": "Silueta", "Which three areas make up the Exterior Silhouette?": "¿Qué tres áreas forman la silueta exterior?", "Fringe, Face Frame, Length": "Flequillo, Marco facial, Largo", "Crown, Nape, Occipital": "Coronilla, Nuca, Occipital", "Square, Round, Triangle": "Cuadrado, Redondo, Triángulo", "Exterior Silhouette: Fringe, Face Frame, Length.": "Silueta exterior: Flequillo, Marco facial, Largo.", "The Interior Silhouette is made up of…": "La silueta interior se compone de…", "Fringe + Length": "Flequillo + Largo", "Shapes + Elevations": "Formas + Elevaciones", "Sections + Direction": "Secciones + Dirección", "Interior Silhouette: Shapes + Elevations. 3 Basic Shapes (Square, Round, Triangle) and 3 Basic Elevations (Lines, Graduation, Layers).": "Silueta interior: Formas + Elevaciones. 3 formas básicas (Cuadrado, Redondo, Triángulo) y 3 elevaciones básicas (Líneas, Graduación, Capas).", "Direction": "Dirección", "Which is NOT one of the 3 Ways to Visualize Direction?": "¿Cuál NO es una de las 3 formas de visualizar la dirección?", "Out from the Fringe": "Hacia fuera del flequillo", "3 Ways to Visualize Direction: Out from the Head, Out from the Plane, Out from the Pole.": "3 formas de visualizar la dirección: Hacia fuera de la cabeza, del plano, del poste.", "The Design Process": "El proceso de diseño", "In the Design Process, what is Step 1?": "En el proceso de diseño, ¿cuál es el Paso 1?", "Section": "Sección", "Cutting Technique": "Técnica de corte", "Step 1 Silhouette (Shape + Elevation), Step 2 Section, Step 3 Direction, Step 4 Cutting Technique.": "Paso 1 Silueta (Forma + Elevación), Paso 2 Sección, Paso 3 Dirección, Paso 4 Técnica de corte.", "STEP 1": "PASO 1", "Shape + Elevation. Exterior: Fringe, Face Frame, Length. Interior: Shapes + Elevations.": "Forma + Elevación. Exterior: Flequillo, Marco facial, Largo. Interior: Formas + Elevaciones.", "STEP 2": "PASO 2", "Vertical · Horizontal · Diagonal": "Vertical · Horizontal · Diagonal", "STEP 3": "PASO 3", "On Base · Over-directed Forward · Over-directed Backward": "En base · Sobredireccionado hacia delante · Sobredireccionado hacia atrás", "STEP 4": "PASO 4", "Blunt · Chip · Point": "Corte recto · Chip · Punteado", "Up next · Understand": "Siguiente · Comprende", "The word, first.": "Primero, la palabra.", "Where the weight lives": "Dónde vive el peso", "Interior or exterior?": "¿Interior o exterior?", "Up next · Observe": "Siguiente · Observa", "Interior & Exterior Silhouettes": "Siluetas interior y exterior", "Find all four areas.": "Encuentra las cuatro áreas.", "Flip both cards to unlock": "Voltea ambas tarjetas para desbloquear", "Lines. Graduation. Layers.": "Líneas. Graduación. Capas.", "Find all four areas to unlock": "Encuentra las cuatro áreas para desbloquear", "Sectioning": "Seccionado", "Vertical. Horizontal. Diagonal.": "Vertical. Horizontal. Diagonal.", "Look at all three elevations to unlock": "Mira las tres elevaciones para desbloquear", "Head. Plane. Pole.": "Cabeza. Plano. Poste.", "Look at all three sections to unlock": "Mira las tres secciones para desbloquear", "Predict it first.": "Predícelo primero.", "Look at all three ways to unlock": "Mira las tres formas para desbloquear", "Blunt. Chip. Point.": "Recto. Chip. Punteado.", "Answer the Flow question to unlock": "Responde la pregunta del Flujo para desbloquear", "Up next · Decide": "Siguiente · Decide", "Build a design": "Construye un diseño", "One choice for every step.": "Una elección en cada paso.", "Look at all three techniques to unlock": "Mira las tres técnicas para desbloquear", "Up next · Review": "Siguiente · Repaso", "Knowledge check": "Comprobación", "5 questions. Watch, then answer.": "5 preguntas. Mira y luego responde.", "Save a design to unlock": "Guarda un diseño para desbloquear", "Recap": "Resumen", "Say every step out loud.": "Di cada paso en voz alta.", "Finish the knowledge check to unlock": "Termina la comprobación para desbloquear", "Finish line": "Meta", "Close the chapter": "Cierra el capítulo", "Put this card back in your wallet.": "Guarda esta tarjeta en tu cartera.", "Recall all four steps to unlock": "Recuerda los cuatro pasos para desbloquear", "The development of haircut involves a series of decisions that influence other elements of the haircut down the line.": "El desarrollo de un corte implica una serie de decisiones que influyen en los demás elementos del corte más adelante.", "Designing a Haircut.": "Diseñar un corte.", "Silhouette.": "Silueta.", "Where the": "Dónde vive", "weight lives": "el peso", "When designing a haircut, we must consider the interior and the exterior silhouettes.": "Al diseñar un corte, debemos considerar la silueta interior y la exterior.", "Tap each card.": "Toca cada tarjeta.", "Interior & Exterior": "Interior y exterior", "Silhouettes ": "Siluetas", "Flow.": "Flujo.", "Hair is directed out from where it naturally grows.": "El cabello se dirige hacia fuera desde donde crece de forma natural.", "Build a design.": "Construye un diseño.", "The Design Process.": "El proceso de diseño.", "Say each step out loud before you read it.": "Di cada paso en voz alta antes de leerlo.", "Chapter complete.": "Capítulo completado.", "Eventually, with practice, it will become natural and you will do most of this processing subconsciously.": "Con la práctica se volverá natural y harás la mayor parte de este proceso de forma inconsciente.", "Close lesson, back to contents": "Cerrar la lección, volver al índice", "Back to the previous card": "Volver a la tarjeta anterior", "Next card": "Siguiente tarjeta", "Chapter 5 · Designing a Haircut": "Capítulo 5 · Diseñar un corte", "Listen": "Escuchar", "Design Mindset points": "Puntos de mentalidad de diseño", "Observe": "Observa", "Chapter": "Capítulo", "Understand": "Comprende", "Tap to reveal": "Toca para revelar", "Observe · Tap to find": "Observa · Toca para encontrar", "found": "encontradas", "Designing": "Diseñar", "a Haircut": "un corte", "What": "Qué", "…Why?": "…¿Por qué?", "Placeholder · one line from Michael to come": "Provisional · falta una línea de Michael", "Understand · 4.5": "Comprende · 4.5", "Try again": "Inténtalo de nuevo", "Decide · The Design Process": "Decide · El proceso de diseño", "My design": "Mi diseño", "DESIGN SAVED ✓": "DISEÑO GUARDADO ✓", "Build another design": "Construye otro diseño", "Correct on the first try": "Correctas al primer intento", "Retake the check": "Repetir la comprobación", "Review · Recap": "Repaso · Resumen", "The Design": "El proceso", "Process.": "de diseño.", "Chapter 5": "Capítulo 5", "Designing a Haircut": "Diseñar un corte", "Choose your": "Elige tu", "next chapter": "siguiente capítulo", "Back to the wallet.": "Vuelve a la cartera.", "Replay": "Repetir", "Back to Contents": "Volver al índice", "Why?": "¿Por qué?", "Tap each one.": "Toca cada una.", "Correct.": "¡Correcto!", "Not quite — here is the principle.": "Casi — este es el principio.", "Save my design": "Guardar mi diseño", "Pick one in every step": "Elige uno en cada paso", "Review · Knowledge check": "Repaso · Comprobación", "Done": "Listo", "See results": "Ver resultados", "Next question": "Siguiente pregunta", "Reviewed": "Repasada", "Needed a retry": "Necesitó otro intento", "First try": "Al primer intento", "Locked": "Bloqueado", "Next:": "Siguiente:", "Chapter complete": "Capítulo completado", "Finish the knowledge check": "Termina la comprobación"}};
+var LANG_NAMES = [['en', 'English', 'EN'], ['vi', 'Tiếng Việt', 'VI'], ['it', 'Italiano', 'IT'], ['es', 'Español', 'ES'], ['ja', '日本語', '日本語']];
+var LANG_NOTE = { ja: 'この端末には日本語の音声が入っていません。設定 › アクセシビリティ › 読み上げコンテンツ › 声 › 日本語 で「Kyoko」を追加してください。', vi: 'Thiết bị này chưa có giọng đọc tiếng Việt. Vào Cài đặt › Trợ năng › Nội dung được đọc › Giọng nói › Tiếng Việt và thêm giọng “Linh”.', it: 'Questo dispositivo non ha una voce italiana. Vai in Impostazioni › Accessibilità › Contenuto letto › Voci › Italiano e aggiungi “Alice”.', es: 'Este dispositivo no tiene una voz en español. Ve a Ajustes › Accesibilidad › Contenido leído › Voces › Español y añade “Mónica”.' };
+var LANG_VOICES = { vi: ['Linh', 'Google Tiếng Việt', 'Hoai', 'An'], it: ['Alice', 'Federica', 'Emma', 'Paola', 'Elsa', 'Google italiano'], es: ['Mónica', 'Monica', 'Paulina', 'Marisol', 'Elvira', 'Helena', 'Google español'] };
+function langMenuVals(self, cur, extra) {
+  return { langBtn: (LANG_NAMES.filter(function (x) { return x[0] === cur; })[0] || LANG_NAMES[0])[2], langAria: 'Language · Ngôn ngữ · Lingua · Idioma · 言語', langMenuOn: !!(self.state && self.state.langMenu),
+    langs: LANG_NAMES.map(function (x) { var on = x[0] === cur; return { name: x[1], on: on ? 'true' : 'false', tick: on ? 1 : 0, bg: on ? '#F4F4F5' : 'transparent', pick: function () { if (extra) extra(); try { localStorage.setItem('mahd.lang', x[0]); } catch (e) {} self.setState({ lang: x[0], langMenu: false }); } }; }) };
+}
+var PROG_KEY = 'mahd.progress';
+function progLoad() { try { return JSON.parse(localStorage.getItem(PROG_KEY) || '{}') || {}; } catch (e) { return {}; } }
+function progSave(p) { try { localStorage.setItem(PROG_KEY, JSON.stringify(p)); } catch (e) {} }
+function dayStr(d) { d = d || new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+function progMarkDay() { var p = progLoad(), t = dayStr(), y = dayStr(new Date(Date.now() - 864e5)), s = p.streak || {}; if (s.last === t) return; s.n = s.last === y ? (s.n || 0) + 1 : 1; s.last = t; p.streak = s; progSave(p); }
+function progLesson(id, rec) {
+  var p = progLoad(); p.lessons = p.lessons || {}; var o = p.lessons[id] || {};
+  p.lessons[id] = { best: Math.max(o.best || 0, rec.pts || 0), max: rec.max, first: Math.max(o.first || 0, rec.first || 0), qs: rec.qs, complete: !!(o.complete || rec.complete) };
+  if (rec.card != null) p.last = { id: id, card: rec.card, cards: rec.cards, href: rec.href, sub: rec.sub };
+  else if (p.last && p.last.id === id) delete p.last;
+  progSave(p);
+}
+function progResume(id) { try { var r = JSON.parse(localStorage.getItem('mahd.resume') || 'null'); if (r && r.id === id) { localStorage.removeItem('mahd.resume'); return r.card; } } catch (e) {} return null; }
+var GMT = {"ja": {"Almost there.": "あと少し。", "first try": "初回正解", "Not complete yet": "まだ完了していません", "to review": "問を復習", "Review what you missed": "間違えた問題を復習", "Next missed question": "次の復習問題", "Close the lesson": "レッスンを閉じる", "Card": "カード", "No stars on review — but it now counts toward Complete.": "復習ではスターは付きませんが、完了にカウントされます。", "Recommended next": "おすすめの次", "COMPLETE": "完了", "Continue where you left off": "前回の続きから", "Complete": "完了", "Coming soon": "近日公開", "Reset my progress": "進捗をリセット", "Are you sure? This clears your stars, badges and streak on this phone.": "本当にリセットしますか？ この端末のスター、バッジ、連続日数が消去されます。", "Reset": "リセット", "Cancel": "キャンセル", "days": "日連続", "chapters": "章", "Chapter": "第"}, "vi": {"Almost there.": "Sắp xong rồi.", "first try": "đúng lần đầu", "Not complete yet": "Chưa hoàn thành", "to review": "câu cần ôn", "Review what you missed": "Ôn lại câu đã sai", "Next missed question": "Câu sai tiếp theo", "Close the lesson": "Kết thúc bài học", "Card": "Thẻ", "No stars on review — but it now counts toward Complete.": "Ôn lại không được sao — nhưng được tính để hoàn thành.", "Recommended next": "Gợi ý tiếp theo", "COMPLETE": "HOÀN THÀNH", "Continue where you left off": "Tiếp tục từ chỗ bạn dừng", "Complete": "Hoàn thành", "Coming soon": "Sắp ra mắt", "Reset my progress": "Đặt lại tiến độ", "Are you sure? This clears your stars, badges and streak on this phone.": "Bạn chắc chứ? Thao tác này xóa sao, huy hiệu và chuỗi ngày trên điện thoại này.", "Reset": "Đặt lại", "Cancel": "Hủy", "days": "ngày liên tiếp", "chapters": "chương", "Chapter": "Chương"}, "it": {"Almost there.": "Ci sei quasi.", "first try": "al primo tentativo", "Not complete yet": "Non ancora completata", "to review": "da ripassare", "Review what you missed": "Ripassa ciò che hai sbagliato", "Next missed question": "Prossima domanda sbagliata", "Close the lesson": "Chiudi la lezione", "Card": "Carta", "No stars on review — but it now counts toward Complete.": "Nessuna stella nel ripasso — ma ora conta per il completamento.", "Recommended next": "Consigliato dopo", "COMPLETE": "COMPLETATA", "Continue where you left off": "Riprendi da dove eri rimasto", "Complete": "Completata", "Coming soon": "In arrivo", "Reset my progress": "Azzera i miei progressi", "Are you sure? This clears your stars, badges and streak on this phone.": "Sei sicuro? Verranno cancellati stelle, badge e serie di giorni su questo telefono.", "Reset": "Azzera", "Cancel": "Annulla", "days": "giorni di fila", "chapters": "capitoli", "Chapter": "Capitolo"}, "es": {"Almost there.": "Ya casi.", "first try": "al primer intento", "Not complete yet": "Aún no completada", "to review": "por repasar", "Review what you missed": "Repasa lo que fallaste", "Next missed question": "Siguiente pregunta fallada", "Close the lesson": "Cierra la lección", "Card": "Tarjeta", "No stars on review — but it now counts toward Complete.": "El repaso no da estrellas, pero ahora cuenta para completar.", "Recommended next": "Recomendado a continuación", "COMPLETE": "COMPLETADA", "Continue where you left off": "Continúa donde lo dejaste", "Complete": "Completada", "Coming soon": "Próximamente", "Reset my progress": "Restablecer mi progreso", "Are you sure? This clears your stars, badges and streak on this phone.": "¿Seguro? Se borrarán tus estrellas, insignias y racha en este teléfono.", "Reset": "Restablecer", "Cancel": "Cancelar", "days": "días seguidos", "chapters": "capítulos", "Chapter": "Capítulo"}};
+function gmt(k, lg) { return (GMT[lg] && GMT[lg][k]) || k; }
+var IMGL = {"3e750a90fcdfb2987671330e5f0a9f09": {"es": "d8f49c70ae6aa73fa4acb5fc0db70174", "it": "a568a9749eed680cf7cd6f8eff18361a", "ja": "0e50080e175183efef86e38dfa13ce70", "vi": "870a804b04cdcffb8f55b9347c4b5091"}, "8be667bc94de67c99fbfe6b880329e2d": {"es": "d1b7c1c9dab86cb65f983b367592ece1", "it": "2639ee10c3f8f9087ba3c4aa4d0dc9e1", "ja": "a7f290db412c1e43fa7a0cb3c7b23c60", "vi": "402a639429b9b5d7d6be31495d41196e"}, "2759a105cf98927dbf583b7d787084e5": {"es": "f6b5ec84b20761a3d8ea9b66fe781063", "it": "d8e136f04756dad62e7dc3604cf4988a", "ja": "f89128b3ac80749a5baa24a5a49aa785", "vi": "b629fdc60ec5ac24257ec29afa642849"}, "cdaa5963a90f5c1572fe189105f40f0a": {"es": "991cf704cc81fd7c8b31857e0146851a", "it": "55cf81b537cec4a540c1962f4ef09a53", "ja": "f56eb1dd6a8749a804a1f94c469a50d6", "vi": "87892093d9e381a59c9936177b54a809"}, "d50400f2bf2a4f3b796db1eb17147456": {"es": "12492e9bcd59c37b5f6afb26149a964a", "it": "9e618d6c065c99116d9af9303fad5eec", "ja": "014343b642205604a77e0c7828097771", "vi": "e5855c2ec2c519dcd5b6b77120893486"}, "c2e80d1cc1321047a9229cf2fd51fe8f": {"es": "4df3e275fdb2f0f596ffeb1336007a11", "it": "d26cf9c4aaf48520ce720685ec0c1c95", "ja": "7baa79750e6372363673ada67bbf79cb", "vi": "6e6a94f6cf4b02ec43977e103e28ca3a"}};
+function LI(id, lg) { return (IMGL[id] && IMGL[id][lg]) || id; }
+/* ===== Card 6 · 3D sectioning head ===== */
+var SEC3D_LIB = 'vendor/mahd3d.js?v=p2-12131925', SEC3D_MODEL = 'img/head-coming-soon.svg?v=p2-12131925';
+var SEC3D_HAIRLINE = [[2.828,11.358,2.063],[2.956,11.126,1.708],[3.058,10.925,1.351],[2.99,10.455,1.46],[2.984,9.945,1.273],[2.983,9.665,1.328],[3.012,9.699,1.095],[3.043,9.73,0.855],[3.098,10.001,0.595],[3.182,10.125,0.333],[3.19,10.12,0.036],[3.203,10.079,-0.3],[3.162,9.844,-0.595],[3.127,9.698,-0.721],[3.081,9.539,-0.82],[3.033,9.278,-0.917],[3.005,9.073,-0.923],[2.987,8.877,-0.903],[2.934,8.692,-0.866],[2.873,8.51,-0.825],[2.808,8.325,-0.775],[2.741,8.132,-0.712],[2.672,7.909,-0.635],[2.597,7.635,-0.546],[2.526,7.335,-0.452],[2.451,7.281,-0.688],[2.354,7.225,-0.922],[2.225,7.168,-1.168],[2.066,7.11,-1.412],[1.875,7.051,-1.643],[1.647,6.993,-1.85],[1.379,6.942,-2.019],[1.087,6.9,-2.145],[0.788,6.871,-2.218],[0.498,6.849,-2.253],[0.229,6.829,-2.261],[-0.028,6.82,-2.258],[-0.286,6.828,-2.258],[-0.554,6.846,-2.248],[-0.845,6.866,-2.21],[-1.143,6.894,-2.134],[-1.434,6.934,-2.005],[-1.702,6.984,-1.833],[-1.928,7.04,-1.624],[-2.118,7.099,-1.39],[-2.276,7.156,-1.143],[-2.402,7.212,-0.895],[-2.498,7.267,-0.659],[-2.571,7.32,-0.421],[-2.646,7.62,-0.512],[-2.725,7.894,-0.599],[-2.797,8.116,-0.673],[-2.866,8.308,-0.733],[-2.934,8.493,-0.781],[-2.964,8.667,-0.826],[-3.008,8.847,-0.89],[-3.055,9.051,-0.929],[-3.107,9.254,-0.938],[-3.146,9.498,-0.892],[-3.186,9.825,-0.713],[-3.254,10.017,-0.446],[-3.273,10.095,-0.051],[-3.252,10.099,0.257],[-3.208,10.045,0.566],[-3.133,9.895,0.805],[-3.078,9.678,1.019],[-3.052,9.644,1.221],[-3.017,9.647,1.38],[-3.034,9.989,1.308],[-3.026,10.437,1.512],[-3.099,10.907,1.404],[-2.992,11.108,1.76],[-2.859,11.341,2.113],[-2.699,11.558,2.453],[-2.507,11.756,2.777],[-2.279,11.932,3.078],[-2.015,12.081,3.346],[-1.711,12.199,3.57],[-1.382,12.286,3.75],[-1.042,12.343,3.888],[-0.696,12.38,3.982],[-0.349,12.402,4.033],[-0.002,12.41,4.046],[0.345,12.404,4.027],[0.691,12.384,3.97],[1.036,12.35,3.87],[1.373,12.294,3.726],[1.7,12.209,3.54],[2.0,12.093,3.311],[2.261,11.946,3.039],[2.484,11.771,2.734],[2.672,11.574,2.407]];
+var SEC3D_VIEWS = { side: [90, 4], back: [180, 4], top: [180, 88] };
+var sec3dLibP = null, sec3dModelP = null;
+function sec3dLib() {
+  if (window.MAHD3D) return Promise.resolve(window.MAHD3D);
+  if (!sec3dLibP) sec3dLibP = new Promise(function (res, rej) {
+    var t0 = Date.now();
+    if (!document.querySelector('script[data-mahd-lib]')) { var sc = document.createElement('script'); sc.src = SEC3D_LIB; sc.setAttribute('data-mahd-lib', '1'); sc.onerror = function () { rej(new Error('3D library did not load')); }; (document.head || document.body).appendChild(sc); }
+    (function wait() { if (window.MAHD3D) return res(window.MAHD3D); if (Date.now() - t0 > 20000) return rej(new Error('3D library timed out')); setTimeout(wait, 100); })();
+  });
+  return sec3dLibP;
+}
+function sec3dGlb(txt) {
+  var j = JSON.parse(txt), uri = j.buffers[0].uri, bin = atob(uri.slice(uri.indexOf(',') + 1)), n = bin.length;
+  delete j.buffers[0].uri; j.buffers[0].byteLength = n;
+  var js = new TextEncoder().encode(JSON.stringify(j)), jl = Math.ceil(js.length / 4) * 4, bl = Math.ceil(n / 4) * 4;
+  var out = new Uint8Array(28 + jl + bl), dv = new DataView(out.buffer);
+  dv.setUint32(0, 0x46546C67, true); dv.setUint32(4, 2, true); dv.setUint32(8, out.length, true);
+  dv.setUint32(12, jl, true); dv.setUint32(16, 0x4E4F534A, true); out.set(js, 20); for (var i = 20 + js.length; i < 20 + jl; i++) out[i] = 0x20;
+  var o = 20 + jl; dv.setUint32(o, bl, true); dv.setUint32(o + 4, 0x004E4942, true); o += 8;
+  for (var k = 0; k < n; k++) out[o + k] = bin.charCodeAt(k);
+  return out.buffer;
+}
+var SEC3D_VS = 'varying vec3 vP; varying vec3 vN; varying vec3 vV; void main(){ vP = position; vN = normal; vV = normalMatrix * normal; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }';
+var SEC3D_FS = [
+  'uniform int mode; uniform vec3 base; uniform vec3 blue; varying vec3 vP; varying vec3 vN; varying vec3 vV;',
+  'void main(){',
+  ' vec3 p = vP - vec3(0.0, 10.6, 0.0); vec3 n = abs(normalize(vN)); float s;',
+  ' int face = (n.x >= n.y && n.x >= n.z) ? 0 : ((n.y >= n.z) ? 1 : 2);',
+  ' if (mode == 0) { s = face == 0 ? p.z : p.x; }',
+  ' else if (mode == 1) { s = face == 1 ? p.z : p.y; }',
+  ' else { float k = mode == 2 ? 1.0 : -1.0; s = face == 0 ? (p.y - p.z) * 0.7071 : (face == 1 ? (p.x + p.z) * 0.7071 : (p.y + k * abs(p.x)) * 0.7071); }',
+  ' float f = fract(s / 0.78); float w = fwidth(s / 0.78) * 0.8;',
+  ' float on = smoothstep(0.0, w, f) * (1.0 - smoothstep(0.62 - w, 0.62, f));',
+  ' vec3 c = mix(base, blue, on);',
+  ' vec3 N = normalize(vV); float l = 0.5 + 0.38 * max(dot(N, normalize(vec3(0.4, 0.6, 0.7))), 0.0) + 0.18 * max(dot(N, normalize(vec3(-0.6, 0.2, 0.5))), 0.0);',
+  ' gl_FragColor = vec4(c * l, 1.0);',
+  '}'].join('\n');
+function sec3dBuild(el, onReady, onFail) {
+  var M = window.MAHD3D, T = M.THREE, w = el.width, h = el.height;
+  var r = new T.WebGLRenderer({ canvas: el, antialias: true, alpha: true, preserveDrawingBuffer: true });
+  r.setPixelRatio(Math.min(2, window.devicePixelRatio || 1)); r.setSize(w, h, false); r.setClearColor(0x000000, 0);
+  var sc = new T.Scene(); sc.add(new T.HemisphereLight(0xffffff, 0x8a8a8a, 1.6)); var dl = new T.DirectionalLight(0xffffff, 1.6); dl.position.set(4, 8, 10); sc.add(dl);
+  var cam = new T.PerspectiveCamera(24, w / h, 1, 200);
+  var S = { el: el, r: r, sc: sc, cam: cam, T: T, yaw: 90, pitch: 4, ty: 90, tp: 4, mode: 0, raf: 0, dead: false };
+  S.mat = new T.ShaderMaterial({ vertexShader: SEC3D_VS, fragmentShader: SEC3D_FS, uniforms: { mode: { value: 0 }, base: { value: new T.Color(0xBDEBD8) }, blue: { value: new T.Color(0x2A3CF0) } }, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -4 });
+  S.render = function () { if (S.dead) return; var y = S.yaw * Math.PI / 180, p = S.pitch * Math.PI / 180, R = 27, c = new T.Vector3(0, 10.4, 0); cam.position.set(c.x + R * Math.cos(p) * Math.sin(y), c.y + R * Math.sin(p), c.z + R * Math.cos(p) * Math.cos(y)); cam.up.set(0, 1, 0); cam.lookAt(c); r.render(sc, cam); };
+  S.tick = function () { S.raf = 0; var dy = ((S.ty - S.yaw + 540) % 360) - 180, dp = S.tp - S.pitch; if (Math.abs(dy) < 0.3 && Math.abs(dp) < 0.3) { S.yaw = S.ty; S.pitch = S.tp; S.render(); return; } S.yaw += dy * 0.18; S.pitch += dp * 0.18; S.render(); S.raf = requestAnimationFrame(S.tick); };
+  S.go = function (yaw, pitch, now) { S.hold = Date.now() + 7000; S.ty = yaw; S.tp = pitch; if (now) { S.yaw = yaw; S.pitch = pitch; S.render(); } else if (!S.raf) S.raf = requestAnimationFrame(S.tick); };
+  S.setMode = function (m) { S.mode = m; S.mat.uniforms.mode.value = m; S.render(); };
+  S.hold = 0; S.sraf = 0; S.slast = 0;
+  S.spin = function (now) { if (S.dead) return; var dt = S.slast ? Math.min(50, now - S.slast) : 0; S.slast = now; if (!drag && Date.now() > S.hold && !S.raf && S.ready) { S.yaw += dt * 0.02; S.ty = S.yaw; S.render(); } S.sraf = requestAnimationFrame(S.spin); };
+  var drag = null;
+  S.down = function (e) { S.hold = Infinity; drag = { x: e.clientX, y: e.clientY, yaw: S.ty, pitch: S.tp }; try { el.setPointerCapture(e.pointerId); } catch (x) {} e.preventDefault(); };
+  S.move = function (e) { if (!drag) return; S.go(drag.yaw - (e.clientX - drag.x) * 0.6, Math.max(-25, Math.min(88, drag.pitch + (e.clientY - drag.y) * 0.5)), true); S.ty = S.yaw; S.tp = S.pitch; };
+  S.up = function () { drag = null; S.hold = Date.now() + 7000; };
+  el.addEventListener('pointerdown', S.down); el.addEventListener('pointermove', S.move); el.addEventListener('pointerup', S.up); el.addEventListener('pointercancel', S.up);
+  S.sraf = requestAnimationFrame(S.spin);
+  S.dispose = function () { S.dead = true; cancelAnimationFrame(S.raf); cancelAnimationFrame(S.sraf); el.removeEventListener('pointerdown', S.down); el.removeEventListener('pointermove', S.move); el.removeEventListener('pointerup', S.up); el.removeEventListener('pointercancel', S.up); r.dispose(); if (r.forceContextLoss) r.forceContextLoss(); };
+  if (!sec3dModelP) sec3dModelP = fetch(SEC3D_MODEL).then(function (x) { if (!x.ok) throw new Error('model ' + x.status); return x.text(); }).then(sec3dGlb);
+  sec3dModelP.then(function (buf) {
+    new M.GLTFLoader().parse(buf.slice(0), '', function (g) {
+      if (S.dead) return;
+      var skin = new T.MeshStandardMaterial({ color: 0xBDEBD8, roughness: 0.7, metalness: 0 }), eye = new T.MeshStandardMaterial({ color: 0x3A3944, roughness: 0.5 });
+      g.scene.traverse(function (o) { if (!o.isMesh) return; var nm = (o.name || '') + ' ' + ((o.parent && o.parent.name) || ''); o.geometry.computeVertexNormals(); o.material = /scalp/.test(nm) ? S.mat : (/eyes/.test(nm) ? eye : skin); });
+      sc.add(g.scene);
+      var pts = SEC3D_HAIRLINE.map(function (q) { return new T.Vector3(q[0], q[1], q[2]); });
+      var curve = new T.CatmullRomCurve3(pts, true);
+      sc.add(new T.Mesh(new T.TubeGeometry(curve, 360, 0.07, 6, true), new T.MeshBasicMaterial({ color: 0xFFFFFF })));
+      S.ready = true; S.render(); if (onReady) onReady(S);
+    }, function (e) { if (onFail) onFail(e); });
+  }, function (e) { if (onFail) onFail(e); });
+  S.render();
+  return S;
+}
+
+var D3_LIB='vendor/mahd3d.js?v=p2-12131925';
+var d3LibP=null, d3Tpl={}, D3={r:null,views:[],raf:0};
+function d3Lib(){ if(window.MAHD3D) return Promise.resolve(window.MAHD3D); if(!d3LibP) d3LibP=new Promise(function(res,rej){ var t0=Date.now(); if(!document.querySelector('script[data-mahd-lib]')){ var sc=document.createElement('script'); sc.src=D3_LIB; sc.setAttribute('data-mahd-lib','1'); sc.onerror=function(){rej(new Error('3D library did not load'));}; (document.head||document.body).appendChild(sc);} (function w(){ if(window.MAHD3D) return res(window.MAHD3D); if(Date.now()-t0>20000) return rej(new Error('timeout')); setTimeout(w,100);})(); }); return d3LibP; }
+function d3Glb(txt){ var j=JSON.parse(txt), uri=j.buffers[0].uri, bin=atob(uri.slice(uri.indexOf(',')+1)), n=bin.length; delete j.buffers[0].uri; j.buffers[0].byteLength=n;
+  var js=new TextEncoder().encode(JSON.stringify(j)), jl=Math.ceil(js.length/4)*4, bl=Math.ceil(n/4)*4, out=new Uint8Array(28+jl+bl), dv=new DataView(out.buffer);
+  dv.setUint32(0,0x46546C67,true); dv.setUint32(4,2,true); dv.setUint32(8,out.length,true); dv.setUint32(12,jl,true); dv.setUint32(16,0x4E4F534A,true); out.set(js,20); for(var i=20+js.length;i<20+jl;i++) out[i]=0x20;
+  var o=20+jl; dv.setUint32(o,bl,true); dv.setUint32(o+4,0x004E4942,true); o+=8; for(var k=0;k<n;k++) out[o+k]=bin.charCodeAt(k); return out.buffer; }
+function d3Template(url){
+  if(d3Tpl[url]) return d3Tpl[url];
+  var M=window.MAHD3D, T=M.THREE;
+  d3Tpl[url]=fetch(url).then(function(x){ if(!x.ok) throw new Error('model '+x.status); return x.text(); }).then(d3Glb).then(function(buf){ return new Promise(function(res,rej){ new M.GLTFLoader().parse(buf,'',function(g){
+    var s=g.scene; s.updateMatrixWorld(true); var head=null;
+    s.traverse(function(o){ if(/Head$/.test(o.name||'')) head=o; if(o.isMesh&&o.material){ [].concat(o.material).forEach(function(m){ m.side=T.DoubleSide; if(/Plane_Yellow/.test(m.name||'')){ m.transparent=true; m.opacity=0.5; } if(/blinn1|Panel/.test(m.name||'')){ m.transparent=true; m.opacity=Math.min(m.opacity,0.5); } if(m.transparent) m.depthWrite=false; }); } });
+    var b=new T.Box3().setFromObject(head||s), c=b.getCenter(new T.Vector3()), sz=b.getSize(new T.Vector3());
+    res({scene:s,c:c,h:sz.y});
+  },rej); }); });
+  return d3Tpl[url];
+}
+function d3Loop(now){
+  D3.raf=requestAnimationFrame(d3Loop);
+  var r=D3.r, dpr=Math.min(2,window.devicePixelRatio||1);
+  D3.views=D3.views.filter(function(v){ if(!document.contains(v.el)){ v.dead=true; return false; } return true; });
+  D3.views.forEach(function(v){
+    var dt=v.last?Math.min(50,now-v.last):0; v.last=now;
+    if(!v.drag){ if(Date.now()>v.hold){ v.yaw+=dt*0.018; v.ty=v.yaw; v.dirty=true; } else { var dy=((v.ty-v.yaw+540)%360)-180, dp=v.tp-v.pitch; if(Math.abs(dy)>0.2||Math.abs(dp)>0.2){ v.yaw+=dy*0.12; v.pitch+=dp*0.12; v.dirty=true; } } }
+    if(v.fade<1){ v.fade=Math.min(1,v.fade+dt/450); v.strands.forEach(function(m){ m.opacity=v.fade; }); v.dirty=true; }
+    if(!v.dirty||!v.frame) return; v.dirty=false;
+    var T=window.MAHD3D.THREE, f=v.frame, y=v.yaw*Math.PI/180, p=v.pitch*Math.PI/180, cam=v.cam;
+    cam.position.set(f.c.x+f.d*Math.cos(p)*Math.sin(y), f.c.y+f.d*Math.sin(p), f.c.z+f.d*Math.cos(p)*Math.cos(y)); cam.near=f.d/50; cam.far=f.d*10; cam.updateProjectionMatrix(); cam.lookAt(f.c);
+    var W=Math.round(v.w*dpr), H=Math.round(v.h*dpr); if(v.el.width!==W){ v.el.width=W; v.el.height=H; }
+    r.setPixelRatio(1); r.setSize(W,H,false); r.render(v.sc,cam); v.ctx.clearRect(0,0,W,H); v.ctx.drawImage(r.domElement,0,0,W,H);
+  });
+}
+function d3View(el){
+  var T=window.MAHD3D.THREE;
+  if(!D3.r){ D3.r=new T.WebGLRenderer({canvas:document.createElement('canvas'),antialias:true,alpha:true,preserveDrawingBuffer:true}); D3.r.setClearColor(0x000000,0); D3.raf=requestAnimationFrame(d3Loop); }
+  var w=+el.getAttribute('data-w'), h=+el.getAttribute('data-h');
+  var v={el:el,ctx:el.getContext('2d'),w:w,h:h,sc:new T.Scene(),cam:new T.PerspectiveCamera(30,w/h,0.01,100),yaw:90,ty:90,pitch:6,tp:6,hold:Date.now()+2500,groups:{},cur:-1,fade:1,strands:[],dirty:true,frame:null,want:-1};
+  v.sc.add(new T.HemisphereLight(0xffffff,0x555555,2.2)); var dl=new T.DirectionalLight(0xffffff,1.8); dl.position.set(3,5,6); v.sc.add(dl);
+  el.addEventListener('pointerdown',function(e){ v.hold=Infinity; v.drag={x:e.clientX,y:e.clientY,yaw:v.yaw,pitch:v.pitch}; try{el.setPointerCapture(e.pointerId);}catch(x){} e.preventDefault(); });
+  el.addEventListener('pointermove',function(e){ if(!v.drag) return; v.yaw=v.ty=v.drag.yaw-(e.clientX-v.drag.x)*0.6; v.pitch=v.tp=Math.max(-40,Math.min(80,v.drag.pitch+(e.clientY-v.drag.y)*0.5)); v.dirty=true; });
+  var up=function(){ v.drag=null; v.hold=Date.now()+7000; }; el.addEventListener('pointerup',up); el.addEventListener('pointercancel',up);
+  v.show=function(url,yaw,pitch,vk){
+    var key=url+'|'+vk; if(v.want===key) return; var first=v.want==null, sameModel=v.url===url; v.want=key; v.url=url;
+    d3Template(url).then(function(t){
+      if(v.dead||v.want!==key) return;
+      if(!v.groups[url]){ var g=t.scene.clone(true), st=[]; g.traverse(function(o){ if(o.isMesh&&o.material&&/Section_Blue/.test(o.material.name||'')){ o.material=o.material.clone(); o.material.transparent=true; st.push(o.material); } }); v.sc.add(g); v.groups[url]={g:g,st:st}; }
+      Object.keys(v.groups).forEach(function(k){ v.groups[k].g.visible=(k===url); });
+      var a=v.w/v.h, tf=Math.tan(15*Math.PI/180), hv=t.h*(v.tall?1.05:0.95), hh=t.h*0.62;
+      v.frame={c:new T.Vector3(t.c.x,t.c.y+t.h*0.18,t.c.z), d:Math.max(hv/tf, hh/(tf*a))};
+      v.strands=v.groups[url].st; if(!first&&!sameModel){ v.fade=0; v.strands.forEach(function(m){ m.opacity=0; }); }
+      v.ty=yaw; v.tp=pitch; if(first){ v.yaw=yaw+40; v.pitch=pitch; } v.hold=Date.now()+(first?2500:6000);
+      v.dirty=true;
+    },function(e){ console.log('[d3] '+(e&&e.message||e)); });
+  };
+  D3.views.push(v); return v;
+}
+function d3Sync(comp){
+  if(!comp._V) comp._V={};
+  var els=document.querySelectorAll('canvas[data-d3]'); if(!els.length) return;
+  d3Lib().then(function(){
+    Array.prototype.forEach.call(document.querySelectorAll('canvas[data-d3]'),function(el){
+      var key=el.getAttribute('data-d3'), v=comp._V[key];
+      if(v&&v.el!==el){ v.dead=true; v=null; }
+      if(!v) v=comp._V[key]=d3View(el);
+      var w=comp.d3Want(key); if(w) v.show(w.url,w.yaw,w.pitch,w.vk);
+    });
+  },function(e){ console.log('[d3] '+(e&&e.message||e)); });
+}
+function d3Stop(comp){ var V=comp._V||{}; Object.keys(V).forEach(function(k){ V[k].dead=true; }); comp._V={}; }
+
+var AR_LIB='vendor/mahd3d.js?v=p2-12131925';
+var AR_M={
+  plane:{url:'img/head-coming-soon.svg?v=p2-12131925',tex:'img/head-coming-soon.svg?v=p2-12131925',freeze:40.5,keep:[0,40.7],mirror:0,H:[0,7.6,0],center:[0,7.6,-0.5],zoom:1.3,pose:'slerp',plane:-0.8},
+  pole:{url:'img/head-coming-soon.svg?v=p2-12131925',tex:'img/head-coming-soon.svg?v=p2-12131925',freeze:33,keep:[33,33],mirror:1,H:[0,7.6,0],center:[0,11,-3.2],zoom:1.3,pose:'yaw'}
+};
+var arLibP=null, arCache={};
+function arLib(){ if(window.MAHD3D) return Promise.resolve(window.MAHD3D); if(!arLibP) arLibP=new Promise(function(res,rej){ var t0=Date.now(); if(!document.querySelector('script[data-mahd-lib]')){ var sc=document.createElement('script'); sc.src=AR_LIB; sc.setAttribute('data-mahd-lib','1'); sc.onerror=function(){rej(new Error('3D library did not load'));}; (document.head||document.body).appendChild(sc);} (function w(){ if(window.MAHD3D) return res(window.MAHD3D); if(Date.now()-t0>20000) return rej(new Error('timeout')); setTimeout(w,100);})(); }); return arLibP; }
+function arGlb(txt){ var j=JSON.parse(txt), uri=j.buffers[0].uri, bin=atob(uri.slice(uri.indexOf(',')+1)), n=bin.length; delete j.buffers[0].uri; j.buffers[0].byteLength=n;
+  var js=new TextEncoder().encode(JSON.stringify(j)), jl=Math.ceil(js.length/4)*4, bl=Math.ceil(n/4)*4, out=new Uint8Array(28+jl+bl), dv=new DataView(out.buffer);
+  dv.setUint32(0,0x46546C67,true); dv.setUint32(4,2,true); dv.setUint32(8,out.length,true); dv.setUint32(12,jl,true); dv.setUint32(16,0x4E4F534A,true); out.set(js,20); for(var i=20+js.length;i<20+jl;i++) out[i]=0x20;
+  var o=20+jl; dv.setUint32(o,bl,true); dv.setUint32(o+4,0x004E4942,true); o+=8; for(var k=0;k<n;k++) out[o+k]=bin.charCodeAt(k); return out.buffer; }
+function arMx(t,tm){ t.acts.forEach(function(a){ a.reset(); a.play(); }); t.mx.setTime(tm); }
+/* strands held by the haircut file at a given moment (same method as the haircut games, copied here) */
+function arCollect(T,t,cfg){
+  var hair=[], poses=[], ws=new T.Vector3(), prev=new Map(), added=new Map(), s0=new Map();
+  t.root.traverse(function(o){ if(o.isMesh&&o.material&&o.material.name==='Hair') hair.push(o); });
+  function dist(a,b){ var d=0; for(var i=0;i<16;i++) d+=Math.abs(a.elements[i]-b.elements[i]); return d; }
+  if(cfg.keep[0]===cfg.keep[1]){ arMx(t,cfg.keep[0]); t.root.updateMatrixWorld(true); hair.forEach(function(o){ o.getWorldScale(ws); if(ws.x>0.05) poses.push({o:o,m:o.matrixWorld.clone()}); }); }
+  else for(var tm=cfg.keep[0]; tm<=cfg.keep[1]+1e-6; tm+=1/30){ t.mx.setTime(tm); t.root.updateMatrixWorld(true); hair.forEach(function(o){ o.getWorldScale(ws); var m=o.matrixWorld.clone(), mx=Math.max(s0.get(o)||0,ws.x); s0.set(o,mx); if(ws.x>0.5*mx){ var p=prev.get(o); if(p&&dist(p,m)<1e-3){ var L=added.get(o)||[]; if(!L.some(function(q){ return dist(q,m)<0.05; })){ L.push(m); added.set(o,L); poses.push({o:o,m:m}); } } } prev.set(o,m); }); }
+  if(cfg.mirror){ var MX=new T.Matrix4().makeScale(-1,1,1), n0=poses.length; for(var pi=0;pi<n0;pi++){ var pm=poses[pi]; if(!pm.o.material.__dbl){ pm.o.material.__dbl=pm.o.material.clone(); pm.o.material.__dbl.side=T.DoubleSide; } poses.push({o:pm.o,m:MX.clone().multiply(pm.m),mat:pm.o.material.__dbl}); } }
+  var grp=new T.Group(), hc=new T.Vector3(cfg.H[0],cfg.H[1],cfg.H[2]), v=new T.Vector3();
+  poses.forEach(function(p){ var c=new T.Mesh(p.o.geometry,p.mat||p.o.material); c.matrixAutoUpdate=false; c.matrix.copy(p.m); c.userData.m0=p.m.clone();
+    var pos=p.o.geometry.attributes.position, best=null, bd=1e9, far=null, fd=-1, st=Math.max(1,Math.floor(pos.count/64));
+    for(var i=0;i<pos.count;i+=st){ v.fromBufferAttribute(pos,i).applyMatrix4(p.m); var d=v.distanceTo(hc); if(d<bd){ bd=d; best=v.clone(); } }
+    for(var k=0;k<pos.count;k+=st){ v.fromBufferAttribute(pos,k).applyMatrix4(p.m); var dd=v.distanceTo(best); if(dd>fd){ fd=dd; far=v.clone(); } }
+    c.userData.root=best; c.userData.tip=far; grp.add(c); });
+  hair.forEach(function(o){ o.visible=false; });
+  return grp;
+}
+function arRadial(T,grp){ /* green 90° guide lines fanning out from the pole (as in the Curly Layers direction stage) */
+  var G=new T.Group(), rts=[], tips=[]; grp.children.forEach(function(c){ if(c.userData.root&&c.userData.tip){ rts.push(c.userData.root); tips.push(c.userData.tip); } });
+  if(!rts.length) return G; var my=-1e9, sz=0; rts.forEach(function(r){ my=Math.max(my,r.y); sz+=r.z; }); var C=new T.Vector3(0,my+0.6,sz/rts.length);
+  var hs=tips.map(function(p){ var h=Math.atan2(p.x-C.x,p.z-C.z); return h<0?h+2*Math.PI:h; }), R=0; tips.forEach(function(p){ R+=Math.hypot(p.x-C.x,p.z-C.z); }); R/=tips.length;
+  var h0=Math.min.apply(null,hs), h1=Math.max.apply(null,hs), gm=new T.MeshBasicMaterial({color:0x4CFF4C,depthTest:false,transparent:true});
+  var hub=new T.Mesh(new T.CircleGeometry(0.9,32),gm); hub.rotation.x=-Math.PI/2; hub.position.copy(C); hub.renderOrder=12; G.add(hub);
+  for(var k=0;k<9;k++){ var h=h0+(h1-h0)*k/8, dx=Math.sin(h), dz=Math.cos(h); for(var u=1.1;u<R-0.5;u+=0.42){ var d=new T.Mesh(new T.SphereGeometry(0.11,8,6),gm); d.position.set(C.x+dx*u,C.y,C.z+dz*u); d.renderOrder=12; G.add(d); } var ring=new T.Mesh(new T.RingGeometry(0.28,0.42,24),gm); ring.rotation.x=-Math.PI/2; ring.position.set(C.x+dx*R,C.y,C.z+dz*R); ring.renderOrder=12; G.add(ring); }
+  return G; }
+function arLoad(key){
+  if(arCache[key]) return arCache[key]; var cfg=AR_M[key], M=window.MAHD3D, T=M.THREE;
+  arCache[key]=fetch(cfg.url).then(function(x){ if(!x.ok) throw new Error('model '+x.status); return x.text(); }).then(arGlb).then(function(buf){ return new Promise(function(res,rej){ new M.GLTFLoader().parse(buf,'',function(g){
+    g.scene.traverse(function(o){ if(/^(Stage|Cube)/.test(o.name)) o.visible=false; });
+    var t={root:g.scene,mx:new T.AnimationMixer(g.scene),acts:[]}; g.animations.forEach(function(a){ var ac=t.mx.clipAction(a); ac.setLoop(T.LoopOnce); ac.clampWhenFinished=true; ac.play(); t.acts.push(ac); });
+    g.scene.traverse(function(o){ if(o.isMesh&&o.material&&o.material.map&&!t.scalp){ t.scalp=o.material; } });
+    var fan=arCollect(T,t,cfg); arMx(t,cfg.freeze); t.root.updateMatrixWorld(true);
+    var grp=new T.Group(); grp.add(g.scene); grp.add(fan); t.fan=fan; t.grp=grp;
+    if(cfg.pose==='yaw') { t.guide=arRadial(T,fan); grp.add(t.guide); }
+    if(cfg.plane!=null){ var pg=new T.PlaneGeometry(16,18), vp=new T.Group(); vp.add(new T.Mesh(pg,new T.MeshBasicMaterial({color:0x22dd22,transparent:true,opacity:0.18,side:T.DoubleSide,depthWrite:false}))); vp.add(new T.LineSegments(new T.EdgesGeometry(pg),new T.LineBasicMaterial({color:0x22dd22}))); vp.position.set(0,8,cfg.plane); grp.add(vp); t.vplane=vp; }
+    if(t.scalp&&cfg.tex){ var old=t.scalp.map; new T.TextureLoader().load(cfg.tex,function(tx){ tx.flipY=old.flipY; tx.colorSpace=old.colorSpace; tx.wrapS=old.wrapS; tx.wrapT=old.wrapT; tx.anisotropy=8; t.scalp.map=tx; t.scalp.needsUpdate=true; t.dirty=true; }); }
+    t.cfg=cfg; res(t);
+  },rej); }); });
+  return arCache[key];
+}
+/* pose every strand from its root: 'yaw' swings it forward/back around the pole; 'slerp' turns it from the held pose toward straight out from where it lives */
+function arPose(T,t,ang){
+  var cfg=t.cfg, Tm=new T.Matrix4(), Ti=new T.Matrix4(), R=new T.Matrix4(), H=new T.Vector3(cfg.H[0],cfg.H[1],cfg.H[2]);
+  t.fan.children.forEach(function(c){ var r=c.userData.root, tip=c.userData.tip; c.matrix.copy(c.userData.m0); if(!r||!tip) return;
+    if(cfg.pose==='yaw'){ if(Math.abs(ang)<0.01) return; var fr=Math.min(1,Math.abs(ang)/45), dh=Math.atan2(tip.x-r.x,tip.z-r.z), tgt=ang>0?Math.PI:0, dp=tgt-dh; while(dp>Math.PI) dp-=2*Math.PI; while(dp<-Math.PI) dp+=2*Math.PI; R.makeRotationY(dp*fr); }
+    else { var chd=tip.clone().sub(r).normalize(), nrm=r.clone().sub(H).normalize(), q=new T.Quaternion().slerp(new T.Quaternion().setFromUnitVectors(chd,nrm),ang); R.makeRotationFromQuaternion(q); }
+    Tm.makeTranslation(r.x,r.y,r.z); Ti.makeTranslation(-r.x,-r.y,-r.z); c.matrix.premultiply(Ti).premultiply(R).premultiply(Tm); });
+}
+function arBuild(el){
+  var T=window.MAHD3D.THREE, w=+el.getAttribute('data-w'), h=+el.getAttribute('data-h');
+  var r=new T.WebGLRenderer({canvas:el,antialias:true,alpha:true}); r.setPixelRatio(Math.min(2,window.devicePixelRatio||1)); r.setSize(w,h,false); r.setClearColor(0x000000,0);
+  var sc=new T.Scene(); sc.add(new T.HemisphereLight(0xffffff,0x9a9a9a,2.0)); var dl=new T.DirectionalLight(0xffffff,1.6); dl.position.set(-6,24,14); sc.add(dl);
+  var SS=h/22.5, cam=new T.OrthographicCamera(-(w/2)/SS,(w/2)/SS,(h/2)/SS,-(h/2)/SS,0.1,500);
+  var V={el:el,r:r,sc:sc,cam:cam,yaw:270,pitch:10,ty:180,tp:89,hold:0,key:null,models:{},angShow:null,angWant:0,dead:false};
+  V.render=function(){ if(V.dead||!V.t) return; var cfg=V.t.cfg, D=Math.PI/180, th=V.yaw*D, ph=V.pitch*D, sn=Math.sin(th), cs=Math.cos(th), cp=Math.cos(ph), sp=Math.sin(ph), C=cfg.center;
+    cam.position.set(C[0]-cp*sn*100, C[1]+sp*100, C[2]+cp*cs*100); cam.up.set(sp*sn,cp,-sp*cs); cam.lookAt(C[0],C[1],C[2]); cam.zoom=cfg.zoom; cam.updateProjectionMatrix(); r.render(sc,cam); };
+  V.loop=function(now){ if(V.dead) return; V.raf=requestAnimationFrame(V.loop); var dt=V.last?Math.min(50,now-V.last):16; V.last=now; var ch=false;
+    if(!V.drag&&Date.now()>V.hold){ var dy=((V.ty-V.yaw+540)%360)-180, dp=V.tp-V.pitch; if(Math.abs(dy)>0.1||Math.abs(dp)>0.1){ var k=Math.min(1,dt/420); V.yaw+=dy*k; V.pitch+=dp*k; ch=true; } }
+    if(V.t){ var a=V.angShow==null?V.angWant:V.angShow; if(Math.abs(V.angWant-a)>0.002){ a+= (V.angWant-a)*Math.min(1,dt/160); if(Math.abs(V.angWant-a)<0.002) a=V.angWant; V.angShow=a; arPose(T,V.t,a); ch=true; } else if(V.angShow!==V.angWant){ V.angShow=V.angWant; arPose(T,V.t,V.angWant); ch=true; } if(V.t.dirty){ V.t.dirty=false; ch=true; } }
+    if(ch||V.drag) V.render(); };
+  V.set=function(key,ang,guide,plane){ V.angWant=ang; V.guide=guide; V.plane=plane;
+    if(V.key!==key){ V.key=key; arLoad(key).then(function(t){ if(V.dead||V.key!==key) return; Object.keys(V.models).forEach(function(k){ V.models[k].grp.visible=false; }); if(!V.models[key]){ sc.add(t.grp); V.models[key]=t; } t.grp.visible=true; V.t=t; V.angShow=null; arPose(T,t,V.angWant); V.apply(); V.render(); },function(e){ console.log('[arc] '+(e&&e.message||e)); V.err=true; }); }
+    V.apply(); V.hold=Math.min(V.hold,Date.now()+400); V.ty=180; V.tp=89; };
+  V.apply=function(){ if(!V.t) return; if(V.t.guide) V.t.guide.visible=!!V.guide; if(V.t.vplane) V.t.vplane.visible=!!V.plane; V.t.dirty=true; };
+  el.addEventListener('pointerdown',function(e){ V.hold=Infinity; V.drag={x:e.clientX,y:e.clientY,yaw:V.yaw,pitch:V.pitch}; try{el.setPointerCapture(e.pointerId);}catch(x){} e.preventDefault(); });
+  el.addEventListener('pointermove',function(e){ if(!V.drag) return; V.yaw=V.drag.yaw-(e.clientX-V.drag.x)*0.6; V.pitch=Math.max(-10,Math.min(89,V.drag.pitch+(e.clientY-V.drag.y)*0.5)); });
+  var up=function(){ V.drag=null; V.hold=Date.now()+7000; }; el.addEventListener('pointerup',up); el.addEventListener('pointercancel',up);
+  V.hold=Date.now()+900; V.raf=requestAnimationFrame(V.loop);
+  V.dispose=function(){ V.dead=true; cancelAnimationFrame(V.raf); r.dispose(); if(r.forceContextLoss) r.forceContextLoss(); };
+  return V;
+}
+function arSync(comp){
+  comp._av=comp._av||{};
+  Object.keys(comp._av).forEach(function(k){ var V=comp._av[k]; if(V&&!V.pending&&!document.contains(V.el)){ V.dispose(); delete comp._av[k]; } });
+  Array.prototype.forEach.call(document.querySelectorAll('canvas[data-arc]'),function(el){
+    var key=el.getAttribute('data-arc'), V=comp._av[key];
+    if(V&&V.el!==el){ if(V.dispose) V.dispose(); V=comp._av[key]=null; }
+    if(!V){ comp._av[key]={el:el,pending:true}; arLib().then(function(){ comp._av[key]=arBuild(el); arSync(comp); },function(e){ console.log('[arc] '+e.message); }); return; }
+    if(V.pending) return; var w=comp.arWant(key); V.set(w.key,w.ang,w.guide,w.plane);
+  });
+}
+
+/* ===== Chapter 3 · Sectioning & Direction ===== */
+var SEC_VIEWS = { side: [90, 4], back: [180, 4], top: [180, 88] };
+function secSync(comp) {
+  var el = document.querySelector('canvas[data-sec3d]'), S = comp._s3;
+  if (S && (!el || S.el !== el)) { if (S.dispose) S.dispose(); comp._s3 = S = null; }
+  if (!el) return;
+  if (!S) { comp._s3 = S = { el: el, pending: true }; sec3dLib().then(function () { if (comp._s3 !== S) return; comp._s3 = sec3dBuild(el, function () { secSync(comp); }, function (e) { console.log('[sec3d] ' + (e && e.message || e)); }); comp._s3.lastView = null; comp._s3.lastMode = -9; secSync(comp); }, function (e) { console.log('[sec3d] ' + (e && e.message || e)); }); return; }
+  if (S.pending || !S.ready) return;
+  var w = comp.secWant(); if (S.lastMode !== w.mode) { S.lastMode = w.mode; S.setMode(w.mode); }
+  var key = w.view + ':' + (w.at || 0); if (S.lastView !== key) { var a = SEC_VIEWS[w.view]; S.go(a[0], a[1], S.lastView === null); S.lastView = key; }
+}
+function arcPath(cx, cy, R, a0, a1) { var r = Math.PI / 180; return (cx + R * Math.cos(a0 * r)).toFixed(1) + ' ' + (cy + R * Math.sin(a0 * r)).toFixed(1) + ' A' + R + ' ' + R + ' 0 0 1 ' + (cx + R * Math.cos(a1 * r)).toFixed(1) + ' ' + (cy + R * Math.sin(a1 * r)).toFixed(1); }
+function arcPos(cx, cy, R, a, w, h) { var r = Math.PI / 180; return 'left:' + Math.round(cx + R * Math.cos(a * r) - w / 2) + 'px;top:' + Math.round(cy + R * Math.sin(a * r) - h / 2) + 'px'; }
+var M3 = { vback: 'img/head-coming-soon.svg?v=p2-12131925', vtop: 'img/head-coming-soon.svg?v=p2-12131925', htop: 'img/head-coming-soon.svg?v=p2-12131925',
+  head: 'img/head-coming-soon.svg?v=p2-12131925', vplane: 'img/head-coming-soon.svg?v=p2-12131925', hplane: 'img/head-coming-soon.svg?v=p2-12131925', pole: 'img/head-coming-soon.svg?v=p2-12131925',
+  down: 'img/head-coming-soon.svg?v=p2-12131925', downout: 'img/head-coming-soon.svg?v=p2-12131925', upout: 'img/head-coming-soon.svg?v=p2-12131925' };
+var IMG3 = { sec3: 'f4ce3ca4d61803c2c748a1e479e317f7', vert: '1a1de2fc2925680230b3ac013ca2db78', hor: 'e27621e550df40702ab74246abf3bfc1', diag: '2b13b86b54f97aee4018245d3a86de23',
+  hplane: '36499d123b3f6b8f33875a6edbd96d2b', vplane: '8682f907a4de2a28388665c408241699', head90: '210c513c1c3ac572b6cd645921a273d6', pole90: '9b82e07231790e03780141aa8d3e2c61', flow1: '6e045f0eab98cc4427cb7e3f4d6393d0', flow2: '9dac0c52909eb88015ca6e951878abe9' };
+var FS = {"side_on": "f01e637ae5aadf7a6afe6e25529371c1", "top_on": "197b0d8cabd8576c0419389a5d27992a", "side_back": "2111f0b365fb6900b1a2c2d6c2c31f5c", "top_back": "4750be8b344fede58c896c6932357d07", "side_fwd": "461b847a3d16bfbccada6ee4b86ce4c1", "top_fwd": "27a28b7b3fd34ab4f9a296349e1bb9ba", "side_back_a": "7da9b668a1676f77a9d5696d219fea60", "top_back_a": "f8ca2234dcc10c0d3c83368477fd46a9", "side_fwd_a": "30e6e3b252450375ea229bab2d09a3af", "top_fwd_a": "cc6f60111e3d84e5935d49d160db0770"};
+var XL3 = {}; /* new Chapter 3 wording: VI · IT · ES · JA to come after the English is approved */
+var DONE = 15, STEP_QUIZ = 13;
+
+class Component extends DCLogic {
+  componentDidMount() { var self = this; setTimeout(function () { self.sync3d(); }, 60); this._cyc = setInterval(function () { if (self.state.step === 0 && !self._covTouched) self.setState({ cyc: ((self.state.cyc || 0) + 1) % 3 }); }, 3200); }
+  componentDidUpdate() { this.sync3d(); }
+  componentWillUnmount() { clearInterval(this._cyc); if (this._s3 && this._s3.dispose) this._s3.dispose(); this._s3 = null; d3Stop(this); var A = this._av || {}; Object.keys(A).forEach(function (k) { if (A[k] && A[k].dispose) A[k].dispose(); }); this._av = {}; }
+  sync3d() { secSync(this); d3Sync(this); arSync(this); }
+  constructor(props) { super(props); this.state = this.fresh(); var me = this; try { ['touchend', 'pointerup', 'click'].forEach(function (ev) { document.addEventListener(ev, function () { me.unlockAudio(); }, { capture: true, once: true }); }); } catch (x) {} }
+  fresh() { var lg = 'en'; try { lg = (this.state && this.state.lang) || localStorage.getItem('mahd.lang') || 'en'; } catch (x) {} var P = this.props || {}, RS = P.startCard != null ? Number(P.startCard) : progResume('3'); RS = RS == null ? 0 : RS; return { lang: /^(ja|vi|it|es)$/.test(lg) ? lg : 'en', langMenu: false, toast: '', step: RS, max: RS, anim: 'rise', pts: 0, cyc: 0, oq: {}, sel: {}, seen: {}, view: {}, viewAt: 0, pr: {}, fpick: null, ffirst: null, ftile: null, fdone: {}, qi: 0, qpick: null, qmiss: [], qdone: false, qrev: null, reviewed: false, passed: false, retake: false, qmiss0: null, party: 0, rsel: null, rseen: {}, more: {} }; }
+  speak(text) {
+    /* one sentence at a time; fresh voice object for every sentence (stale voices fall back to the default English voice in Chrome);
+       if something is still speaking, stop it and wait a moment before starting (Chrome drops speech started straight after a stop) */
+    try {
+      var syn = window.speechSynthesis, self = this; if (!syn || !text) return;
+      var run = (this._run = (this._run || 0) + 1);
+      clearTimeout(this._sayT); clearTimeout(this._dog);
+      var JA = this.state.lang === 'ja', LGV = this.state.lang || 'en', LC = { en: 'en-US', ja: 'ja-JP', vi: 'vi-VN', it: 'it-IT', es: 'es-ES' }[LGV] || 'en-US', PRE = LC.slice(0, 2);
+      var score = function (v) {
+        var n = v.name, sc = 0;
+        if (/Premium|Enhanced|Natural|Neural|Online|拡張|高品質/i.test(n)) sc += 50;
+        if (JA) ['Kyoko', 'O-ren', 'Nanami', 'Haruka', 'Ayumi', 'Mizuki', 'Google 日本語'].some(function (f, i) { if (n.indexOf(f) >= 0) { sc += 40 - i; return true; } return false; });
+        else if (LANG_VOICES[PRE]) LANG_VOICES[PRE].some(function (f, i) { if (n.indexOf(f) >= 0) { sc += 40 - i; return true; } return false; });
+        else ['Ava', 'Samantha', 'Allison', 'Susan', 'Serena', 'Zoe', 'Evan', 'Victoria', 'Karen', 'Moira', 'Tessa', 'Fiona', 'Aria', 'Jenny', 'Sonia', 'Libby', 'Zira', 'Google UK English Female', 'Google US English', 'Female'].some(function (f, i) { if (n.indexOf(f) >= 0) { sc += 40 - i; return true; } return false; });
+        if (/en-US|en-GB|en-AU|ja-JP|vi-VN|it-IT|es-ES/i.test(v.lang)) sc += 3;
+        if (/Male|Daniel|Fred|Alex|Tom|Guy|David|Mark|Ryan|Otoya|Hattori|Ichiro|Keita/i.test(n)) sc -= 60;
+        return sc;
+      };
+      var pickVoice = function () {
+        var all = syn.getVoices(), vs = all.filter(function (v) { return JA ? (/^ja/i.test(v.lang) || /日本語|Japanese/i.test(v.name)) : String(v.lang || '').toLowerCase().indexOf(PRE) === 0; });
+        if (PRE !== 'en' && all.length && !vs.length && self._warned !== PRE) { self._warned = PRE; self.note(LANG_NOTE[PRE] || ''); }
+        return vs.slice().sort(function (a, b) { return score(b) - score(a); })[0] || null;
+      };
+      var parts = (text.replace(/\s+/g, ' ').match(/[^.!?。！？]+[.!?。！？]*/g) || [text]).map(function (t) { return t.trim(); }).filter(Boolean);
+      var i = 0;
+      self._utts = [];
+      var next = function () {
+        clearTimeout(self._dog);
+        if (self._run !== run || i >= parts.length) return;
+        var t = parts[i++], u = new SpeechSynthesisUtterance(t), voice = pickVoice();
+        if (voice) u.voice = voice;
+        u.lang = voice ? voice.lang : LC;
+        u.rate = JA ? 0.95 : (PRE === 'en' ? 0.88 : 0.92); u.pitch = 1.0; u.volume = 1;
+        var done = false, go = function () { if (done) return; done = true; self._sayT = setTimeout(next, 240); };
+        u.onend = go; u.onerror = go;
+        self._utts.push(u); /* keep a reference so Chrome doesn't drop it mid-sentence */
+        self._dog = setTimeout(go, 1500 + t.length * (JA ? 260 : 110)); /* if Chrome never reports the end, carry on */
+        try { syn.resume(); } catch (x) {}
+        syn.speak(u);
+      };
+      var recent = Date.now() - (this._cancelAt || 0) < 200;
+      if (this.isIOS()) { syn.cancel(); next(); } /* iPhone only allows speech that starts inside the tap */
+      else if (syn.speaking || syn.pending || recent) { syn.cancel(); this._cancelAt = Date.now(); this._sayT = setTimeout(next, 180); }
+      else next();
+    } catch (x) {}
+  }
+  note(msg) { var self = this; clearTimeout(this._noteT); this.setState({ toast: msg }); this._noteT = setTimeout(function () { self.setState({ toast: '' }); }, 6000); }
+  isIOS() { try { return /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1); } catch (x) { return false; } }
+  unlockAudio() {
+    /* first tap: wake up speech and sound on iPhone so later automatic reading is allowed */
+    if (this._unlocked) return; this._unlocked = true;
+    try { var syn = window.speechSynthesis; if (syn) { var u = new SpeechSynthesisUtterance(' '); u.volume = 0; syn.speak(u); } } catch (x) {}
+    try { var AC = window.AudioContext || window.webkitAudioContext; if (AC) { var ac = this._ac || (this._ac = new AC()); if (ac.resume) ac.resume(); var b = ac.createBuffer(1, 1, 22050), src = ac.createBufferSource(); src.buffer = b; src.connect(ac.destination); src.start(0); } } catch (x) {}
+  }
+  sfx(kind) {
+    /* answer sounds, made in the browser: crowd cheer (correct) or a double buzzer (incorrect) */
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+      var ac = this._ac || (this._ac = new AC()); if (ac.state === 'suspended') ac.resume();
+      var t0 = ac.currentTime + 0.02, out = ac.createGain(); out.gain.value = 0.9; out.connect(ac.destination);
+      if (kind === 'buzz') {
+        [0, 0.42].forEach(function (d) {
+          var o1 = ac.createOscillator(), o2 = ac.createOscillator(), g = ac.createGain(), lp = ac.createBiquadFilter();
+          o1.type = 'square'; o2.type = 'sawtooth'; o1.frequency.value = 146; o2.frequency.value = 151; lp.type = 'lowpass'; lp.frequency.value = 1400;
+          g.gain.setValueAtTime(0.0001, t0 + d); g.gain.exponentialRampToValueAtTime(0.32, t0 + d + 0.02); g.gain.setValueAtTime(0.32, t0 + d + 0.3); g.gain.exponentialRampToValueAtTime(0.0001, t0 + d + 0.36);
+          o1.connect(lp); o2.connect(lp); lp.connect(g); g.connect(out); o1.start(t0 + d); o2.start(t0 + d); o1.stop(t0 + d + 0.4); o2.stop(t0 + d + 0.4);
+        });
+        return;
+      }
+      /* fun, loud "ta-da!": short pickup chord, then a big bright major chord with a sparkle and a pop */
+      out.gain.value = 1.0;
+      var comp = ac.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 6; comp.connect(out);
+      var brass = function (freqs, at, len, vol) {
+        freqs.forEach(function (f) {
+          [0, 4].forEach(function (det) {
+            var o = ac.createOscillator(), g = ac.createGain(), lp = ac.createBiquadFilter(), vib = ac.createOscillator(), vd = ac.createGain();
+            o.type = 'sawtooth'; o.frequency.value = f; o.detune.value = det ? 7 : -7; lp.type = 'lowpass';
+            lp.frequency.setValueAtTime(900, at); lp.frequency.linearRampToValueAtTime(4200, at + 0.06); lp.frequency.exponentialRampToValueAtTime(1800, at + len);
+            vib.frequency.value = 5.5; vd.gain.value = len > 0.5 ? 6 : 0; vib.connect(vd); vd.connect(o.detune);
+            g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(vol, at + 0.03); g.gain.setValueAtTime(vol, at + len * 0.7); g.gain.exponentialRampToValueAtTime(0.0001, at + len);
+            o.connect(lp); lp.connect(g); g.connect(comp); o.start(at); vib.start(at); o.stop(at + len + 0.05); vib.stop(at + len + 0.05);
+          });
+        });
+      };
+      brass([392, 493.9, 587.3], t0, 0.16, 0.09);                 /* ta */
+      brass([523.3, 659.3, 784, 1046.5], t0 + 0.2, 1.15, 0.1);     /* DAAA */
+      [1568, 2093, 2637, 3136, 4186].forEach(function (f, k) {    /* sparkle */
+        var o = ac.createOscillator(), g = ac.createGain(), at = t0 + 0.24 + k * 0.06;
+        o.type = 'triangle'; o.frequency.value = f; g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(0.08, at + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, at + 0.35);
+        o.connect(g); g.connect(comp); o.start(at); o.stop(at + 0.4);
+      });
+      var sr = ac.sampleRate, pb = ac.createBuffer(1, Math.floor(sr * 0.25), sr), pd = pb.getChannelData(0);
+      for (var i = 0; i < pd.length; i++) pd[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / pd.length, 3);
+      var pop = ac.createBufferSource(), pf = ac.createBiquadFilter(), pg = ac.createGain(); pop.buffer = pb; pf.type = 'highpass'; pf.frequency.value = 1200; pg.gain.value = 0.35;
+      pop.connect(pf); pf.connect(pg); pg.connect(comp); pop.start(t0 + 0.2);
+    } catch (x) {}
+  }
+  hush() { this._run = (this._run || 0) + 1; this._cancelAt = Date.now(); clearTimeout(this._sayT); clearTimeout(this._dog); try { window.speechSynthesis && window.speechSynthesis.cancel(); } catch (x) {} }
+  go(n) { var self = this; if (this._busy) return; this._busy = true; this.hush(); var say = this._say && this._say[n]; if (say) this.speak(say); this.setState({ anim: 'away' }); setTimeout(function () { self._busy = false; var s = self.state; if (n > s.max && !(self.props && self.props.preview)) progMarkDay(); self.setState({ step: n, max: Math.max(s.max, n), anim: 'rise' }); }, 430); }
+  pop() { var self = this; this.setState({ party: Date.now() }); clearTimeout(this._partyT); this._partyT = setTimeout(function () { self.setState({ party: 0 }); }, 1800); }
+  /* explore taps: +1 star the first time each option is seen */
+  tap(step, i, say) { var all = Object.assign({}, this.state.seen), m = Object.assign({}, all[step] || {}), fresh = !m[i]; m[i] = 1; all[step] = m; var sl = Object.assign({}, this.state.sel); sl[step] = i; this.setState({ sel: sl, seen: all, pts: this.state.pts + (fresh ? 1 : 0) }); if (say) this.speak(say); }
+  setView(step, v) { var vw = Object.assign({}, this.state.view); vw[step] = v; this.setState({ view: vw, viewAt: Date.now() }); }
+  cards() { var s = this.state, LG = s.lang || 'en'; var T = function (e) { return LG === 'en' ? e : ((XL3[LG] && XL3[LG][e]) || (XL[LG] && XL[LG][e]) || e); };
+    var SEC_LINES = [T('Use Vertical Sections when Movement is the desired result.'), T('Use Horizontal Sections when Weight is the desired result.'), T('Use Diagonal Sections when you want to affect the Flow/Direction of the style.')];
+    return {
+      T: T, SEC_LINES: SEC_LINES,
+      SEC: { 1: { kick: T('Explore · 3.1'), title: T('3 Basic Sectioning Concepts'), opts: [{ label: T('Vertical'), mode: 0, head: T('Vertical Sections'), text: SEC_LINES[0] }, { label: T('Horizontal'), mode: 1, head: T('Horizontal Sections'), text: SEC_LINES[1] }, { label: T('Diagonal'), mode: 2, head: T('Diagonal Sections'), text: SEC_LINES[2] }] },
+        4: { kick: T('Understand · 3.1'), title: T('Diagonal Sections'), opts: [{ label: '∧', mode: 2, head: T('Diagonal Sections'), text: SEC_LINES[2], ph: true }, { label: '∨', mode: 3, head: T('Diagonal Sections'), text: SEC_LINES[2], ph: true }] } },
+      MOD: { 2: { kick: T('Understand · 3.1'), title: T('Vertical Sections'), sub: SEC_LINES[0], h: 340, opts: [{ label: T('Back'), url: M3.vback, yaw: 180, pitch: 6 }, { label: T('Side'), url: M3.vback, yaw: 90, pitch: 6 }, { label: T('Top'), url: M3.vtop, yaw: 180, pitch: 78 }] },
+        3: { kick: T('Understand · 3.1'), title: T('Horizontal Sections'), sub: SEC_LINES[1], h: 340, opts: [{ label: T('Side'), url: M3.htop, yaw: 90, pitch: 6 }, { label: T('Back'), url: M3.htop, yaw: 180, pitch: 6 }, { label: T('Top'), url: M3.htop, yaw: 180, pitch: 78 }] },
+        6: { kick: T('Understand · 3.2'), title: T('3 Ways to Visualize Direction'), sub: '', h: 280, panel: true, opts: [
+          { label: T('Out from the Head'), url: M3.head, yaw: 90, pitch: 8, head: T('90º Out from the Head'), text: '' },
+          { label: T('Out from the Vertical Plane'), url: M3.vplane, yaw: 95, pitch: 6, head: T('90º Out from the Vertical Plane'), text: '' },
+          { label: T('Out from the Horizontal Plane'), url: M3.hplane, yaw: 60, pitch: 14, head: T('90º Out from the Horizontal Plane'), text: '' },
+          { label: T('Out from the Pole'), url: M3.pole, yaw: 70, pitch: 12, head: T('90º Out from a Vertical Pole'), text: '', ph: true }] } },
+      ARC: [{ label: T('Down'), url: M3.down, name: T('Down 90º from the Horizontal'), res: T('Most weight, least movement'), mk: 10, a: 90 },
+        { label: T('Down/Out'), url: M3.downout, name: T('Down & Out 90º from the Diagonal'), res: T('Weight'), mk: 30, a: 45 },
+        { label: T('Out'), url: M3.vplane, name: T('Out 90º from the Vertical'), res: T('Movement & weight'), mk: 50, a: 0 },
+        { label: T('Up/Out'), url: M3.upout, name: T('Up & Out 90º from the Diagonal'), res: T('Movement'), mk: 70, a: -45 },
+        { label: T('Up'), url: M3.hplane, name: T('Up 90º from the Horizontal'), res: T('Most movement, least weight'), mk: 90, a: -90 }],
+      TOP: { 8: { key: 'plane', kick: T('Explore · 3.2 · Vertical Plane'), names: [T('Over-directed Forward'), T('Out from the Head'), T('Over-directed Back')], subs: [T('Flow goes the opposite way: back.'), T('90º out from where it lives.'), T('90º out from the Vertical Plane. Flow goes forward.')], ang: [2, 1, 0] },
+        9: { key: 'pole', kick: T('Explore · 3.2 · Pole'), names: [T('Over-directed Forward'), T('90º Out from the Pole'), T('Over-directed Back')], subs: [T('Flow goes the opposite way: back.'), T('90º out from the Vertical Pole.'), T('Flow goes the opposite way: forward.')], ang: [-45, 0, 45] } },
+      PICK: {
+        5: { kick: T('Decide · Sectioning'), rounds: [
+          { prompt: T('Your client wants Movement. Which section?'), img: IMG3.vert, opts: [T('Vertical'), T('Horizontal'), T('Diagonal')], a: 0, why: SEC_LINES[0] },
+          { prompt: T('Your client wants Weight. Which section?'), img: IMG3.hor, opts: [T('Vertical'), T('Horizontal'), T('Diagonal')], a: 1, why: SEC_LINES[1] },
+          { prompt: T('You want to affect the Flow. Which section?'), img: IMG3.diag, opts: [T('Vertical'), T('Horizontal'), T('Diagonal')], a: 2, why: SEC_LINES[2] }], imgH: '170px', hideImg: true },
+        10: { kick: T('Decide · Direction'), rounds: [
+          { prompt: T('Name the direction.'), img: IMG3.vplane, opts: [T('90º Out from the Horizontal Plane'), T('90º Out from the Vertical Plane'), T('90º Out from a Vertical Pole')], a: 1, why: T('90º Out from the Vertical Plane.') },
+          { prompt: T('Name the direction.'), img: IMG3.head90, opts: [T('90º Out from the Head'), T('90º Out from the Horizontal Plane'), T('90º Out from the Vertical Plane')], a: 0, why: T('90º Out from the Head.') },
+          { prompt: T('Name the direction.'), img: IMG3.pole90, opts: [T('90º Out from the Vertical Plane'), T('90º Out from a Vertical Pole'), T('90º Out from the Head')], a: 1, why: T('90º Out from a Vertical Pole.') },
+          { prompt: T('Name the direction.'), img: IMG3.hplane, opts: [T('90º Out from a Vertical Pole'), T('90º Out from the Head'), T('90º Out from the Horizontal Plane')], a: 2, why: T('90º Out from the Horizontal Plane.') }], imgH: '150px', dark: true },
+        12: { kick: T('Apply · Flow challenge'), rounds: [
+          { prompt: T('Over-directed back. Where will the Flow go?'), img: FS.top_back, imgA: FS.top_back_a, opts: [T('Forward'), T('Back')], a: 0, why: T('When the hair is Over-Directed Back, the hair will Flow Forward.'), dark: true },
+          { prompt: T('Over-directed forward. Where will the Flow go?'), img: FS.side_fwd, imgA: FS.side_fwd_a, opts: [T('Forward'), T('Back')], a: 1, why: T('When the hair is Over-Directed Forward, the hair will Flow Back.'), dark: true },
+          { prompt: T('The Flow goes forward. How was the hair over-directed?'), img: FS.side_back_a, opts: [T('Forward'), T('Back')], a: 1, why: T('When the Hair is Over-Directed in one direction to be cut, the “Flow” will be in the opposite direction.'), dark: true },
+          { prompt: T('The Flow goes back. How was the hair over-directed?'), img: FS.top_fwd_a, opts: [T('Forward'), T('Back')], a: 0, why: T('When the Hair is Over-Directed in one direction to be cut, the “Flow” will be in the opposite direction.'), dark: true },
+          { prompt: T('Why does the Flow go the opposite way?'), img: IMG3.flow2, opts: [T('Longer hair pushes shorter hair'), T('Shorter hair pushes longer hair'), T('The head is tilted')], a: 1, why: T('The reason why this happens is because shorter hair pushes longer hair.') }], imgH: '190px' } },
+      Q: [
+        { topic: T('Sectioning'), prompt: T('Movement is the desired result. Which section?'), img: IMG3.vert, opts: [T('Vertical'), T('Horizontal'), T('Diagonal')], a: 0, why: SEC_LINES[0] },
+        { topic: T('Sectioning'), prompt: T('Weight is the desired result. Which section?'), img: IMG3.hor, opts: [T('Diagonal'), T('Horizontal'), T('Vertical')], a: 1, why: SEC_LINES[1] },
+        { topic: T('Sectioning'), prompt: T('Which section affects the Flow/Direction of the style?'), img: IMG3.diag, opts: [T('Horizontal'), T('Vertical'), T('Diagonal')], a: 2, why: SEC_LINES[2] },
+        { topic: T('Direction'), prompt: T('Which is NOT one of the 3 Ways to Visualize Direction?'), img: IMG3.sec3, opts: [T('Out from the Head'), T('Out from the Nape'), T('Out from the Pole')], a: 1, why: T('3 Ways to Visualize Direction: Out from the Head, Out from the Plane, Out from the Pole.') },
+        { topic: T('Flow'), prompt: T('The hair is over-directed forward to be cut. Where will the Flow be?'), img: IMG3.flow2, opts: [T('Forward'), T('Back (the opposite direction)'), T('Straight down')], a: 1, why: T('When the Hair is Over-Directed in one direction to be cut, the “Flow” will be in the opposite direction. The reason why this happens is because shorter hair pushes longer hair.') }],
+      R: [{ step: T('3.1'), label: T('Vertical'), text: SEC_LINES[0] }, { step: T('3.1'), label: T('Horizontal'), text: SEC_LINES[1] }, { step: T('3.1'), label: T('Diagonal'), text: SEC_LINES[2] },
+        { step: T('3.2 · 3.3'), label: T('Direction & Flow'), text: T('3 Ways to Visualize Direction: Out from the Head, Out from the Plane, Out from the Pole.') + ' ' + T('When the Hair is Over-Directed in one direction to be cut, the “Flow” will be in the opposite direction.') }]
+    };
+  }
+  secWant() { var s = this.state, st = s.step; if (st === 0) return { mode: s.cyc || 0, view: 'back', at: 0 }; var C = this.cards().SEC[st]; var sel = s.sel[st] != null ? s.sel[st] : 0; return { mode: C ? C.opts[sel].mode : 0, view: s.view[st] || (st === 4 ? 'back' : 'side'), at: s.viewAt }; }
+  d3Want(key) { var s = this.state, st = s.step, C = this.cards(); if (C.MOD[st]) { var o = C.MOD[st].opts[s.sel[st] != null ? s.sel[st] : 0]; return { url: o.url, yaw: o.yaw, pitch: o.pitch, vk: (s.sel[st] || 0) }; } if (st === 7) { var a = C.ARC[s.sel[7] != null ? s.sel[7] : 2]; return { url: a.url, yaw: 90, pitch: 6, vk: 0 }; } return null; }
+  arWant(k) { var s = this.state, st = s.step, C = this.cards(), D = C.TOP[st] || C.TOP[k === 'plane' ? 8 : 9], i = s.sel[st] != null ? s.sel[st] : 1; return { key: D.key, ang: D.ang[i], guide: D.key === 'pole' && i === 1, plane: D.key === 'plane' }; }
+  /* rounds of choose-one: +5 the first time a round is answered right on the first try */
+  pickAns(step, i) { var pr = Object.assign({}, this.state.pr), p = Object.assign({ i: 0, pick: null, miss: {}, done: {} }, pr[step] || {}); if (p.pick !== null) return; var R = this.cards().PICK[step].rounds[p.i], ok = i === R.a, first = !p.miss[p.i] && !p.done[p.i]; p.pick = i; if (!ok) { p.miss = Object.assign({}, p.miss); p.miss[p.i] = 1; } else { p.done = Object.assign({}, p.done); p.done[p.i] = 1; } pr[step] = p; this.setState({ pr: pr, pts: this.state.pts + (ok && first ? 5 : 0) }); this.hush(); this.sfx(ok ? 'tada' : 'buzz'); if (ok) { this.pop(); this.speak(R.why); } }
+  pickNext(step) { var pr = Object.assign({}, this.state.pr), p = Object.assign({}, pr[step]), N = this.cards().PICK[step].rounds.length, R = this.cards().PICK[step].rounds; if (p.pick !== null && p.pick !== R[p.i].a) { p.pick = null; pr[step] = p; this.setState({ pr: pr }); return; } if (p.i + 1 < N) { p.i += 1; p.pick = null; pr[step] = p; this.setState({ pr: pr, party: 0 }); this.speak(R[p.i].prompt); } else { p.fin = true; pr[step] = p; this.setState({ pr: pr, party: 0 }); } }
+
+  renderVals() {
+    var self = this, s = this.state, step = s.step, LG = s.lang || 'en', C = this.cards(), T = C.T;
+    var B = function (id) { return 'img/head-coming-soon.svg?v=p2-12131925' || id; };
+    var GRAD = 'radial-gradient(130% 100% at 50% 30%, #8EE0BE 0%, #3F9478 52%, #18493E 100%)', GREY = 'radial-gradient(130% 100% at 50% 30%, #6A6875 0%, #3A3944 60%, #1E1D24 100%)';
+    var neutral = function (yes) { return yes ? 'background:#FFFFFF;color:#14162A' : 'background:#26262C;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);color:#FFFFFF'; };
+    var seenN = function (st) { return Object.keys(s.seen[st] || {}).length; };
+    var fold = function (t, open) { var cnt = function (x) { return LG === 'ja' ? x.length / 3 : x.trim().split(/\s+/).length; }; if (!t || cnt(t) <= 25) return { a: t, b: '' }; var parts = t.match(/[^.!?。！？]+[.!?。！？]*/g) || [t], a = '', i = 0; while (i < parts.length - 1) { var nx = a + parts[i]; if (cnt(nx) > 25 && a) break; a = nx; i++; } if (!a) return { a: t, b: '' }; var b = parts.slice(i).join('').trim(); return open ? { a: t, b: b, open: true } : { a: a.trim(), b: b }; };
+    var MORE = T('Read more'), LESS = T('Show less'), gL = function (k) { return gmt(k, LG); };
+    var pickDone = function (st) { var p = s.pr[st]; return !!(p && p.fin); };
+    var FT = [{ id: 'sb', view: T('Side'), od: 'back', img: 'side_back' }, { id: 'tb', view: T('Top'), od: 'back', img: 'top_back' }, { id: 'sf', view: T('Side'), od: 'fwd', img: 'side_fwd' }, { id: 'tf', view: T('Top'), od: 'fwd', img: 'top_fwd' }];
+    var FD = { back: { name: T('Over-Directed Back'), ans: 0, line: T('When the hair is Over-Directed Back, the hair will Flow Forward.') }, fwd: { name: T('Over-Directed Forward'), ans: 1, line: T('When the hair is Over-Directed Forward, the hair will Flow Back.') } };
+    var FQ = { q: T('Where will the Flow go?'), opts: [T('Forward'), T('Back')] };
+    var fN = Object.keys(s.fdone || {}).length, fRight = fN >= 4;
+    var Q = C.Q, NQ = Q.length, q = Q[Math.min(s.qi, NQ - 1)], answered = s.qpick !== null && s.qpick !== undefined, right = answered && s.qpick === q.a;
+    var missedN = s.qmiss.length, inRev = !!s.qrev, kScore = NQ - (s.qmiss0 != null ? s.qmiss0 : missedN);
+    var R = C.R, rCur = s.rsel === null ? null : R[s.rsel], nR = Object.keys(s.rseen).length;
+    var CARDS = [
+      { kick: T('Up next · Explore'), title: T('Sectioning Lab'), tease: T('Vertical. Horizontal. Diagonal.'), need: '' },
+      { kick: T('Up next · Understand'), title: T('Vertical Sections'), tease: T('Movement.'), need: T('Try all three sections to unlock') },
+      { kick: T('Up next · Understand'), title: T('Horizontal Sections'), tease: T('Weight.'), need: T('Look at all three views to unlock') },
+      { kick: T('Up next · Understand'), title: T('Diagonal Sections'), tease: T('Flow and direction.'), need: T('Look at all three views to unlock') },
+      { kick: T('Up next · Decide'), title: T('Pick the section'), tease: T('What result do you want?'), need: T('Look at both diagonals to unlock') },
+      { kick: T('Up next · Understand'), title: T('3 Ways to Visualize Direction'), tease: T('Head. Plane. Pole.'), need: T('Answer all three to unlock') },
+      { kick: T('Up next · Explore'), title: T('Direction Lab'), tease: T('Down, out or up.'), need: T('Open all four models to unlock') },
+      { kick: T('Up next · Explore'), title: T('From the Vertical Plane'), tease: T('Forward, out or back.'), need: T('Try all five directions to unlock') },
+      { kick: T('Up next · Explore'), title: T('From the Pole'), tease: T('Forward, out or back.'), need: T('Try all three to unlock') },
+      { kick: T('Up next · Decide'), title: T('Name the direction'), tease: T('Four pictures from the book.'), need: T('Try all three to unlock') },
+      { kick: T('Up next · Understand'), title: T('Flow'), tease: T('Predict it first.'), need: T('Name all four to unlock') },
+      { kick: T('Up next · Apply'), title: T('Flow challenge'), tease: T('Harder: some run backwards.'), need: T('Tap all four Off Base pictures to unlock') },
+      { kick: T('Up next · Review'), title: T('Knowledge check'), tease: T('5 questions.'), need: T('Finish the challenge to unlock') },
+      { kick: T('Up next · Review'), title: T('Recap'), tease: T('Say each one out loud.'), need: T('Finish the knowledge check to unlock') },
+      { kick: T('Finish line'), title: T('Close the chapter'), tease: T('Put this card back in your wallet.'), need: T('Recall all four to unlock') }];
+    var CC = CARDS[Math.min(step, CARDS.length - 1)];
+    var need = { 1: 3, 2: 3, 3: 3, 4: 2, 6: 4, 7: 5, 8: 3, 9: 3 };
+    var locked = (need[step] && seenN(step) < need[step]) || ((step === 5 || step === 10 || step === 12) && !pickDone(step)) || (step === 11 && !fRight) || (step === STEP_QUIZ && !s.qdone) || (step === 14 && nR < 4);
+    var pp = function (st) { var p = s.pr[st]; if (!p) return 0; if (p.fin) return 1; return Object.keys(p.done || {}).length / C.PICK[st].rounds.length; };
+    var prog = [Object.keys(s.oq).length / 3, seenN(1) / 3, seenN(2) / 3, seenN(3) / 3, seenN(4) / 2, pp(5), seenN(6) / 4, seenN(7) / 5, seenN(8) / 3, seenN(9) / 3, pp(10), fN / 4, pp(12), s.qdone ? 1 : s.qi / NQ, nR / 4];
+    this._say = [
+      T('Sectioning & Direction.') + ' ' + T('Sectioning. Direction. Flow.'),
+      T('3 Basic Sectioning Concepts.') + ' ' + T('Vertical. Horizontal. Diagonal.'),
+      T('Vertical Sections.') + ' ' + C.SEC_LINES[0], T('Horizontal Sections.') + ' ' + C.SEC_LINES[1], T('Diagonal Sections.') + ' ' + C.SEC_LINES[2],
+      C.PICK[5].rounds[0].prompt, T('3 Ways to Visualize Direction.') + ' ' + T('Out from the Head. Out from the Plane. Out from the Pole.'),
+      T('Direction Lab.') + ' ' + T('Down, out or up.'), T('From the Vertical Plane.') + ' ' + T('Hair is directed out from where it naturally grows.'), T('From the Pole.') + ' ' + T('Hair is directed out from where it naturally grows.'),
+      C.PICK[10].rounds[0].prompt, T('Flow.') + ' ' + T('When the Hair is Over-Directed in one direction to be cut, the “Flow” will be in the opposite direction.'), C.PICK[12].rounds[0].prompt, Q[0].prompt,
+      T('Recap.') + ' ' + T('Say each one out loud before you read it.'), T('Chapter complete.')];
+    var Lx = {
+      close: T('Close lesson, back to contents'), prev: T('Back to the previous card'), nextCard: T('Next card'), label: T('Chapter 3 · Sectioning & Direction'), listen: T('Listen'), ptsAria: T('Design Mindset points'),
+      observe: T('Observe'), chap: T('Chapter'), t1a: T('Sectioning'), t1b: T('& Direction'), cov3d: T('3D head showing vertical, horizontal and diagonal sections'), drag: T('Drag to turn'),
+      labK: T('Explore · 3.2'), labT: T('Down, Out or Up'), weight: T('WEIGHT'), movement: T('MOVEMENT'), topT: T('Forward, Out or Back'), topS: T('Hair is directed out from where it naturally grows.'), topView: T('Top view') + ' · ' + T('Drag to turn'), allDone: T('All done. Swipe up.'),
+      flowK: T('Understand · 3.3'), flowT: T('Flow'), flowS: T('When the Hair is Over-Directed in one direction to be cut, the “Flow” will be in the opposite direction.'), fSide: T('Side'), fTop: T('Top'), fOn: T('On Base'), fOff: T('Off Base'), fWhy: T('The reason why this happens is because shorter hair pushes longer hair.'), gotIt: T('Got it'), tryAgain: T('Try again'),
+      firstScore: T('Correct on the first try'), retake: T('Retake the check'), recapK: T('Review · Recap'), recapT: T('Sectioning & Direction'), recapS: T('Say each one out loud before you read it.'),
+      dt1: T('Sectioning'), dt2: T('& Direction.'), kc: T('Knowledge check'), first: gL('first try'), pk: T('Chapter 3'), pt: T('Sectioning & Direction'),
+      nt1: T('Choose your'), nt2: T('next chapter'), ntease: T('Back to the wallet.'), replay: T('Replay'), back: T('Back to Contents')
+    };
+    var V = {
+      L: Object.assign(Lx, langMenuVals(self, LG, function () { self.hush(); })), toggleLang: function () { self.setState({ langMenu: !self.state.langMenu }); },
+      toastOn: !!s.toast, toast: s.toast || '', sayCard: function () { self.speak(self._say[Math.min(self.state.step, DONE)]); },
+      segs: prog.map(function (p, i) { return { st: (i < step || step === DONE) ? 'width:100%' : (i === step ? 'width:' + Math.round(Math.max(0, Math.min(1, p)) * 100) + '%;transition:width .4s' : 'width:0') }; }),
+      pts: s.pts, isDone: step === DONE, showStack: step < DONE, cardCls: s.anim === 'away' ? 'away' : 'rise', partyOn: !!s.party,
+      isObs: step === 0, isSec: !!C.SEC[step], isModel: !!C.MOD[step], isArcSide: step === 7, isArcTop: !!C.TOP[step], isPick: !!C.PICK[step], isFlow: step === 11, isQuiz: step === STEP_QUIZ, isRecap: step === 14,
+      secUid: 'sec' + step, d3Key: 'd3s' + step,
+      covMode: [T('Vertical'), T('Horizontal'), T('Diagonal')][s.cyc || 0],
+      obsQ: [[T('3.1'), T('Sectioning')], [T('3.2'), T('Direction')], [T('3.3'), T('Flow')]].map(function (x, i) { var o = !!s.oq[i]; return { n: x[0], label: x[1], tick: o ? '✓' : '', on: o ? 'true' : 'false', pick: function () { var m = Object.assign({}, self.state.oq), fresh = !m[i]; m[i] = 1; self.setState({ oq: m, pts: self.state.pts + (fresh ? 1 : 0) }); if (i === 0) { self._covTouched = false; } self.speak(x[1] + '.'); } }; })
+    };
+    /* sectioning lab + diagonal (mint head) */
+    if (C.SEC[step]) { var sd = C.SEC[step], ssel = s.sel[step], so = ssel != null ? sd.opts[ssel] : null, sSeen = s.seen[step] || {};
+      Object.assign(V, { sKick: sd.kick, sTitle: sd.title, sSeen: Object.keys(sSeen).length, sN: sd.opts.length,
+        secViews: [['side', T('Side')], ['back', T('Back')], ['top', T('Top')]].map(function (v) { var on = (s.view[step] || (step === 4 ? 'back' : 'side')) === v[0]; return { label: v[1], on: on ? 'true' : 'false', st: on ? 'background:#FFFFFF;color:#14162A' : 'background:rgba(20,22,42,.55);color:#FFFFFF;box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)', pick: function () { self.setView(step, v[0]); } }; }),
+        sOpts: sd.opts.map(function (o, i) { var on = ssel === i; return { label: o.label, tick: sSeen[i] ? ' ✓' : '', on: on ? 'true' : 'false', st: neutral(on), pick: function () { self.tap(step, i, o.head + '. ' + o.text); } }; }),
+        sHead: so ? so.head : T('Tap each one.'), sText: so ? so.text : '', sHasText: !!so, sPanelBg: so ? '#FFFFFF' : '#26262C', sPanelFg: so ? '#14162A' : '#FFFFFF', sEdge: so ? '#2A3CF0' : 'transparent', sPh: !!(so && so.ph), sPhText: '[MICHAEL] ' + T('Anything to add about Diagonal Sections beyond this sentence?') }); }
+    /* book models */
+    if (C.MOD[step]) { var md = C.MOD[step], msel = s.sel[step] != null ? s.sel[step] : 0, mo = md.opts[msel], mSeen = s.seen[step] || {};
+      if (!mSeen[0] && s.sel[step] == null) { setTimeout(function () { if (!(self.state.seen[step] || {})[0]) { var all = Object.assign({}, self.state.seen); all[step] = { 0: 1 }; self.setState({ seen: all }); } }, 0); }
+      Object.assign(V, { mKick: md.kick, mTitle: md.title, mFs: md.title.length > 24 ? '22px' : '24px', mSub: md.sub, mHasSub: !!md.sub, mSeen: Object.keys(mSeen).length, mN: md.opts.length, mH: md.h + 'px', mHn: md.h,
+        mOpts: md.opts.map(function (o, i) { var on = msel === i; return { label: o.label, tick: mSeen[i] ? ' ✓' : '', on: on ? 'true' : 'false', st: neutral(on), pick: function () { self.tap(step, i, o.head ? o.head + '.' : ''); } }; }),
+        mHasPanel: !!md.panel, mHead: mo.head || '', mText: mo.text || '', mHasText: !!mo.text, mPh: !!mo.ph, mPhText: '[MICHAEL] ' + T('When to use the Head, a Plane or the Pole?') }); }
+    /* direction lab · arc, side view */
+    var A = C.ARC, asel = s.sel[7] != null ? s.sel[7] : 2, aSeen = s.seen[7] || {};
+    Object.assign(V, { aSeen: Object.keys(aSeen).length, aName: A[asel].name, aRes: A[asel].res, aMk: 'left:' + A[asel].mk + '%', arcPath: arcPath(92, 186, 158, -82, 82),
+      aBtns: A.map(function (o, i) { var on = asel === i; return { label: o.label, tick: aSeen[i] ? ' ✓' : '', on: on ? 'true' : 'false', pos: arcPos(92, 186, 158, o.a, 84, 32), st: on ? 'background:#FFFFFF;color:#1C1C21' : 'background:#1C1C21;color:#FFFFFF;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.45)', pick: function () { self.tap(7, i, o.name + '. ' + o.res + '.'); } }; }) });
+    if (step === 7 && !aSeen[2] && s.sel[7] == null) setTimeout(function () { if (!(self.state.seen[7] || {})[2]) { var all = Object.assign({}, self.state.seen); all[7] = { 2: 1 }; self.setState({ seen: all }); } }, 0);
+    /* over-direction · arc, top view */
+    if (C.TOP[step]) { var td = C.TOP[step], tsel = s.sel[step] != null ? s.sel[step] : 1, tSeen = s.seen[step] || {};
+      if (!tSeen[1] && s.sel[step] == null) setTimeout(function () { if (!(self.state.seen[step] || {})[1]) { var all = Object.assign({}, self.state.seen); all[step] = { 1: 1 }; self.setState({ seen: all }); } }, 0);
+      Object.assign(V, { tKick: td.kick, tKey: td.key, tSeen: Object.keys(tSeen).length, tName: td.names[tsel], tSub: td.subs[tsel], arcPath2: arcPath(100, 188, 160, -82, 82),
+        tBtns: [[T('Forward'), -70], [T('Out'), 0], [T('Back'), 70]].map(function (b, i) { var on = tsel === i; return { label: b[0], tick: tSeen[i] ? ' ✓' : '', on: on ? 'true' : 'false', pos: arcPos(100, 188, 160, b[1], 88, 32), st: on ? 'background:#FFFFFF;color:#1C1C21' : 'background:#1C1C21;color:#FFFFFF;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.45)', pick: function () { self.tap(step, i, td.names[i] + '. ' + td.subs[i]); } }; }) }); }
+    /* rounds of choose-one */
+    if (C.PICK[step]) { var pd = C.PICK[step], p = Object.assign({ i: 0, pick: null, miss: {}, done: {} }, s.pr[step] || {}), rr = pd.rounds[p.i], pAns = p.pick !== null, pOk = pAns && p.pick === rr.a, dark = rr.dark || pd.dark;
+      Object.assign(V, { pKick: pd.kick, pHead: p.fin ? T('Done') : (p.i + 1) + ' / ' + pd.rounds.length, pPrompt: rr.prompt,
+        pBars: pd.rounds.map(function (x, i) { return { c: p.done[i] ? (p.miss[i] ? '#FFD08A' : '#8EE0BE') : (i === p.i ? 'rgba(255,255,255,.7)' : 'rgba(255,255,255,.18)') }; }),
+        pHasImg: !(pd.hideImg && pAns), pImg: B(pOk && rr.imgA ? rr.imgA : rr.img), pImgAlt: rr.prompt, pImgH: pd.imgH, pImgBg: dark ? '#000000' : '#FFFFFF', pImgPop: '',
+        pAsk: !pAns && !p.fin, pFb: pAns && !p.fin, pAllDone: !!p.fin,
+        pOpts: rr.opts.map(function (t, i) { return { text: t, mark: 'ABCD'[i], st: 'background:#26262C;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);color:#FFFFFF', badge: 'background:rgba(255,255,255,.14);color:#FFFFFF', pick: function () { self.pickAns(step, i); } }; }),
+        pFbBg: pOk ? '#8EE0BE' : '#FFD2D2', pVerdict: pOk ? T('Correct.') : T('Not quite — here is the principle.'), pWhy: rr.why,
+        pActLabel: pOk ? (p.i + 1 < pd.rounds.length ? T('Next') : T('Done')) : T('Try again'), pAct: function () { self.pickNext(step); } }); }
+    /* flow card (same as Chapter 5, with the book's page 27) */
+    var fo = s.ftile != null ? FT[s.ftile] : null, fdd = fo ? FD[fo.od] : null, fpk = s.fpick, fGood = fo && fpk === fdd.ans;
+    Object.assign(V, {
+      fN: fN, fSideOn: B(FS.side_on), fTopOn: B(FS.top_on), fHint: fRight ? T('All four done. Swipe up.') : T('Tap each Off Base picture.'),
+      fRows: [['back', '▸ ' + T('Back')], ['fwd', '◂ ' + T('Forward')]].map(function (rw) { return { label: rw[1], tiles: FT.filter(function (t) { return t.od === rw[0]; }).map(function (t) { var i = FT.indexOf(t), done = !!(s.fdone || {})[t.id]; return { src: B(FS[t.img]), done: done, aria: FD[t.od].name + ' · ' + t.view, ring: done ? 'inset 0 0 0 2px #8EE0BE' : 'inset 0 0 0 2px rgba(255,255,255,.4)', pick: function () { self.hush(); self.setState({ ftile: i, fpick: null }); } }; }) }; }),
+      fOpen: !!fo, fpKick: fo ? (fpk === null ? T('Predict') : (fGood ? T('Correct') : T('Not quite'))) + ' · ' + fo.view : '',
+      fpTitle: fo ? (fGood ? fdd.name + '.' : fdd.name + '. ' + FQ.q) : '', fpSrc: fo ? B(FS[fo.img + (fGood ? '_a' : '')]) : '',
+      fpAsk: !!fo && !fGood && fpk === null, fpWrong: !!fo && fpk !== null && !fGood, fpRight: !!fGood,
+      fpWrongText: T('When the Hair is Over-Directed in one direction to be cut, the “Flow” will be in the opposite direction.'), fpAnswer: fdd ? fdd.line : '',
+      fpOpts: FQ.opts.map(function (t, i) { return { text: t, st: 'background:#EDEDF0;color:#14162A', pick: function () { if (self.state.fpick !== null) return; var ok = i === fdd.ans, first = self.state.ffirst == null, dn = Object.assign({}, self.state.fdone || {}), fresh = ok && !dn[fo.id]; if (ok) dn[fo.id] = 1; self.setState({ fpick: i, fdone: dn, ffirst: first ? ok : self.state.ffirst, pts: self.state.pts + (ok && first ? 5 : 0) + (fresh ? 1 : 0) }); self.hush(); self.sfx(ok ? 'tada' : 'buzz'); if (ok) { self.pop(); self.speak(fdd.line + ' ' + T('The reason why this happens is because shorter hair pushes longer hair.')); } } }; }),
+      fpAgain: function () { self.setState({ fpick: null }); }, fClose: function () { self.hush(); self.setState({ ftile: null, fpick: null }); }
+    });
+    /* knowledge check */
+    var why = fold(q.why, !!s.more['q' + s.qi]);
+    Object.assign(V, {
+      kIn: !s.qdone, kDone: s.qdone, kQ: { src: '', poster: B(q.img), topic: q.topic, prompt: q.prompt }, kAnswered: answered && !s.qdone,
+      kKick: inRev ? gL('Review what you missed') : T('Review · Knowledge check'), kHead: s.qdone ? T('Done') : (inRev ? (s.qrev.i + 1) + ' / ' + s.qrev.list.length : (s.qi + 1) + ' / ' + NQ),
+      kBars: Q.map(function (x, i) { var miss = s.qmiss.indexOf(i) >= 0; return { c: (i < s.qi || s.qdone || inRev) ? (miss ? '#FF8A8A' : '#8EE0BE') : (i === s.qi ? 'rgba(255,255,255,.7)' : 'rgba(255,255,255,.18)') }; }),
+      kOpts: q.opts.map(function (txt, i) { var picked = answered && i === s.qpick, isA = i === q.a; return { text: txt, mark: 'ABC'[i], st: picked ? (isA ? 'background:#8EE0BE;color:#14162A' : 'background:#FF8A8A;color:#14162A') : 'background:#26262C;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);color:#FFFFFF', badge: picked ? 'background:#14162A;color:#FFFFFF' : 'background:rgba(255,255,255,.14);color:#FFFFFF', pick: function () { if (self.state.qpick !== null) return; var miss = self.state.qmiss, Rv = self.state.qrev; var first = !Rv && miss.indexOf(self.state.qi) < 0; if (i !== q.a && first) miss = miss.concat([self.state.qi]); self.setState({ qpick: i, qmiss: miss, pts: self.state.pts + (i === q.a && first && !self.state.retake ? 5 : 0) }); self.hush(); self.sfx(i === q.a ? 'tada' : 'buzz'); if (i === q.a) self.pop(); } }; }),
+      kFbBg: right ? '#8EE0BE' : '#FFD2D2', kVerdict: right ? T('Correct.') : T('Not quite — here is the principle.'), kWhy: why.a, kHasMore: !!why.b, kMoreLbl: why.open ? LESS : MORE,
+      kMoreTap: function () { var m = Object.assign({}, self.state.more); m['q' + self.state.qi] = !m['q' + self.state.qi]; self.setState({ more: m }); },
+      kActLabel: right ? (inRev ? (s.qrev.i + 1 < s.qrev.list.length ? gL('Next missed question') : T('Done')) : (s.qi === NQ - 1 ? T('See results') : T('Next question'))) : T('Try again'),
+      kAct: function () { if (!right) { self.setState({ qpick: null }); return; } var Rv = self.state.qrev; if (Rv) { if (Rv.i + 1 < Rv.list.length) { var nq = Rv.list[Rv.i + 1]; self.speak(Q[nq].prompt); self.setState({ qrev: { list: Rv.list, i: Rv.i + 1 }, qi: nq, qpick: null, party: 0 }); } else self.setState({ qrev: null, reviewed: true, qdone: true, qpick: null, party: 0 }); return; } if (self.state.qi === NQ - 1) self.setState({ qdone: true, qpick: null, party: 0, qmiss0: self.state.qmiss0 == null ? self.state.qmiss.length : self.state.qmiss0 }); else { var nx = self.state.qi + 1; self.speak(Q[nx].prompt); self.setState({ qi: nx, qpick: null, party: 0 }); } },
+      kScore: (s.qdone || s.passed || s.qmiss0 != null) ? kScore : 0, kN: NQ,
+      kResults: Q.map(function (x, i) { var miss = s.qmiss.indexOf(i) >= 0; return { topic: (i + 1) + ' · ' + x.topic, label: miss ? (s.reviewed ? T('Reviewed') + ' ✓' : T('Needed a retry')) : T('First try'), c: miss ? (s.reviewed ? '#FFD08A' : '#FF8A8A') : '#8EE0BE' }; }),
+      kRestart: function () { self.speak(Q[0].prompt); self.setState({ qi: 0, qpick: null, qmiss: [], qdone: false, party: 0, retake: true, qrev: null, more: {} }); }
+    });
+    /* recap */
+    Object.assign(V, {
+      rTechs: R.map(function (t, i) { var o = s.rsel === i; return { step: t.step, label: t.label, tick: s.rseen[i] ? '✓' : '', on: o ? 'true' : 'false', st: neutral(o), pick: function () { var r = Object.assign({}, self.state.rseen), fresh = !r[i]; r[i] = 1; self.setState({ rsel: i, rseen: r, rAt: Date.now(), pts: self.state.pts + (fresh ? 1 : 0) }); self.speak(t.label + '. ' + t.text); } }; }),
+      rTitle: rCur ? rCur.label : T('Sectioning & Direction'), rText: rCur ? rCur.text : T('Tap each card. Say it out loud first.'), rPop: s.rAt && Date.now() - s.rAt < 400 ? 'animation:fadein .35s both' : ''
+    });
+    /* peek + navigation */
+    Object.assign(V, {
+      showPeek: step < DONE, peekLocked: locked, peekOpen: !locked && step < DONE,
+      peekBg: locked ? GREY : GRAD, peekKicker: locked ? T('Locked') : CC.kick, peekTitle: CC.title, peekTease: locked ? CC.need : CC.tease,
+      peekBlur: locked ? 'blur(3px)' : 'none', peekAria: locked ? CC.need : T('Next:') + ' ' + CC.title,
+      peekBtn: locked ? 'background:rgba(255,255,255,.18)' : 'background:#DA1F26;box-shadow:0 6px 18px rgba(218,31,38,.45);animation:peek 1.6s ease-in-out infinite',
+      peekAnim: locked ? 'opacity:.92' : 'animation:peek 2.4s ease-in-out infinite',
+      next: function () { if (!locked && step < DONE) self.go(step + 1); },
+      canBack: step > 0 && step < DONE && !inRev, back: function () { if (step > 0) self.go(step - 1); },
+      pkDown: function (e) { self._py = e.clientY; }, pkUp: function (e) { if (self._py != null && self._py - e.clientY > 30) { if (!locked && step < DONE) self.go(step + 1); } self._py = null; },
+      restart: function () { self.hush(); self._cele = false; self.setState(self.fresh()); }
+    });
+    var MAX = 3 + 3 + 2 + 2 + 2 + 15 + 3 + 4 + 2 + 2 + 20 + 9 + 25 + 25 + 4;
+    var complete = !!s.passed;
+    if (s.qdone && !s.passed && (missedN === 0 || s.reviewed) && !s.retake) { setTimeout(function () { if (!self.state.passed) self.setState({ passed: true }); }, 0); complete = true; }
+    V.revOn = s.qdone && missedN > 0 && !s.reviewed && !inRev; V.revLbl = gL('Review what you missed');
+    V.startRev = function () { var list = self.state.qmiss.slice(); if (!list.length) return; self.hush(); self.speak(Q[list[0]].prompt); self.setState({ qrev: { list: list, i: 0 }, qdone: false, qi: list[0], qpick: null, party: 0 }); if (self.state.step !== STEP_QUIZ) self.go(STEP_QUIZ); };
+    V.rwMax = MAX; V.rwComplete = complete; V.rwNot = !complete; V.rwStamp = gL('COMPLETE'); V.rwStampOp = complete ? 1 : 0; V.rwAlmost = gL('Almost there.'); V.rwReview = gL('Review what you missed'); V.rwRec = gL('Recommended next');
+    V.rwDoneK = complete ? T('Chapter complete') : gL('Not complete yet');
+    V.rwLeft = gL('Not complete yet') + (missedN && !s.reviewed ? ' · ' + (LG === 'ja' ? missedN + '問を復習' : missedN + ' ' + gL('to review')) : '');
+    if (!s.qdone || s.retake) V.rwLeft = gL('Not complete yet');
+    if (!complete && (!s.qdone || missedN === 0 || s.reviewed)) { V.startRev = function () { self.go(STEP_QUIZ); }; V.rwReview = T('Finish the knowledge check'); }
+    if (step === DONE && complete && !this._cele) { this._cele = true; setTimeout(function () { self.sfx('tada'); self.pop(); }, 500); }
+    if (step !== DONE) this._cele = false;
+    var TT = [Lx.t1a + ' ' + Lx.t1b].concat(CARDS.map(function (c) { return c.title; }));
+    var rec = { pts: s.pts, max: MAX, first: s.qdone || s.passed ? kScore : 0, qs: NQ, complete: step === DONE && complete, card: (step < DONE && !inRev) ? step : null, cards: 16, href: 'Ch3Deck.dc.html', sub: gL('Card') + ' ' + (Math.min(step, 15) + 1) + '/16 · ' + (TT[step] || '') };
+    var rk = JSON.stringify(rec); if (!(this.props && this.props.preview) && rk !== this._rk) { this._rk = rk; progLesson('3', rec); }
+    return V;
+  }
+}
+
+</script>
+
+</body></html>
