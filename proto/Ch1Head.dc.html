@@ -1,18 +1,487 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en"><head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="mahd-build" content="p2-12131925 2026-12-13">
-<link rel="icon" href="data:,">
-<title>Chapter 1 · Mapping the Head</title>
-<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}
-#bar{position:fixed;left:0;right:0;top:0;height:46px;display:flex;align-items:center;gap:10px;padding:0 12px;padding-top:env(safe-area-inset-top);background:#28272D;color:#fff;font:700 15px/1 -apple-system,Helvetica,Arial,sans-serif;z-index:2}
-#bar a{color:#fff;text-decoration:none;display:flex;align-items:center;min-height:44px;padding-right:8px;font-weight:700}
-#bar span{opacity:.75;font-weight:600;font-size:13px}
-#ch1{position:fixed;left:0;right:0;bottom:0;top:calc(46px + env(safe-area-inset-top));width:100%;height:calc(100% - 46px - env(safe-area-inset-top));border:0;display:block;background:#000}
-#mahd-build{position:fixed;right:4px;bottom:2px;z-index:99999;font:600 9px/1.2 -apple-system,Helvetica,Arial,sans-serif;color:rgba(255,255,255,.6);pointer-events:none}</style>
-<script>try{var p=JSON.parse(localStorage.getItem('mahd.progress')||'{}')||{};p.last={id:'1',card:null,href:'Ch1Head.dc.html',sub:'Chapter 1 · Mapping the Head'};localStorage.setItem('mahd.progress',JSON.stringify(p));}catch(e){}</script>
-</head><body>
-<div id="bar"><a href="ContentsWalletColor.dc.html" aria-label="Back to the wallet">&#8249; Wallet</a><span>Chapter 1 · Mapping the Head</span></div>
-<iframe id="ch1" src="../index.html?v=ch1-k-p2-12131925" title="Chapter 1 · The Head" allow="fullscreen"></iframe>
-<div id="mahd-build">build p2-12131925 · 2026-12-13</div>
-</body></html>
+<meta name="mahd-build" content="p2b-12131940 2026-12-13">
+<script>window.__resources={"https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js":"vendor/react.production.min.js?v=p2b-12131940","https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js":"vendor/react-dom.production.min.js?v=p2b-12131940"};(function(){var ic=document.createElement("link");ic.rel="icon";ic.href="data:,";document.head.appendChild(ic);function fit(){var w=window.innerWidth||390;document.documentElement.style.zoom=w<390?String(w/390):"";}fit();addEventListener("resize",fit);addEventListener("DOMContentLoaded",function(){var b=document.createElement("div");b.id="mahd-build";b.textContent="build p2b-12131940 · 2026-12-13";document.body.appendChild(b);});})();(function(){var MISS="head-coming-soon.svg";window.__mahdNoModel=false;
+function ov(c){if(!c||c.__mahdOv||!c.parentNode)return;c.__mahdOv=1;var p=c.parentNode;if(getComputedStyle(p).position==="static")p.style.position="relative";var d=document.createElement("div");d.className="mahd-3d-ph";d.style.cssText="position:absolute;left:"+c.offsetLeft+"px;top:"+c.offsetTop+"px;width:"+(c.offsetWidth||c.width)+"px;height:"+(c.offsetHeight||c.height)+"px;display:flex;align-items:center;justify-content:center;background:#3A393F;pointer-events:none;z-index:5;border-radius:inherit";d.innerHTML='<div style="padding:12px 16px;border:1.5px dashed rgba(255,255,255,.5);border-radius:14px;color:#F1F1F3;font:700 14px/1.3 Mulish,Helvetica,Arial,sans-serif;text-align:center">3D head coming soon</div>';p.appendChild(d);}
+function sweep(){var cs=document.querySelectorAll("canvas");for(var i=0;i<cs.length;i++)if(cs[i].__mahdGL)ov(cs[i]);}
+var gc=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(t){if(/webgl/.test(String(t))){this.__mahdGL=1;if(window.__mahdNoModel){var c=this;setTimeout(function(){ov(c);},0);}}return gc.apply(this,arguments);};
+var f=window.fetch;window.fetch=function(u){var s=typeof u==="string"?u:(u&&u.url)||"";if(s.indexOf(MISS)>=0){window.__mahdNoModel=true;setTimeout(sweep,0);setTimeout(sweep,400);return new Promise(function(){});}return f.apply(this,arguments);};})();</script>
+<style>html,body{background:#FFFFFF;overflow-x:hidden}#dc-root{max-width:390px;margin:0 auto}#mahd-build{position:fixed;right:4px;bottom:2px;z-index:99999;font:600 9px/1.2 -apple-system,Helvetica,Arial,sans-serif;color:rgba(40,39,45,.55);background:rgba(255,255,255,.7);padding:1px 4px;border-radius:4px;pointer-events:none}</style>
+<title>Chapter 1 · restyle — wireframe</title><script src="vendor/dc-runtime.js?v=p2b-12131940"></script><meta name="hz:slide-selector" content="[data-canvas-width]"><meta name="hz:canvas-width" content="2860"><meta name="hz:canvas-height" content="1300"><style id="c1mob">#c1bar{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:8px;height:52px;padding:0 10px;padding-top:env(safe-area-inset-top);background:#28272D;color:#fff;font:700 15px/1 -apple-system,Helvetica,Arial,sans-serif}#c1bar a{color:#fff;text-decoration:none;display:flex;align-items:center;min-height:44px;padding:0 6px}#c1bar .sp{flex:1}#c1bar button{min-width:44px;min-height:44px;border:0;border-radius:12px;background:rgba(255,255,255,.14);color:#fff;font:700 22px/1 -apple-system,Helvetica,Arial,sans-serif}#c1bar button[disabled]{opacity:.3}#c1bar #c1n{font-size:14px;min-width:44px;text-align:center}#dc-root [data-canvas-width="2860"]{padding-top:16px!important}#dc-root [data-canvas-width="2860"]{width:100vw!important;max-width:390px;padding-left:0!important;padding-right:0!important;overflow:hidden}#dc-root [data-canvas-width="2860"]>div:first-child{flex-direction:column!important;gap:16px!important}#dc-root [data-canvas-width="2860"]>div:first-child p{max-width:100%!important}#dc-root [data-canvas-width="2860"]>div:first-child *{width:auto!important;box-sizing:border-box}#c1row{overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:24px}#c1row>div{flex:0 0 auto;scroll-snap-align:start;scroll-snap-stop:always}</style><script>
+(function(){try{var p=JSON.parse(localStorage.getItem('mahd.progress')||'{}')||{};p.last={id:'1',card:null,href:'Ch1Head.dc.html',sub:'Chapter 1 · restyle — wireframe'};localStorage.setItem('mahd.progress',JSON.stringify(p));}catch(e){}
+function init(){var row=document.getElementById('c1row');if(!row)return;
+var bar=document.createElement('div');bar.id='c1bar';
+bar.innerHTML='<a href="ContentsWalletColor.dc.html" aria-label="Back to the wallet">&#8249; Wallet</a><span class="sp"></span><button id="c1prev" aria-label="Previous screen">&#8249;</button><span id="c1n"></span><button id="c1next" aria-label="Next screen">&#8250;</button>';
+document.body.insertBefore(bar,document.body.firstChild);
+var cols=[].slice.call(row.children), n=document.getElementById('c1n'), bp=document.getElementById('c1prev'), bn=document.getElementById('c1next');
+function cur(){var x=row.scrollLeft,best=0,bd=1e9;cols.forEach(function(c,i){var d=Math.abs(c.offsetLeft-cols[0].offsetLeft-x);if(d<bd){bd=d;best=i;}});return best;}
+function upd(){var i=cur();n.textContent=(i+1)+' / '+cols.length;bp.disabled=i===0;bn.disabled=i===cols.length-1;}
+function go(d){var i=Math.max(0,Math.min(cols.length-1,cur()+d));row.scrollTo({left:cols[i].offsetLeft-cols[0].offsetLeft,behavior:'smooth'});}
+bp.onclick=function(){go(-1);};bn.onclick=function(){go(1);};
+row.addEventListener('scroll',function(){clearTimeout(row._t);row._t=setTimeout(upd,80);});upd();}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(init,300);});else setTimeout(init,300);
+})();
+</script></head>
+<body><x-dc><helmet><style>/* cyrillic-ext */
+
+/* cyrillic */
+
+/* vietnamese */
+
+/* latin-ext */
+
+/* latin */
+@font-face {
+  font-family: 'Mulish';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/50220d00.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+
+/* cyrillic */
+
+/* vietnamese */
+
+/* latin-ext */
+
+/* latin */
+@font-face {
+  font-family: 'Mulish';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/50220d00.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+
+/* cyrillic */
+
+/* vietnamese */
+
+/* latin-ext */
+
+/* latin */
+@font-face {
+  font-family: 'Mulish';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/50220d00.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+
+/* cyrillic */
+
+/* vietnamese */
+
+/* latin-ext */
+
+/* latin */
+@font-face {
+  font-family: 'Mulish';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/50220d00.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+
+/* cyrillic */
+
+/* vietnamese */
+
+/* latin-ext */
+
+/* latin */
+@font-face {
+  font-family: 'Mulish';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("fonts/50220d00.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/3004e527.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/f92ee388.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/eb17caff.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/e58ff473.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* math */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/1097956f.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0302-0303, U+0305, U+0307-0308, U+0310, U+0312, U+0315, U+031A, U+0326-0327, U+032C, U+032F-0330, U+0332-0333, U+0338, U+033A, U+0346, U+034D, U+0391-03A1, U+03A3-03A9, U+03B1-03C9, U+03D1, U+03D5-03D6, U+03F0-03F1, U+03F4-03F5, U+2016-2017, U+2034-2038, U+203C, U+2040, U+2043, U+2047, U+2050, U+2057, U+205F, U+2070-2071, U+2074-209F, U+20D0-20DC, U+20E1, U+20E5-20EF, U+2100-2112, U+2114-2115, U+2117-2121, U+2123-214F, U+2190, U+2192, U+2194-21AE, U+21B0-21E5, U+21F1-21F2, U+21F4-2211, U+2213-2214, U+2216-22FF, U+2308-230B, U+2310, U+2319, U+231C-2321, U+2336-237A, U+237C, U+2395, U+239B-23B7, U+23D0, U+23DC-23E1, U+2474-2475, U+25AF, U+25B3, U+25B7, U+25BD, U+25C1, U+25CA, U+25CC, U+25FB, U+266D-266F, U+27C0-27FF, U+2900-2AFF, U+2B0E-2B11, U+2B30-2B4C, U+2BFE, U+3030, U+FF5B, U+FF5D, U+1D400-1D7FF, U+1EE00-1EEFF;
+}
+/* symbols */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/8feefe1e.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0001-000C, U+000E-001F, U+007F-009F, U+20DD-20E0, U+20E2-20E4, U+2150-218F, U+2190, U+2192, U+2194-2199, U+21AF, U+21E6-21F0, U+21F3, U+2218-2219, U+2299, U+22C4-22C6, U+2300-243F, U+2440-244A, U+2460-24FF, U+25A0-27BF, U+2800-28FF, U+2921-2922, U+2981, U+29BF, U+29EB, U+2B00-2BFF, U+4DC0-4DFF, U+FFF9-FFFB, U+10140-1018E, U+10190-1019C, U+101A0, U+101D0-101FD, U+102E0-102FB, U+10E60-10E7E, U+1D2C0-1D2D3, U+1D2E0-1D37F, U+1F000-1F0FF, U+1F100-1F1AE, U+1F1E6-1F1FF, U+1F30D-1F30F, U+1F315, U+1F31C, U+1F31E, U+1F320-1F32C, U+1F336, U+1F378, U+1F37D, U+1F382, U+1F393-1F39F, U+1F3A7-1F3A8, U+1F3AC-1F3AF, U+1F3C2, U+1F3C4-1F3C6, U+1F3CA-1F3CE, U+1F3D4-1F3E0, U+1F3ED, U+1F3F1-1F3F3, U+1F3F5-1F3F7, U+1F408, U+1F415, U+1F41F, U+1F426, U+1F43F, U+1F441-1F442, U+1F444, U+1F446-1F449, U+1F44C-1F44E, U+1F453, U+1F46A, U+1F47D, U+1F4A3, U+1F4B0, U+1F4B3, U+1F4B9, U+1F4BB, U+1F4BF, U+1F4C8-1F4CB, U+1F4D6, U+1F4DA, U+1F4DF, U+1F4E3-1F4E6, U+1F4EA-1F4ED, U+1F4F7, U+1F4F9-1F4FB, U+1F4FD-1F4FE, U+1F503, U+1F507-1F50B, U+1F50D, U+1F512-1F513, U+1F53E-1F54A, U+1F54F-1F5FA, U+1F610, U+1F650-1F67F, U+1F687, U+1F68D, U+1F691, U+1F694, U+1F698, U+1F6AD, U+1F6B2, U+1F6B9-1F6BA, U+1F6BC, U+1F6C6-1F6CF, U+1F6D3-1F6D7, U+1F6E0-1F6EA, U+1F6F0-1F6F3, U+1F6F7-1F6FC, U+1F700-1F80B, U+1F810-1F847, U+1F850-1F859, U+1F860-1F887, U+1F890-1F8AD, U+1F8B0-1F8BB, U+1F8C0-1F8C1, U+1F8D0-1F8D8, U+1F900-1F90B, U+1F93B, U+1F946, U+1F984, U+1F996, U+1F9E9, U+1FA00-1FA6F, U+1FA70-1FA7C, U+1FA80-1FAC6, U+1FAC8, U+1FACC-1FADD, U+1FADF-1FAEB, U+1FAEF-1FAFA, U+1FB00-1FBFF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/3860f0d8.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/a6323dda.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/665db5e1.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/3004e527.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/f92ee388.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/eb17caff.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/e58ff473.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* math */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/1097956f.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0302-0303, U+0305, U+0307-0308, U+0310, U+0312, U+0315, U+031A, U+0326-0327, U+032C, U+032F-0330, U+0332-0333, U+0338, U+033A, U+0346, U+034D, U+0391-03A1, U+03A3-03A9, U+03B1-03C9, U+03D1, U+03D5-03D6, U+03F0-03F1, U+03F4-03F5, U+2016-2017, U+2034-2038, U+203C, U+2040, U+2043, U+2047, U+2050, U+2057, U+205F, U+2070-2071, U+2074-209F, U+20D0-20DC, U+20E1, U+20E5-20EF, U+2100-2112, U+2114-2115, U+2117-2121, U+2123-214F, U+2190, U+2192, U+2194-21AE, U+21B0-21E5, U+21F1-21F2, U+21F4-2211, U+2213-2214, U+2216-22FF, U+2308-230B, U+2310, U+2319, U+231C-2321, U+2336-237A, U+237C, U+2395, U+239B-23B7, U+23D0, U+23DC-23E1, U+2474-2475, U+25AF, U+25B3, U+25B7, U+25BD, U+25C1, U+25CA, U+25CC, U+25FB, U+266D-266F, U+27C0-27FF, U+2900-2AFF, U+2B0E-2B11, U+2B30-2B4C, U+2BFE, U+3030, U+FF5B, U+FF5D, U+1D400-1D7FF, U+1EE00-1EEFF;
+}
+/* symbols */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/8feefe1e.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0001-000C, U+000E-001F, U+007F-009F, U+20DD-20E0, U+20E2-20E4, U+2150-218F, U+2190, U+2192, U+2194-2199, U+21AF, U+21E6-21F0, U+21F3, U+2218-2219, U+2299, U+22C4-22C6, U+2300-243F, U+2440-244A, U+2460-24FF, U+25A0-27BF, U+2800-28FF, U+2921-2922, U+2981, U+29BF, U+29EB, U+2B00-2BFF, U+4DC0-4DFF, U+FFF9-FFFB, U+10140-1018E, U+10190-1019C, U+101A0, U+101D0-101FD, U+102E0-102FB, U+10E60-10E7E, U+1D2C0-1D2D3, U+1D2E0-1D37F, U+1F000-1F0FF, U+1F100-1F1AE, U+1F1E6-1F1FF, U+1F30D-1F30F, U+1F315, U+1F31C, U+1F31E, U+1F320-1F32C, U+1F336, U+1F378, U+1F37D, U+1F382, U+1F393-1F39F, U+1F3A7-1F3A8, U+1F3AC-1F3AF, U+1F3C2, U+1F3C4-1F3C6, U+1F3CA-1F3CE, U+1F3D4-1F3E0, U+1F3ED, U+1F3F1-1F3F3, U+1F3F5-1F3F7, U+1F408, U+1F415, U+1F41F, U+1F426, U+1F43F, U+1F441-1F442, U+1F444, U+1F446-1F449, U+1F44C-1F44E, U+1F453, U+1F46A, U+1F47D, U+1F4A3, U+1F4B0, U+1F4B3, U+1F4B9, U+1F4BB, U+1F4BF, U+1F4C8-1F4CB, U+1F4D6, U+1F4DA, U+1F4DF, U+1F4E3-1F4E6, U+1F4EA-1F4ED, U+1F4F7, U+1F4F9-1F4FB, U+1F4FD-1F4FE, U+1F503, U+1F507-1F50B, U+1F50D, U+1F512-1F513, U+1F53E-1F54A, U+1F54F-1F5FA, U+1F610, U+1F650-1F67F, U+1F687, U+1F68D, U+1F691, U+1F694, U+1F698, U+1F6AD, U+1F6B2, U+1F6B9-1F6BA, U+1F6BC, U+1F6C6-1F6CF, U+1F6D3-1F6D7, U+1F6E0-1F6EA, U+1F6F0-1F6F3, U+1F6F7-1F6FC, U+1F700-1F80B, U+1F810-1F847, U+1F850-1F859, U+1F860-1F887, U+1F890-1F8AD, U+1F8B0-1F8BB, U+1F8C0-1F8C1, U+1F8D0-1F8D8, U+1F900-1F90B, U+1F93B, U+1F946, U+1F984, U+1F996, U+1F9E9, U+1FA00-1FA6F, U+1FA70-1FA7C, U+1FA80-1FAC6, U+1FAC8, U+1FACC-1FADD, U+1FADF-1FAEB, U+1FAEF-1FAFA, U+1FB00-1FBFF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/3860f0d8.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/a6323dda.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/665db5e1.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/3004e527.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/f92ee388.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/eb17caff.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/e58ff473.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* math */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/1097956f.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0302-0303, U+0305, U+0307-0308, U+0310, U+0312, U+0315, U+031A, U+0326-0327, U+032C, U+032F-0330, U+0332-0333, U+0338, U+033A, U+0346, U+034D, U+0391-03A1, U+03A3-03A9, U+03B1-03C9, U+03D1, U+03D5-03D6, U+03F0-03F1, U+03F4-03F5, U+2016-2017, U+2034-2038, U+203C, U+2040, U+2043, U+2047, U+2050, U+2057, U+205F, U+2070-2071, U+2074-209F, U+20D0-20DC, U+20E1, U+20E5-20EF, U+2100-2112, U+2114-2115, U+2117-2121, U+2123-214F, U+2190, U+2192, U+2194-21AE, U+21B0-21E5, U+21F1-21F2, U+21F4-2211, U+2213-2214, U+2216-22FF, U+2308-230B, U+2310, U+2319, U+231C-2321, U+2336-237A, U+237C, U+2395, U+239B-23B7, U+23D0, U+23DC-23E1, U+2474-2475, U+25AF, U+25B3, U+25B7, U+25BD, U+25C1, U+25CA, U+25CC, U+25FB, U+266D-266F, U+27C0-27FF, U+2900-2AFF, U+2B0E-2B11, U+2B30-2B4C, U+2BFE, U+3030, U+FF5B, U+FF5D, U+1D400-1D7FF, U+1EE00-1EEFF;
+}
+/* symbols */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/8feefe1e.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0001-000C, U+000E-001F, U+007F-009F, U+20DD-20E0, U+20E2-20E4, U+2150-218F, U+2190, U+2192, U+2194-2199, U+21AF, U+21E6-21F0, U+21F3, U+2218-2219, U+2299, U+22C4-22C6, U+2300-243F, U+2440-244A, U+2460-24FF, U+25A0-27BF, U+2800-28FF, U+2921-2922, U+2981, U+29BF, U+29EB, U+2B00-2BFF, U+4DC0-4DFF, U+FFF9-FFFB, U+10140-1018E, U+10190-1019C, U+101A0, U+101D0-101FD, U+102E0-102FB, U+10E60-10E7E, U+1D2C0-1D2D3, U+1D2E0-1D37F, U+1F000-1F0FF, U+1F100-1F1AE, U+1F1E6-1F1FF, U+1F30D-1F30F, U+1F315, U+1F31C, U+1F31E, U+1F320-1F32C, U+1F336, U+1F378, U+1F37D, U+1F382, U+1F393-1F39F, U+1F3A7-1F3A8, U+1F3AC-1F3AF, U+1F3C2, U+1F3C4-1F3C6, U+1F3CA-1F3CE, U+1F3D4-1F3E0, U+1F3ED, U+1F3F1-1F3F3, U+1F3F5-1F3F7, U+1F408, U+1F415, U+1F41F, U+1F426, U+1F43F, U+1F441-1F442, U+1F444, U+1F446-1F449, U+1F44C-1F44E, U+1F453, U+1F46A, U+1F47D, U+1F4A3, U+1F4B0, U+1F4B3, U+1F4B9, U+1F4BB, U+1F4BF, U+1F4C8-1F4CB, U+1F4D6, U+1F4DA, U+1F4DF, U+1F4E3-1F4E6, U+1F4EA-1F4ED, U+1F4F7, U+1F4F9-1F4FB, U+1F4FD-1F4FE, U+1F503, U+1F507-1F50B, U+1F50D, U+1F512-1F513, U+1F53E-1F54A, U+1F54F-1F5FA, U+1F610, U+1F650-1F67F, U+1F687, U+1F68D, U+1F691, U+1F694, U+1F698, U+1F6AD, U+1F6B2, U+1F6B9-1F6BA, U+1F6BC, U+1F6C6-1F6CF, U+1F6D3-1F6D7, U+1F6E0-1F6EA, U+1F6F0-1F6F3, U+1F6F7-1F6FC, U+1F700-1F80B, U+1F810-1F847, U+1F850-1F859, U+1F860-1F887, U+1F890-1F8AD, U+1F8B0-1F8BB, U+1F8C0-1F8C1, U+1F8D0-1F8D8, U+1F900-1F90B, U+1F93B, U+1F946, U+1F984, U+1F996, U+1F9E9, U+1FA00-1FA6F, U+1FA70-1FA7C, U+1FA80-1FAC6, U+1FAC8, U+1FACC-1FADD, U+1FADF-1FAEB, U+1FAEF-1FAFA, U+1FB00-1FBFF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/3860f0d8.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/a6323dda.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("fonts/665db5e1.woff2?v=p2b-12131940") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style><style>body{margin:0} *{box-sizing:border-box}</style></helmet>
+<div style="width:2860px;box-sizing:border-box;padding:40px;background:#FFFFFF;font-family:Mulish, sans-serif;color:#28272D;display:flex;flex-direction:column;gap:28px" data-canvas-width="2860" data-canvas-height="1300" data-document-role="page" data-label="Chapter 1 · restyle — wireframe">
+<div style="display:flex;justify-content:space-between;gap:40px;align-items:flex-start">
+<div><div style="font:700 12px/1.3 Mulish, sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#DA1F26">Chapter 1 · restyle · English only for now</div>
+<h2 style="margin:6px 0 0;font:700 32px/1.2 Roboto, sans-serif">Chapter 1 in the book's look — wireframe</h2>
+<p style="margin:8px 0 0;font:400 15px/1.55 Mulish, sans-serif;color:#45444B;max-width:1000px">Same lessons, same words, same 3D head. Only the look and the rewards change: near-black page, chapter-blue cover and card edges, red pill buttons, neutral answer tiles, 🎉 tada on right answers, stars, a review round and the reward card — the same as Chapters 2–5. Star numbers shown are examples.</p></div>
+<div style="width:900px;border:1px dashed #DA1F26;padding:14px 16px;font:400 14px/1.6 Mulish, sans-serif;color:#DA1F26">
+<div style="font-weight:700;margin-bottom:4px">[ QUESTIONS FOR MICHAEL ]</div>
+<div>1. Chapter title inside the chapter: "The Head" (today) or "Mapping the Head" (wallet)?</div>
+<div>2. Lesson 2.1 "Mapping a Haircut" was the 5th row of this chapter and opened the old 2.1 deck, which is no longer on the canvas. Drop that row, or keep it pointing somewhere else?</div>
+<div>3. Warm-up taps (Tap the Crown / Occipital / Nape): tada + stars on a right tap too, or only for the 7 test questions?</div>
+<div>4. Today a test answer just fades out with no right/wrong. OK to show mint ✓ / red ✕ like the other chapters?</div>
+</div></div>
+<div id="c1row" style="display:flex;gap:40px;align-items:flex-start"><div style="display:flex;flex-direction:column;gap:10px;width:390px">
+<div style="font:700 12px/1.3 Mulish, sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#5F5E66">1 · Chapter path (opens the chapter)</div>
+<div style="width:390px;height:844px;background:#0E0E11;position:relative;overflow:hidden;font-family:Roboto, sans-serif"><div style="position:absolute;top:34px;left:12px;width:32px;height:32px;color:#FFF;display:flex;align-items:center;justify-content:center;font:700 18px/1 Roboto">✕</div>
+<div style="position:absolute;top:34px;right:16px;font:800 13px/32px Mulish, sans-serif;color:#FFD54A">★ 9 / 44</div>
+<div style="position:absolute;left:16px;right:16px;top:80px;height:250px;border-radius:28px;background:radial-gradient(130% 100% at 50% 30%, #7FB2FF 0%, #5B4BFF 52%, #24168A 100%);overflow:hidden;padding:22px">
+<div style="position:absolute;right:8px;top:-24px;font:900 170px/1 Roboto, sans-serif;color:rgba(255,255,255,.16)">1</div>
+<div style="font:800 11px/1 Mulish, sans-serif;letter-spacing:.2em;color:#D7E2FF">CHAPTER 1</div>
+<div style="margin-top:10px;font:900 34px/1.05 Roboto, sans-serif;color:#FFF">The Head</div>
+<div style="position:absolute;left:22px;bottom:22px;right:22px;font:700 14px/1.4 Mulish, sans-serif;color:#D7E2FF">[ title: The Head, or Mapping the Head? ]</div></div>
+<div style="position:absolute;left:16px;right:16px;top:346px;display:flex;flex-direction:column;gap:10px"><div style="display:flex;align-items:center;gap:14px;background:#1C1C21;border-radius:20px;box-shadow:inset 0 3px 0 #7FB2FF;padding:14px 16px">
+<div style="width:30px;height:30px;border-radius:50%;flex:none;background:#8EE0BE;display:flex;align-items:center;justify-content:center;color:#0E3B2C;font:900 14px/1 Roboto">✓</div>
+<div style="flex:1"><div style="font:800 11px/1 Mulish, sans-serif;letter-spacing:.16em;color:#9A99A3">LESSON 1.1</div><div style="margin-top:4px;font:800 17px/1.2 Roboto, sans-serif;color:#FFF">Bones of the Head</div></div>
+<div style="font:800 12px/1 Mulish, sans-serif;color:#FFD54A">★ 9</div></div><div style="display:flex;align-items:center;gap:14px;background:#1C1C21;border-radius:20px;box-shadow:inset 0 3px 0 #7FB2FF;padding:14px 16px">
+<div style="width:30px;height:30px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 2px #FFF;display:flex;align-items:center;justify-content:center;color:#0E3B2C;font:900 14px/1 Roboto"></div>
+<div style="flex:1"><div style="font:800 11px/1 Mulish, sans-serif;letter-spacing:.16em;color:#9A99A3">LESSON 1.2</div><div style="margin-top:4px;font:800 17px/1.2 Roboto, sans-serif;color:#FFF">Invisible Lines</div></div>
+<div style="font:800 12px/1 Mulish, sans-serif;color:#FFD54A"></div></div><div style="display:flex;align-items:center;gap:14px;background:#1C1C21;border-radius:20px;box-shadow:inset 0 3px 0 #3A3944;padding:14px 16px">
+<div style="width:30px;height:30px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center;color:#0E3B2C;font:900 14px/1 Roboto"></div>
+<div style="flex:1"><div style="font:800 11px/1 Mulish, sans-serif;letter-spacing:.16em;color:#9A99A3">LESSON 1.3</div><div style="margin-top:4px;font:800 17px/1.2 Roboto, sans-serif;color:#77767F">Invisible Planes</div></div>
+<div style="font:800 12px/1 Mulish, sans-serif;color:#FFD54A"></div></div><div style="display:flex;align-items:center;gap:14px;background:#1C1C21;border-radius:20px;box-shadow:inset 0 3px 0 #3A3944;padding:14px 16px">
+<div style="width:30px;height:30px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.3);display:flex;align-items:center;justify-content:center;color:#0E3B2C;font:900 14px/1 Roboto"></div>
+<div style="flex:1"><div style="font:800 11px/1 Mulish, sans-serif;letter-spacing:.16em;color:#9A99A3">CHAPTER 1 TEST</div><div style="margin-top:4px;font:800 17px/1.2 Roboto, sans-serif;color:#77767F">7 questions</div></div>
+<div style="font:800 12px/1 Mulish, sans-serif;color:#FFD54A"></div></div></div>
+<div style="position:absolute;left:24px;right:24px;bottom:34px;height:54px;border-radius:999px;background:#DA1F26;color:#FFF;display:flex;align-items:center;justify-content:center;font:800 17px/1 Roboto, sans-serif">Continue · 1.2</div></div>
+<ul style="margin:0;padding-left:18px;font:400 14px/1.5 Mulish, sans-serif;color:#45444B"><li>Blue chapter-colour cover card, like the other chapters' first card.</li><li>Lessons become charcoal rows with the blue top edge; ✓ when done, stars earned per lesson.</li><li>Main button = red pill. Same order and names as today.</li></ul></div><div style="display:flex;flex-direction:column;gap:10px;width:390px">
+<div style="font:700 12px/1.3 Mulish, sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#5F5E66">2 · Lesson step (1.1 zones)</div>
+<div style="width:390px;height:844px;background:#0E0E11;position:relative;overflow:hidden;font-family:Roboto, sans-serif"><div style="position:absolute;top:18px;left:16px;right:16px;display:flex;gap:4px"><div style="flex:1;height:3px;border-radius:2px;background:#7FB2FF"></div><div style="flex:1;height:3px;border-radius:2px;background:#7FB2FF"></div><div style="flex:1;height:3px;border-radius:2px;background:#7FB2FF"></div><div style="flex:1;height:3px;border-radius:2px;background:#3A3944"></div><div style="flex:1;height:3px;border-radius:2px;background:#3A3944"></div><div style="flex:1;height:3px;border-radius:2px;background:#3A3944"></div><div style="flex:1;height:3px;border-radius:2px;background:#3A3944"></div><div style="flex:1;height:3px;border-radius:2px;background:#3A3944"></div></div>
+<div style="position:absolute;top:34px;left:12px;right:16px;height:36px;display:flex;align-items:center;gap:10px">
+<div style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;color:#FFF;font:700 18px/1 Roboto, sans-serif">✕</div>
+<div style="flex:1;text-align:center;font:800 11px/1 Mulish, sans-serif;letter-spacing:.14em;color:#FFFFFF">CHAPTER 1 · THE HEAD</div>
+<div style="font:800 13px/1 Mulish, sans-serif;color:#FFD54A">★ 12</div></div><div style="position:absolute;left:16px;right:16px;top:86px;background:#1C1C21;border-radius:26px;box-shadow:inset 0 3px 0 #7FB2FF;padding:18px 18px 16px">
+<div style="font:800 11px/1 Mulish, sans-serif;letter-spacing:.2em;color:#7FB2FF">LESSON 1.1 · BONES OF THE HEAD</div>
+<div style="margin-top:8px;font:900 24px/1.15 Roboto, sans-serif;color:#FFFFFF">Crown</div>
+</div><div style="position:absolute;left:16px;right:16px;top:220px;height:500px;border:1px dashed #4A4955;border-radius:20px;display:flex;align-items:center;justify-content:center;color:#77767F;font:700 12px/1.3 Mulish, sans-serif;letter-spacing:.12em;text-transform:uppercase">
+<svg width="120" height="150" sc-camel-view-box="0 0 120 150" fill="none" stroke="#5A5966" stroke-width="2"><ellipse cx="60" cy="62" rx="42" ry="52"></ellipse><path d="M40 112 Q60 132 80 112"></path><path d="M48 128 L46 150 M72 128 L74 150"></path></svg>
+<div style="position:absolute;bottom:12px">3D head · unchanged</div></div><div style="position:absolute;left:24px;right:24px;bottom:34px;height:54px;border-radius:999px;background:#DA1F26;color:#FFF;display:flex;align-items:center;justify-content:center;font:800 17px/1 Roboto, sans-serif">Next</div></div>
+<ul style="margin:0;padding-left:18px;font:400 14px/1.5 Mulish, sans-serif;color:#45444B"><li>The big line now sits in a charcoal card with the blue edge; words unchanged.</li><li>3D head stays exactly as built, now on the same near-black page as the other chapters.</li><li>White button → red pill.</li></ul></div><div style="display:flex;flex-direction:column;gap:10px;width:390px">
+<div style="font:700 12px/1.3 Mulish, sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#5F5E66">3 · Warm-up tap, right zone</div>
+<div style="width:390px;height:844px;background:#0E0E11;position:relative;overflow:hidden;font-family:Roboto, sans-serif"><div style="position:absolute;top:18px;left:16px;right:16px;display:flex;gap:4px"><div style="flex:1;height:3px;border-radius:2px;background:#7FB2FF"></div><div style="flex:1;height:3px;border-radius:2px;background:#7FB2FF"></div><div style="flex:1;height:3px;border-radius:2px;background:#3A3944"></div><div style="flex:1;height:3px;border-radius:2px;background:#3A3944"></div><div style="flex:1;height:3px;border-radius:2px;background:#3A3944"></div><div style="flex:1;height:3px;border-radius:2px;background:#3A3944"></div><div style="flex:1;height:3px;border-radius:2px;background:#3A3944"></div><div style="flex:1;height:3px;border-radius:2px;background:#3A3944"></div></div>
+<div style="position:absolute;top:34px;left:12px;right:16px;height:36px;display:flex;align-items:center;gap:10px">
+<div style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;color:#FFF;font:700 18px/1 Roboto, sans-serif">✕</div>
+<div style="flex:1;text-align:center;font:800 11px/1 Mulish, sans-serif;letter-spacing:.14em;color:#FFFFFF">CHAPTER 1 · THE HEAD</div>
+<div style="font:800 13px/1 Mulish, sans-serif;color:#FFD54A">★ 17</div></div><div style="position:absolute;left:16px;right:16px;top:86px;background:#1C1C21;border-radius:26px;box-shadow:inset 0 3px 0 #7FB2FF;padding:18px 18px 16px">
+<div style="font:800 11px/1 Mulish, sans-serif;letter-spacing:.2em;color:#7FB2FF">LET'S SEE WHAT YOU ALREADY KNOW</div>
+<div style="margin-top:8px;font:900 24px/1.15 Roboto, sans-serif;color:#FFFFFF">Tap the Crown.</div>
+</div><div style="position:absolute;left:16px;right:16px;top:220px;height:520px;border:1px dashed #4A4955;border-radius:20px;display:flex;align-items:center;justify-content:center;color:#77767F;font:700 12px/1.3 Mulish, sans-serif;letter-spacing:.12em;text-transform:uppercase">
+<svg width="120" height="150" sc-camel-view-box="0 0 120 150" fill="none" stroke="#5A5966" stroke-width="2"><ellipse cx="60" cy="62" rx="42" ry="52"></ellipse><path d="M40 112 Q60 132 80 112"></path><path d="M48 128 L46 150 M72 128 L74 150"></path></svg>
+<div style="position:absolute;bottom:12px">Crown lights up</div></div><div style="position:absolute;left:0;right:0;top:300px;text-align:center;font:900 64px/1 Roboto, sans-serif">🎉</div>
+<div style="position:absolute;left:60px;top:250px;font-size:30px">✨</div><div style="position:absolute;right:70px;top:230px;font-size:28px">⭐</div><div style="position:absolute;left:110px;top:200px;font-size:24px">🎊</div><div style="position:absolute;right:120px;top:190px;font-size:26px">✨</div>
+<div style="position:absolute;left:0;right:0;top:380px;text-align:center;font:900 22px/1 Roboto, sans-serif;color:#FFD54A">+5 ★</div></div>
+<ul style="margin:0;padding-left:18px;font:400 14px/1.5 Mulish, sans-serif;color:#45444B"><li>Right tap: 🎉 tada, confetti and sound, +5 ★ on the first try.</li><li>Wrong tap: zone dims as today, no stars, the student taps again? [ question 3 ]</li></ul></div><div style="display:flex;flex-direction:column;gap:10px;width:390px">
+<div style="font:700 12px/1.3 Mulish, sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#5F5E66">4 · Chapter 1 Test question</div>
+<div style="width:390px;height:844px;background:#0E0E11;position:relative;overflow:hidden;font-family:Roboto, sans-serif"><div style="position:absolute;top:18px;left:16px;right:16px;display:flex;gap:4px"><div style="flex:1;height:3px;border-radius:2px;background:#7FB2FF"></div><div style="flex:1;height:3px;border-radius:2px;background:#7FB2FF"></div><div style="flex:1;height:3px;border-radius:2px;background:#3A3944"></div><div style="flex:1;height:3px;border-radius:2px;background:#3A3944"></div><div style="flex:1;height:3px;border-radius:2px;background:#3A3944"></div><div style="flex:1;height:3px;border-radius:2px;background:#3A3944"></div><div style="flex:1;height:3px;border-radius:2px;background:#3A3944"></div></div>
+<div style="position:absolute;top:34px;left:12px;right:16px;height:36px;display:flex;align-items:center;gap:10px">
+<div style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;color:#FFF;font:700 18px/1 Roboto, sans-serif">✕</div>
+<div style="flex:1;text-align:center;font:800 11px/1 Mulish, sans-serif;letter-spacing:.14em;color:#FFFFFF">CHAPTER 1 TEST</div>
+<div style="font:800 13px/1 Mulish, sans-serif;color:#FFD54A">★ 17</div></div><div style="position:absolute;left:16px;right:16px;top:86px;background:#1C1C21;border-radius:26px;box-shadow:inset 0 3px 0 #7FB2FF;padding:18px 18px 16px">
+<div style="font:800 11px/1 Mulish, sans-serif;letter-spacing:.2em;color:#7FB2FF">QUESTION 3 / 7</div>
+<div style="margin-top:8px;font:900 24px/1.15 Roboto, sans-serif;color:#FFFFFF">Why can't you treat the occipital area the same on every client?</div>
+</div><div style="position:absolute;left:16px;right:16px;top:250px;height:230px;border:1px dashed #4A4955;border-radius:20px;display:flex;align-items:center;justify-content:center;color:#77767F;font:700 12px/1.3 Mulish, sans-serif;letter-spacing:.12em;text-transform:uppercase">
+<svg width="120" height="150" sc-camel-view-box="0 0 120 150" fill="none" stroke="#5A5966" stroke-width="2"><ellipse cx="60" cy="62" rx="42" ry="52"></ellipse><path d="M40 112 Q60 132 80 112"></path><path d="M48 128 L46 150 M72 128 L74 150"></path></svg>
+<div style="position:absolute;bottom:12px">3D head · unchanged</div></div><div style="position:absolute;left:16px;right:16px;bottom:34px;display:flex;flex-direction:column;gap:8px"><div style="min-height:54px;border-radius:16px;background:#26262C;box-shadow:inset 0 0 0 2px rgba(255,255,255,.12);color:#FFFFFF;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 14px;font:700 15px/1.3 Mulish, sans-serif">Because everyone has a different hair color.</div><div style="min-height:54px;border-radius:16px;background:#26262C;box-shadow:inset 0 0 0 2px rgba(255,255,255,.12);color:#FFFFFF;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 14px;font:700 15px/1.3 Mulish, sans-serif">Because it can stick out more on one person and be flatter on another.</div><div style="min-height:54px;border-radius:16px;background:#26262C;box-shadow:inset 0 0 0 2px rgba(255,255,255,.12);color:#FFFFFF;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 14px;font:700 15px/1.3 Mulish, sans-serif">Because the hair always grows longer at the back.</div></div></div>
+<ul style="margin:0;padding-left:18px;font:400 14px/1.5 Mulish, sans-serif;color:#45444B"><li>Answers become neutral tiles (today: white outline boxes).</li><li>Question words and answers unchanged.</li></ul></div><div style="display:flex;flex-direction:column;gap:10px;width:390px">
+<div style="font:700 12px/1.3 Mulish, sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#5F5E66">5 · Right answer → tada</div>
+<div style="width:390px;height:844px;background:#0E0E11;position:relative;overflow:hidden;font-family:Roboto, sans-serif"><div style="position:absolute;top:18px;left:16px;right:16px;display:flex;gap:4px"><div style="flex:1;height:3px;border-radius:2px;background:#7FB2FF"></div><div style="flex:1;height:3px;border-radius:2px;background:#7FB2FF"></div><div style="flex:1;height:3px;border-radius:2px;background:#7FB2FF"></div><div style="flex:1;height:3px;border-radius:2px;background:#3A3944"></div><div style="flex:1;height:3px;border-radius:2px;background:#3A3944"></div><div style="flex:1;height:3px;border-radius:2px;background:#3A3944"></div><div style="flex:1;height:3px;border-radius:2px;background:#3A3944"></div></div>
+<div style="position:absolute;top:34px;left:12px;right:16px;height:36px;display:flex;align-items:center;gap:10px">
+<div style="width:32px;height:32px;display:flex;align-items:center;justify-content:center;color:#FFF;font:700 18px/1 Roboto, sans-serif">✕</div>
+<div style="flex:1;text-align:center;font:800 11px/1 Mulish, sans-serif;letter-spacing:.14em;color:#FFFFFF">CHAPTER 1 TEST</div>
+<div style="font:800 13px/1 Mulish, sans-serif;color:#FFD54A">★ 22</div></div><div style="position:absolute;left:16px;right:16px;top:86px;background:#1C1C21;border-radius:26px;box-shadow:inset 0 3px 0 #7FB2FF;padding:18px 18px 16px">
+<div style="font:800 11px/1 Mulish, sans-serif;letter-spacing:.2em;color:#7FB2FF">QUESTION 3 / 7</div>
+<div style="margin-top:8px;font:900 24px/1.15 Roboto, sans-serif;color:#FFFFFF">Why can't you treat the occipital area the same on every client?</div>
+</div><div style="position:absolute;left:16px;right:16px;top:250px;height:230px;border:1px dashed #4A4955;border-radius:20px;display:flex;align-items:center;justify-content:center;color:#77767F;font:700 12px/1.3 Mulish, sans-serif;letter-spacing:.12em;text-transform:uppercase">
+<svg width="120" height="150" sc-camel-view-box="0 0 120 150" fill="none" stroke="#5A5966" stroke-width="2"><ellipse cx="60" cy="62" rx="42" ry="52"></ellipse><path d="M40 112 Q60 132 80 112"></path><path d="M48 128 L46 150 M72 128 L74 150"></path></svg>
+<div style="position:absolute;bottom:12px">3D head · unchanged</div></div><div style="position:absolute;left:16px;right:16px;bottom:100px;display:flex;flex-direction:column;gap:8px"><div style="min-height:54px;border-radius:16px;background:#1F1F24;box-shadow:inset 0 0 0 2px rgba(255,255,255,.06);color:#77767F;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 14px;font:700 15px/1.3 Mulish, sans-serif">Because everyone has a different hair color.</div><div style="min-height:54px;border-radius:16px;background:#DFF5EC;box-shadow:inset 0 0 0 2px #8EE0BE;color:#0E3B2C;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 14px;font:700 15px/1.3 Mulish, sans-serif">Because it can stick out more on one person and be flatter on another. ✓</div><div style="min-height:54px;border-radius:16px;background:#1F1F24;box-shadow:inset 0 0 0 2px rgba(255,255,255,.06);color:#77767F;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 14px;font:700 15px/1.3 Mulish, sans-serif">Because the hair always grows longer at the back.</div></div><div style="position:absolute;left:0;right:0;top:330px;text-align:center;font:900 64px/1 Roboto, sans-serif">🎉</div>
+<div style="position:absolute;left:60px;top:370px;font-size:30px">✨</div><div style="position:absolute;right:70px;top:350px;font-size:28px">⭐</div><div style="position:absolute;left:110px;top:320px;font-size:24px">🎊</div><div style="position:absolute;right:120px;top:310px;font-size:26px">✨</div>
+<div style="position:absolute;left:0;right:0;top:410px;text-align:center;font:900 22px/1 Roboto, sans-serif;color:#FFD54A">+5 ★</div><div style="position:absolute;left:24px;right:24px;bottom:34px;height:54px;border-radius:999px;background:#DA1F26;color:#FFF;display:flex;align-items:center;justify-content:center;font:800 17px/1 Roboto, sans-serif">Next</div></div>
+<ul style="margin:0;padding-left:18px;font:400 14px/1.5 Mulish, sans-serif;color:#45444B"><li>Tile turns mint ✓, 🎉 tada + confetti + sound, +5 ★ first try.</li><li>Wrong: tile turns red ✕ and the right one shows mint; the question comes back once at the end (no stars), as in Chapters 2–5.</li><li>Today the test shows no right/wrong marks at all; this changes that.</li></ul></div><div style="display:flex;flex-direction:column;gap:10px;width:390px">
+<div style="font:700 12px/1.3 Mulish, sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#5F5E66">6 · Reward card (after the test)</div>
+<div style="width:390px;height:844px;background:#0E0E11;position:relative;overflow:hidden;font-family:Roboto, sans-serif"><div style="position:absolute;left:16px;right:16px;top:80px;height:300px;border-radius:28px;background:radial-gradient(130% 100% at 50% 30%, #7FB2FF 0%, #5B4BFF 52%, #24168A 100%);padding:22px;color:#FFF">
+<div style="font:800 11px/1 Mulish, sans-serif;letter-spacing:.2em;color:#D7E2FF">CHAPTER 1 · COMPLETE</div>
+<div style="margin-top:10px;font:900 34px/1.05 Roboto">100 percent.</div>
+<div style="margin-top:10px;font:600 15px/1.45 Mulish, sans-serif;color:#E8EDFF">You've got your starting point. Every angle you direct the hair is relevant to these lines and planes.</div>
+<div style="position:absolute;right:20px;top:24px;padding:7px 12px;border:3px solid #FFF;border-radius:8px;font:900 14px/1 Roboto;letter-spacing:.12em;transform:rotate(-14deg)">COMPLETE</div>
+<div style="position:absolute;left:22px;bottom:22px;display:flex;gap:18px;font:800 15px/1 Mulish, sans-serif"><span style="color:#FFD54A">★ 41 / 44</span><span>7 / 7 first try</span></div></div>
+<div style="position:absolute;left:16px;right:16px;top:396px;height:200px;border-radius:26px;background:radial-gradient(130% 100% at 50% 30%, #FF7AA8 0%, #F0306E 52%, #9A0F48 100%);padding:20px;color:#FFF;overflow:hidden">
+<div style="position:absolute;right:6px;top:-20px;font:900 150px/1 Roboto;color:rgba(255,255,255,.16)">2</div>
+<div style="font:800 10px/1 Mulish, sans-serif;letter-spacing:.2em;color:#FFE0EB">RECOMMENDED NEXT · 2</div>
+<div style="margin-top:10px;font:900 28px/1.05 Roboto">9 Core<br>Silhouettes</div></div>
+<div style="position:absolute;left:24px;right:24px;bottom:34px;height:54px;border-radius:999px;background:#DA1F26;color:#FFF;display:flex;align-items:center;justify-content:center;font:800 17px/1 Roboto, sans-serif">Back to all chapters</div></div>
+<ul style="margin:0;padding-left:18px;font:400 14px/1.5 Mulish, sans-serif;color:#45444B"><li>Same reward card as Chapters 2–5: stamp, ★ earned / max, first-try score, Recommended next.</li><li>"100 percent." and its line are the test's own pass words, unchanged.</li><li>Stars and ✓ Complete show on the wallet's Chapter 1 card.</li></ul></div></div>
+</div></x-dc>
+<script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:2860,&quot;height&quot;:1300}}">
+class Component extends DCLogic { renderVals() { return {}; } }
+</script></body></html>
