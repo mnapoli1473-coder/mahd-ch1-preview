@@ -443,10 +443,10 @@
     }
     return fetch(url).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.arrayBuffer(); });
   }
-  var MODEL_URLS = { bones: 'assets/models/Bones_of_the_Head.glb?v=p2e-12162020', lines: 'assets/models/head.glb?v=p2e-12162020',  /* MAhD Book: same files, uploaded to the canvas */
+  var MODEL_URLS = { bones: 'assets/models/Bones_of_the_Head.glb?v=p2f-12202057', lines: 'assets/models/head.glb?v=p2f-12202057',  /* MAhD Book: same files, uploaded to the canvas */
     // ch1-i (Michael round 3, 1.3): the three plane heads, byte-identical to his files (verified by sha256 in tools/build_dist.py)
-    pvblue: 'assets/models/Plane_Head_Vertical_Blue.glb?v=p2e-12162020', pvgreen: 'assets/models/Plane_Head_Vertical_Green.glb?v=p2e-12162020',
-    phyellow: 'assets/models/Plane_Head_Horizontal_Yellow.glb?v=p2e-12162020' };
+    pvblue: 'assets/models/Plane_Head_Vertical_Blue.glb?v=p2f-12202057', pvgreen: 'assets/models/Plane_Head_Vertical_Green.glb?v=p2f-12202057',
+    phyellow: 'assets/models/Plane_Head_Horizontal_Yellow.glb?v=p2f-12202057' };
   var PLANE_HEAD_KEYS = { pvblue: 1, pvgreen: 1, phyellow: 1 };
 
   Stage.load = function (key) {
